@@ -3,7 +3,7 @@ slug: formula-microbiome
 n: 25
 title: هل يمكن أن يدعم حليب الفورميلا Infant Formula ميكروبيوم الأمعاء ؟
 date: 8 يونيو 2025
-section: التغذية العلاجية
+section: تغذية الرضع
 source: https://www.facebook.com/100063958006097/posts/1174254604716462/
 image: photos/formula-microbiome.jpg
 image_status: own

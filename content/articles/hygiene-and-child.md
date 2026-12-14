@@ -3,7 +3,7 @@ slug: hygiene-and-child
 n: 27
 title: لا تؤذي طفلك بالنظافة !
 date: 10 يونيو 2025
-section: التغذية العلاجية
+section: تغذية الرضع
 source: https://www.facebook.com/100063958006097/posts/1175946727880583/
 image: photos/hygiene-and-child.jpg
 image_status: own

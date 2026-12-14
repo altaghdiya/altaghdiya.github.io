@@ -3,7 +3,7 @@ slug: infant-formula-selection
 n: 24
 title: معايير اختيار حليب الأطفال الصناعي الفورميلا Infant Formula - متابعة
 date: 7 يونيو 2025
-section: التغذية العلاجية
+section: تغذية الرضع
 source: https://www.facebook.com/100063958006097/posts/1173419464799976/
 image: photos/infant-formula-selection.jpg
 image_status: own

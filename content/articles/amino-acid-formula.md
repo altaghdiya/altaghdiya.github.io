@@ -3,7 +3,7 @@ slug: amino-acid-formula
 n: 26
 title: هل حليب الأحماض الأمينية بالفعل هو الحل لتجنب حساسية بروتين الحليب عند الرضع ؟
 date: 9 يونيو 2025
-section: التغذية العلاجية
+section: تغذية الرضع
 source: https://www.facebook.com/100063958006097/posts/1175115247963731/
 image: photos/amino-acid-formula.jpg
 image_status: own

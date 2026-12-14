@@ -3,7 +3,7 @@ slug: infant-recurring-illness
 n: 14
 title: ما هي أسباب تكرار مرض الطفل الرضيع ؟
 date: 19 يونيو 2025
-section: التغذية العلاجية
+section: تغذية الرضع
 source: https://www.facebook.com/100063958006097/posts/1183581230450466/
 image: photos/infant-recurring-illness.jpg
 image_status: own

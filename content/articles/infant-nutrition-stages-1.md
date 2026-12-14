@@ -3,7 +3,7 @@ slug: infant-nutrition-stages-1
 n: 28
 title: مراحل تغذية الطفل الرضيع - 1
 date: 12 يونيو 2025
-section: التغذية العلاجية
+section: تغذية الرضع
 source: https://www.facebook.com/100063958006097/posts/1177687684373154/
 image: photos/infant-nutrition-stages-1.jpg
 image_status: own
