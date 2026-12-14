@@ -8,14 +8,16 @@
  },
  "seen": {
   "pfbid01MDaULhAZapUvqFTVbegVsceZ8z6zXttESSw57yac4qYMpYeosbFzVp8mDNSc2RZl": {
-   "status": "captured",
+   "status": "published",
    "date": "Thursday, December 3, 2026 at 7:20 PM",
-   "title": "December 3 at 7:20 PM"
+   "title": "December 3 at 7:20 PM",
+   "slug": "antacids-delay-h-pylori"
   },
   "pfbid02NACyCEmHJyTkYUWC6aPQSz7b4YAJtXdMjW2A3Xu79xeAQ5xKBAhFSvv8yykjfqSYl": {
-   "status": "captured",
+   "status": "published",
    "date": "Wednesday, December 2, 2026 at 7:20 PM",
-   "title": "December 2 at 7:20 PM"
+   "title": "December 2 at 7:20 PM",
+   "slug": "good-bacteria-h-pylori"
   },
   "pfbid02TxuGP4cTUW7ekwVPsMkiVeRkK7RKigupaLAhuCPrV7YeCN5dUh8oJsxej6fKwYdFl": {
    "status": "new"
@@ -30,27 +32,31 @@
    "status": "new"
   },
   "pfbid036BzgABxWNsCSKt1bBXqtxtpPYq6zptvvoqzJutc9T5wZydWnVJVHxHUbWu2qTXtCl": {
-   "status": "captured",
+   "status": "published",
    "date": "Friday, December 4, 2026 at 7:20 PM",
-   "title": "December 4 at 7:20 PM"
+   "title": "December 4 at 7:20 PM",
+   "slug": "h-pylori-follow-up"
   },
   "pfbid06G9UD6oAgPyKsKMWzPTs6iHM6o6skDoXuQ1KvMhcQo4VkZ7ToYVnVVhpkyJ34zK6l": {
-   "status": "captured",
+   "status": "published",
    "date": "Sunday, December 6, 2026 at 7:20 PM",
-   "title": "December 6 at 7:20 PM"
+   "title": "December 6 at 7:20 PM",
+   "slug": "duodenal-ulcer-diet"
   },
   "pfbid0DnLD8ZD2bBajEAPZ5Zmo15M4cbKz3wcadxh6mgs5fVhhntvvDbaHiBMLDghP2cFFl": {
    "status": "new"
   },
   "pfbid0dRaH4VJM3AfAcCHkY3jhnsi5nBqjqddDvSSg2QY1qxvQmYQ6vQTXpUBehXa1vk8bl": {
-   "status": "captured",
+   "status": "published",
    "date": "Saturday, December 5, 2026 at 7:20 PM",
-   "title": "December 5 at 7:20 PM"
+   "title": "December 5 at 7:20 PM",
+   "slug": "healing-peptic-ulcer"
   },
   "pfbid0xN7qFtYDfi15omcbgqzMW1jRacABEd2we8ejRQEXKNow5mNB8ZWHxTbcJqqgpCXbl": {
-   "status": "captured",
+   "status": "published",
    "date": "Tuesday, July 1, 2025 at 8:20 PM",
-   "title": "ما هي مادة الأكريلاميد Acrylamide"
+   "title": "ما هي مادة الأكريلاميد Acrylamide",
+   "slug": "acrylamide"
   }
  },
  "verified": {
@@ -73,5 +79,6 @@
    "title": "ما هي مادة الأكريلاميد Acrylamide"
   }
  },
- "method": "each post page carries permalink.php links to other posts of the page -> breadth-first walk, dedupe by story_fbid"
+ "method": "each post page carries permalink.php links to other posts of the page -> breadth-first walk, dedupe by story_fbid",
+ "published_total": 11
 }
