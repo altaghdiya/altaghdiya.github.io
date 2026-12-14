@@ -1,0 +1,17 @@
+{
+  "name": "الجديد في التغذية العلاجية",
+  "tagline": "الغذاء أقوى وسائلك لبناء صحتك و حمايتك من الأمراض",
+  "base_url": "https://altaghdiya.github.io",
+  "status": "live",
+  "section_slugs": {
+    "الارتداد المعدي المريئي": "reflux",
+    "جرثومة المعدة": "h-pylori",
+    "التغذية العلاجية": "clinical-nutrition"
+  },
+  "contact": {
+    "phone": "",
+    "email": "",
+    "area": "",
+    "hours": ""
+  }
+}

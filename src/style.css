@@ -1,0 +1,18 @@
+html, body, #root { margin: 0; min-height: 100%; }
+body { background: var(--ds-page); }
+.file-nav { display: flex; flex-wrap: wrap; gap: 20px; border-bottom: 1px solid var(--ds-hairline); }
+.file-nav a { padding: 10px 0; color: var(--ds-ink-2); text-decoration: none; }
+.file-nav a[aria-current="page"] { color: var(--ds-ink); box-shadow: inset 0 -1px 0 var(--ds-ink); }
+@media (max-width: 600px) { .file-nav a { display: inline-flex; align-items: center; min-height: 44px; } }
+
+.a12-section { margin-top: 24px; }
+.a12-list { list-style: none; margin: 8px 0 0; padding: 0; }
+.a12-list li { display: flex; flex-direction: column; gap: 4px; padding: 14px 0; border-top: 1px solid var(--ds-hairline); }
+.a12-list li:last-child { border-bottom: 1px solid var(--ds-hairline); }
+.a12-link { color: var(--ds-ink); text-decoration: none; font-weight: 600; line-height: 1.5; }
+.a12-link:hover { text-decoration: underline; }
+.a12-date { color: var(--ds-ink-2); font-size: 13px; }
+@media (min-width: 768px) {
+  .a12-list li { flex-direction: row; align-items: baseline; justify-content: space-between; gap: 24px; }
+  .a12-date { white-space: nowrap; }
+}
