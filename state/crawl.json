@@ -1,0 +1,77 @@
+{
+ "known_pfbid": {
+  "pfbid02TxuGP4cTUW7ekwVPsMkiVeRkK7RKigupaLAhuCPrV7YeCN5dUh8oJsxej6fKwYdFl": "food-intolerance-allergy-gerd.md",
+  "pfbid02rjFaVKMhTxRCDbVuyKghsRwspy9ceXSr6UFBZuDaDTUsGjT1uqcRkzrmpaYhvNgQl": "h-pylori-children.md",
+  "pfbid02orNv8QUy5Gv27vBFHLHQLcEzxKV3kKfhBnwNjW3bhN1Gtw1TwHayCRVJ9UifVSyRl": "blenderized-liquid-diet.md",
+  "pfbid033u5wrJogiE8RqLymuzPuqZaXRt8gEbWGbYpA7JUa4z41No96VSCiqGbHtwrQyprTl": "digestive-enzymes-h-pylori.md",
+  "pfbid0DnLD8ZD2bBajEAPZ5Zmo15M4cbKz3wcadxh6mgs5fVhhntvvDbaHiBMLDghP2cFFl": "gerd-introduction.md"
+ },
+ "seen": {
+  "pfbid01MDaULhAZapUvqFTVbegVsceZ8z6zXttESSw57yac4qYMpYeosbFzVp8mDNSc2RZl": {
+   "status": "captured",
+   "date": "Thursday, December 3, 2026 at 7:20 PM",
+   "title": "December 3 at 7:20 PM"
+  },
+  "pfbid02NACyCEmHJyTkYUWC6aPQSz7b4YAJtXdMjW2A3Xu79xeAQ5xKBAhFSvv8yykjfqSYl": {
+   "status": "captured",
+   "date": "Wednesday, December 2, 2026 at 7:20 PM",
+   "title": "December 2 at 7:20 PM"
+  },
+  "pfbid02TxuGP4cTUW7ekwVPsMkiVeRkK7RKigupaLAhuCPrV7YeCN5dUh8oJsxej6fKwYdFl": {
+   "status": "new"
+  },
+  "pfbid02orNv8QUy5Gv27vBFHLHQLcEzxKV3kKfhBnwNjW3bhN1Gtw1TwHayCRVJ9UifVSyRl": {
+   "status": "new"
+  },
+  "pfbid02rjFaVKMhTxRCDbVuyKghsRwspy9ceXSr6UFBZuDaDTUsGjT1uqcRkzrmpaYhvNgQl": {
+   "status": "new"
+  },
+  "pfbid033u5wrJogiE8RqLymuzPuqZaXRt8gEbWGbYpA7JUa4z41No96VSCiqGbHtwrQyprTl": {
+   "status": "new"
+  },
+  "pfbid036BzgABxWNsCSKt1bBXqtxtpPYq6zptvvoqzJutc9T5wZydWnVJVHxHUbWu2qTXtCl": {
+   "status": "captured",
+   "date": "Friday, December 4, 2026 at 7:20 PM",
+   "title": "December 4 at 7:20 PM"
+  },
+  "pfbid06G9UD6oAgPyKsKMWzPTs6iHM6o6skDoXuQ1KvMhcQo4VkZ7ToYVnVVhpkyJ34zK6l": {
+   "status": "captured",
+   "date": "Sunday, December 6, 2026 at 7:20 PM",
+   "title": "December 6 at 7:20 PM"
+  },
+  "pfbid0DnLD8ZD2bBajEAPZ5Zmo15M4cbKz3wcadxh6mgs5fVhhntvvDbaHiBMLDghP2cFFl": {
+   "status": "new"
+  },
+  "pfbid0dRaH4VJM3AfAcCHkY3jhnsi5nBqjqddDvSSg2QY1qxvQmYQ6vQTXpUBehXa1vk8bl": {
+   "status": "captured",
+   "date": "Saturday, December 5, 2026 at 7:20 PM",
+   "title": "December 5 at 7:20 PM"
+  },
+  "pfbid0xN7qFtYDfi15omcbgqzMW1jRacABEd2we8ejRQEXKNow5mNB8ZWHxTbcJqqgpCXbl": {
+   "status": "captured",
+   "date": "Tuesday, July 1, 2025 at 8:20 PM",
+   "title": "ما هي مادة الأكريلاميد Acrylamide"
+  }
+ },
+ "verified": {
+  "pfbid01MDaULhAZapUvqFTVbegVsceZ8z6zXttESSw57yac4qYMpYeosbFzVp8mDNSc2RZl": {
+   "date": "2026-12-03",
+   "title": "كيف تعمل مضادات الحموضة على تأخير علاج الجرثومة الملوية البوابية"
+  },
+  "pfbid0xN7qFtYDfi15omcbgqzMW1jRacABEd2we8ejRQEXKNow5mNB8ZWHxTbcJqqgpCXbl": {
+   "date": "2025-07-01",
+   "title": "ما هي مادة الأكريلاميد Acrylamide - أضرارها - كيف تتجنبها"
+  }
+ },
+ "numeric": {
+  "1571254025016516": {
+   "date": "2026-08-12",
+   "title": "كيف تتخلص من الإدمان على القهوة"
+  },
+  "1194014466073809": {
+   "date": "2025-07-01",
+   "title": "ما هي مادة الأكريلاميد Acrylamide"
+  }
+ },
+ "method": "each post page carries permalink.php links to other posts of the page -> breadth-first walk, dedupe by story_fbid"
+}
