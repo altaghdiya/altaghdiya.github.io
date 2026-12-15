@@ -3,7 +3,7 @@ slug: gut-microbiome-colon-cancer
 n: 58
 title: دور ميكروبيوم الأمعاء في الوقاية من #سرطان_الكولون_و_المستقيم #Colorectal_Cancer
 date: 4 مايو 2025
-section: التغذية العلاجية
+section: سرطان الكولون والمستقيم
 source: https://www.facebook.com/100063958006097/posts/1145900817551841/
 image: photos/gut-microbiome-colon-cancer.jpg
 image_status: own

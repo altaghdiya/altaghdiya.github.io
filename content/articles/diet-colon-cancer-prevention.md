@@ -3,7 +3,7 @@ slug: diet-colon-cancer-prevention
 n: 57
 title: طرق غذائية للوقاية من #سرطان_الكولون_و_المستقيم #Colorectal_Cancer
 date: 3 مايو 2025
-section: التغذية العلاجية
+section: سرطان الكولون والمستقيم
 source: https://www.facebook.com/100063958006097/posts/1145083077633615/
 image: photos/diet-colon-cancer-prevention.jpg
 image_status: own

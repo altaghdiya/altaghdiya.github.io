@@ -3,7 +3,7 @@ slug: melatonin-colon-cancer
 n: 59
 title: دور الميلاتونين  في الوقاية من #سرطان_الكولون_و_المستقيم #Colorectal_Cancer و علاجه
 date: 5 مايو 2025
-section: التغذية العلاجية
+section: سرطان الكولون والمستقيم
 source: https://www.facebook.com/100063958006097/posts/1146699424138647/
 image: photos/melatonin-colon-cancer.jpg
 image_status: own

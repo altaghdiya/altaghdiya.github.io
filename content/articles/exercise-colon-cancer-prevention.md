@@ -3,7 +3,7 @@ slug: exercise-colon-cancer-prevention
 n: 56
 title: دور الرياضة في الوقاية من #سرطان_الكولون_و_المستقيم #Colorectal_Cancer و علاجه
 date: 2 مايو 2025
-section: التغذية العلاجية
+section: سرطان الكولون والمستقيم
 source: https://www.facebook.com/100063958006097/posts/1144268024381787/
 image: photos/exercise-colon-cancer-prevention.jpg
 image_status: own
