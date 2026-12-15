@@ -91,3 +91,19 @@ Cost: two navigations per photo instead of one, so a batch takes roughly twice a
 ## Reporting slots
 
 The parent wants numbers at 00, 06, 12 and 18 only, or immediately on a real wall. Everything else belongs in `manifest.json` and this folder, not in a message.
+
+## كيف يُنشر الآن (15 ديسمبر 2026)
+
+الرمز الذي كان يُدفع به سابقاً (رمز GitHub في صندوق الوكيل السابق) انتهى بانتهاء ذلك الصندوق، و طلب رمز جديد عبر device flow يرفضه GitHub الآن. النشر يجري عبر سير عمل داخل المستودع، بلا أي اعتماد خارجي:
+
+1. حمولة JSON: `{"message":"رسالة الالتزام","files":{"<مسار داخل المستودع>":"<base64>"},"delete":["<مسار>"]}`
+2. تُرفع الحمولة إلى `state/inbox/` من محرر ملف جديد في GitHub: `https://github.com/altaghdiya/altaghdiya.github.io/new/main?filename=state/inbox/pN.json` ثم لصق محتوى الحمولة و الالتزام.
+3. `.github/workflows/ingest.yml` يشغّل `scripts/ingest.mjs` (يفكّ base64 و يكتب الملفات و يحذف الحمولة)، ثم `node publish.mjs` يبني `docs/`، ثم يلتزم بالنتيجة كلها في التزام واحد و يدفع.
+4. GitHub Pages ينشر تلقائياً بعد نحو دقيقة: `https://altaghdiya.github.io`.
+
+حدود عملية:
+- كل حمولة ≤ 256 كيلوبايت (حد أداة الإدخال). قسّم الصور إلى حمولات منفصلة عند الحاجة.
+- لا ترسل ملفات `docs/` في الحمولة؛ سير العمل يبنيها من `content/`.
+- الصور تُرسل base64 داخل الحمولة (`content/images/<slug>.jpg`)، و الأغلفة تُولَّد محلياً بـ `node gen-covers.mjs` ثم ffmpeg إلى jpg.
+- صفحة «Upload files» في GitHub تعيد تسمية الملفات ببادئة رقمية و التزامها من المتصفح يفشل؛ استخدم محرر الملف الجديد (`new/main?filename=...`) دائماً.
+- الالتزامات التي تصنعها سير العمل تظهر باسم `altaghdiya archive`، و صفحات البناء تُظهرها في تبويب Actions.
