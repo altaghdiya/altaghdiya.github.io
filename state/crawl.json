@@ -267,6 +267,36 @@
    "status": "staged",
    "date": "29 ديسمبر 2024",
    "slug": "oleuropein-immunity"
+  },
+  "1039855414823049": {
+   "status": "published",
+   "date": "24 ديسمبر 2024",
+   "slug": "weak-immunity-causes"
+  },
+  "1039131844895406": {
+   "status": "published",
+   "date": "23 ديسمبر 2024",
+   "slug": "vitamin-c-colds"
+  },
+  "1042736307868293": {
+   "status": "staged",
+   "date": "28 ديسمبر 2024",
+   "slug": "immunity-synergy-recipe-2"
+  },
+  "1042003857941538": {
+   "status": "staged",
+   "date": "27 ديسمبر 2024",
+   "slug": "beta-glucan-immunity"
+  },
+  "1041291684679422": {
+   "status": "staged",
+   "date": "26 ديسمبر 2024",
+   "slug": "lactoferrin-immunity"
+  },
+  "1040599748081949": {
+   "status": "staged",
+   "date": "25 ديسمبر 2024",
+   "slug": "immunity-recipe-viruses"
   }
  },
  "verified": {
@@ -344,7 +374,9 @@
   "supplement-naming",
   "supplement-synergy",
   "vegetable-ghee",
-  "walking-after-meals"
+  "vitamin-c-colds",
+  "walking-after-meals",
+  "weak-immunity-causes"
  ],
  "pending": {
   "1178513600957229": "مراحل تغذية الرضيع - 2 (13 يونيو)",
@@ -353,8 +385,8 @@
   "1182677497207506": "البدائل النباتية لحليب البقر (18 يونيو)"
  },
  "album_position": {
-  "last_photo": "1042736307868293",
-  "date": "29 ديسمبر 2024",
+  "last_photo": "1038376241637633",
+  "date": "23 ديسمبر 2024",
   "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقنية متكررة؛ الحل: افتح /100063958006097/photos/ ثم اضغط Next photo (انتظر 3-4 ثوان حتى يظهر الزر)"
  },
  "queue_next": {},
@@ -471,6 +503,30 @@
    "title": "مادة الأوليوروبيين Oleuropein أيضاً لتقوية المناعة",
    "date": "29 ديسمبر 2024",
    "reason": "جرعة الأوليوروبيين 500-1000 ميلليغرام"
+  },
+  {
+   "slug": "immunity-synergy-recipe-2",
+   "title": "وصفة تآزرية من أجل تقوية المناعة",
+   "date": "28 ديسمبر 2024",
+   "reason": "وصفة تآزرية بمقادير (100 غرام) لتقوية المناعة"
+  },
+  {
+   "slug": "beta-glucan-immunity",
+   "title": "مادة بيتاغلوكان Beta Glucan لتقوية المناعة ضد الالتهابات التنفسية",
+   "date": "27 ديسمبر 2024",
+   "reason": "جرعة بيتاغلوكان (15 غرام) لتقوية المناعة"
+  },
+  {
+   "slug": "lactoferrin-immunity",
+   "title": "مادة اللاكتوفيرين Lactoferrin المقوية للمناعة و مصادرها",
+   "date": "26 ديسمبر 2024",
+   "reason": "جرعة اللاكتوفيرين (100 غرام) و مصادره"
+  },
+  {
+   "slug": "immunity-recipe-viruses",
+   "title": "وصفة لتقوية المناعة ضد الفيروسات",
+   "date": "25 ديسمبر 2024",
+   "reason": "وصفة لتقوية المناعة ضد الفيروسات بمقادير محددة"
   }
  ],
  "staging_rule": "hold back posts that give a dose, supplement regimen, treatment protocol for a named condition, or infant feeding instructions; they go to staged/ with source text intact"

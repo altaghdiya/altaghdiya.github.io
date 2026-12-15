@@ -16,7 +16,7 @@
   "الكبد والمرارة",
   "الصيام"
  ],
- "published_total": 158,
+ "published_total": 160,
  "published": [
   {
    "slug": "food-intolerance-allergy-gerd",
@@ -1281,11 +1281,27 @@
    "section": "التغذية العلاجية",
    "title": "لماذا يتم تجاهل مقاومة الإنسولين Insulin Resistance ؟",
    "post_id": "1047974810677776"
+  },
+  {
+   "slug": "weak-immunity-causes",
+   "n": 159,
+   "date": "24 ديسمبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "أسباب غير متوقعة لضعف المناعة",
+   "post_id": "1039855414823049"
+  },
+  {
+   "slug": "vitamin-c-colds",
+   "n": 160,
+   "date": "23 ديسمبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "هل من المجدي أخذ الفيتامين C لمواجهة الزكام ؟",
+   "post_id": "1039131844895406"
   }
  ],
  "album_position": {
-  "last_photo": "1042736307868293",
-  "date": "29 ديسمبر 2024",
+  "last_photo": "1038376241637633",
+  "date": "23 ديسمبر 2024",
   "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقنية متكررة؛ الحل: افتح /100063958006097/photos/ ثم اضغط Next photo (انتظر 3-4 ثوان حتى يظهر الزر)"
  },
  "skipped": {
@@ -1383,9 +1399,33 @@
    "title": "مادة الأوليوروبيين Oleuropein أيضاً لتقوية المناعة",
    "date": "29 ديسمبر 2024",
    "reason": "جرعة الأوليوروبيين 500-1000 ميلليغرام"
+  },
+  {
+   "slug": "immunity-synergy-recipe-2",
+   "title": "وصفة تآزرية من أجل تقوية المناعة",
+   "date": "28 ديسمبر 2024",
+   "reason": "وصفة تآزرية بمقادير (100 غرام) لتقوية المناعة"
+  },
+  {
+   "slug": "beta-glucan-immunity",
+   "title": "مادة بيتاغلوكان Beta Glucan لتقوية المناعة ضد الالتهابات التنفسية",
+   "date": "27 ديسمبر 2024",
+   "reason": "جرعة بيتاغلوكان (15 غرام) لتقوية المناعة"
+  },
+  {
+   "slug": "lactoferrin-immunity",
+   "title": "مادة اللاكتوفيرين Lactoferrin المقوية للمناعة و مصادرها",
+   "date": "26 ديسمبر 2024",
+   "reason": "جرعة اللاكتوفيرين (100 غرام) و مصادره"
+  },
+  {
+   "slug": "immunity-recipe-viruses",
+   "title": "وصفة لتقوية المناعة ضد الفيروسات",
+   "date": "25 ديسمبر 2024",
+   "reason": "وصفة لتقوية المناعة ضد الفيروسات بمقادير محددة"
   }
  ],
- "staged_count": 15,
+ "staged_count": 19,
  "staging_rule": "hold back posts that give a dose, supplement regimen, treatment protocol for a named condition, or infant feeding instructions; they go to staged/ with source text intact",
  "dosing_scan": "state/dosing-scan.json",
  "queue_next": {},
