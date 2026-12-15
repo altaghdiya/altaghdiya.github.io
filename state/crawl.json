@@ -80,7 +80,7 @@
   }
  },
  "method": "each post page carries permalink.php links to other posts of the page -> breadth-first walk, dedupe by story_fbid",
- "published_total": 89,
+ "published_total": 97,
  "published_slugs": [
   "_template",
   "acrylamide",
@@ -119,8 +119,8 @@
   "1182677497207506": "البدائل النباتية لحليب البقر (18 يونيو)"
  },
  "album_position": {
-  "last_photo": "1118271536981436",
-  "date": "2 أبريل 2025"
+  "last_photo": "1109044364570820",
+  "date": "23 مارس 2025"
  },
  "queue_next": {},
  "sections": [
@@ -136,7 +136,8 @@
  "published_slugs_note": "37 live; تغذية الرضع now holds 15",
  "skipped": {
   "1171684601640129": "تهنئة عيد الأضحى - ليست مقالاً",
-  "1173419461466643": "نسخة مصوّرة ثانية لمنشور 7 يونيو المنشور بالفعل"
+  "1173419461466643": "نسخة مصوّرة ثانية لمنشور 7 يونيو المنشور بالفعل",
+  "1115965100545413": "تهنئة عيد - ليست مقالاً (31 مارس 2025)"
  },
  "wake": {
   "id": "wakeschedule-01M9VVVZW7GDKTE1GN4BC0CK7B",
