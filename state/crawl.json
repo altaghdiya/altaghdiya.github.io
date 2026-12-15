@@ -80,7 +80,7 @@
   }
  },
  "method": "each post page carries permalink.php links to other posts of the page -> breadth-first walk, dedupe by story_fbid",
- "published_total": 64,
+ "published_total": 72,
  "published_slugs": [
   "_template",
   "acrylamide",
@@ -119,8 +119,8 @@
   "1182677497207506": "البدائل النباتية لحليب البقر (18 يونيو)"
  },
  "album_position": {
-  "last_photo": "1144268024381787",
-  "date": "2 مايو 2025"
+  "last_photo": "1135990298542893",
+  "date": "22 أبريل 2025"
  },
  "queue_next": {},
  "sections": [
@@ -128,7 +128,8 @@
   "جرثومة المعدة",
   "التغذية العلاجية",
   "تغذية الرضع",
-  "مرض بهجت"
+  "مرض بهجت",
+  "سرطان الكولون والمستقيم"
  ],
  "method_note": "album walk: open /100063958006097/photos/<fbid>/ then click [aria-label=\"Next photo\"]; each fbid opens at /100063958006097/posts/<fbid>/ with full text; publish via node publish.mjs then push with base_tree (only changed files)",
  "published_slugs_note": "37 live; تغذية الرضع now holds 15",
@@ -140,5 +141,6 @@
   "id": "wakeschedule-01M9VVVZW7GDKTE1GN4BC0CK7B",
   "interval_minutes": 60,
   "task_expires": "2026-12-15T10:05:50+02:00"
- }
+ },
+ "note_deletions": "when a slug is renamed, the old docs/ path must be deleted on GitHub with a tree entry sha:null; the push script only sends changed files"
 }
