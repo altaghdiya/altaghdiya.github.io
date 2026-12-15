@@ -16,7 +16,7 @@
   "الكبد والمرارة",
   "الصيام"
  ],
- "published_total": 163,
+ "published_total": 167,
  "published": [
   {
    "slug": "food-intolerance-allergy-gerd",
@@ -1321,11 +1321,43 @@
    "section": "التغذية العلاجية",
    "title": "النوم الجيد و الرياضة للوقاية من الالتهابات التنفسية أيضا ً",
    "post_id": "1034691278672796"
+  },
+  {
+   "slug": "heart-health-foundations",
+   "n": 164,
+   "date": "15 ديسمبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "الأسس الصحية للوقاية من أمراض القلب و الشرايين Cardiovascular Diseases",
+   "post_id": "1033213808820543"
+  },
+  {
+   "slug": "viruses-hypertension",
+   "n": 165,
+   "date": "14 ديسمبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "كيف تسبب الفيروسات ارتفاع ضغط الدم و أمراض القلب و الشرايين",
+   "post_id": "1032480048893919"
+  },
+  {
+   "slug": "egg-yolks-heart-patients",
+   "n": 166,
+   "date": "13 ديسمبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "هل ينبغي لمرضى الضغط و القلب أن يمتنعوا عن صفار البيض ؟",
+   "post_id": "1031762265632364"
+  },
+  {
+   "slug": "heart-valve-replacement-nutrition",
+   "n": 167,
+   "date": "12 ديسمبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "نصائح غذائية لمرضى استبدال صمامات القلب",
+   "post_id": "1031044775704113"
   }
  ],
  "album_position": {
-  "last_photo": "1033954068746517",
-  "date": "17 ديسمبر 2024",
+  "last_photo": "1031044772370780",
+  "date": "12 ديسمبر 2024",
   "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقنية متكررة؛ الحل: افتح /100063958006097/photos/ ثم اضغط Next photo (انتظر 3-4 ثوان حتى يظهر الزر)"
  },
  "skipped": {
@@ -1465,9 +1497,15 @@
    "title": "العسل و القرفة لتقوية جهاز المناعة و الوقاية من الالتهابات التنفسية",
    "date": "18 ديسمبر 2024",
    "reason": "جرعات صريحة: عسل و قرفة بمقادير و 2000 ميلليغرام"
+  },
+  {
+   "slug": "respiratory-infection-nutrition-rules",
+   "title": "قواعد غذائية عامة للوقاية من الالتهابات التنفسية :",
+   "date": "16 ديسمبر 2024",
+   "reason": "جرعات مكملات صريحة: سيلينيوم 100 ميكروغرام و زنك 25 مغ يومياً مع D3 و K2"
   }
  ],
- "staged_count": 22,
+ "staged_count": 23,
  "staging_rule": "hold back posts that give a dose, supplement regimen, treatment protocol for a named condition, or infant feeding instructions; they go to staged/ with source text intact",
  "dosing_scan": "state/dosing-scan.json",
  "queue_next": {},

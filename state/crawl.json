@@ -327,6 +327,31 @@
    "status": "staged",
    "date": "18 ديسمبر 2024",
    "slug": "honey-cinnamon-immunity"
+  },
+  "1033213808820543": {
+   "status": "published",
+   "date": "15 ديسمبر 2024",
+   "slug": "heart-health-foundations"
+  },
+  "1032480048893919": {
+   "status": "published",
+   "date": "14 ديسمبر 2024",
+   "slug": "viruses-hypertension"
+  },
+  "1031762265632364": {
+   "status": "published",
+   "date": "13 ديسمبر 2024",
+   "slug": "egg-yolks-heart-patients"
+  },
+  "1031044775704113": {
+   "status": "published",
+   "date": "12 ديسمبر 2024",
+   "slug": "heart-valve-replacement-nutrition"
+  },
+  "1033954068746517": {
+   "status": "staged",
+   "date": "16 ديسمبر 2024",
+   "slug": "respiratory-infection-nutrition-rules"
   }
  },
  "verified": {
@@ -371,6 +396,7 @@
   "digestive-enzymes-h-pylori",
   "dont-cut-protein",
   "duodenal-ulcer-diet",
+  "egg-yolks-heart-patients",
   "flaxseed-gut-health",
   "food-as-foundation",
   "food-hormone-disruption",
@@ -383,7 +409,9 @@
   "h-pylori-children",
   "h-pylori-follow-up",
   "healing-peptic-ulcer",
+  "heart-health-foundations",
   "heart-rate-variability",
+  "heart-valve-replacement-nutrition",
   "hygiene-and-child",
   "immune-aging",
   "infant-formula-selection",
@@ -407,6 +435,7 @@
   "supplement-synergy",
   "tonsillitis-children-diet",
   "vegetable-ghee",
+  "viruses-hypertension",
   "vitamin-c-colds",
   "walking-after-meals",
   "weak-immunity-causes"
@@ -418,8 +447,8 @@
   "1182677497207506": "البدائل النباتية لحليب البقر (18 يونيو)"
  },
  "album_position": {
-  "last_photo": "1033954068746517",
-  "date": "17 ديسمبر 2024",
+  "last_photo": "1031044772370780",
+  "date": "12 ديسمبر 2024",
   "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقنية متكررة؛ الحل: افتح /100063958006097/photos/ ثم اضغط Next photo (انتظر 3-4 ثوان حتى يظهر الزر)"
  },
  "queue_next": {},
@@ -578,6 +607,12 @@
    "title": "العسل و القرفة لتقوية جهاز المناعة و الوقاية من الالتهابات التنفسية",
    "date": "18 ديسمبر 2024",
    "reason": "جرعات صريحة: عسل و قرفة بمقادير و 2000 ميلليغرام"
+  },
+  {
+   "slug": "respiratory-infection-nutrition-rules",
+   "title": "قواعد غذائية عامة للوقاية من الالتهابات التنفسية :",
+   "date": "16 ديسمبر 2024",
+   "reason": "جرعات مكملات صريحة: سيلينيوم 100 ميكروغرام و زنك 25 مغ يومياً مع D3 و K2"
   }
  ],
  "staging_rule": "hold back posts that give a dose, supplement regimen, treatment protocol for a named condition, or infant feeding instructions; they go to staged/ with source text intact"
