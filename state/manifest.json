@@ -16,7 +16,7 @@
   "الكبد والمرارة",
   "الصيام"
  ],
- "published_total": 167,
+ "published_total": 169,
  "published": [
   {
    "slug": "food-intolerance-allergy-gerd",
@@ -1353,11 +1353,27 @@
    "section": "التغذية العلاجية",
    "title": "نصائح غذائية لمرضى استبدال صمامات القلب",
    "post_id": "1031044775704113"
+  },
+  {
+   "slug": "blood-thinning-foods",
+   "n": 168,
+   "date": "8 ديسمبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "أغذية و أعشاب تميع الدم",
+   "post_id": "1028176165990974"
+  },
+  {
+   "slug": "homocysteine-heart",
+   "n": 169,
+   "date": "5 ديسمبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "#الهوموسيستيين #Homocysteine في أمراض القلب - متابعة 2",
+   "post_id": "1026012496207341"
   }
  ],
  "album_position": {
-  "last_photo": "1031044772370780",
-  "date": "12 ديسمبر 2024",
+  "last_photo": "1025315066277084",
+  "date": "5 ديسمبر 2024",
   "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقنية متكررة؛ الحل: افتح /100063958006097/photos/ ثم اضغط Next photo (انتظر 3-4 ثوان حتى يظهر الزر)"
  },
  "skipped": {
@@ -1503,9 +1519,33 @@
    "title": "قواعد غذائية عامة للوقاية من الالتهابات التنفسية :",
    "date": "16 ديسمبر 2024",
    "reason": "جرعات مكملات صريحة: سيلينيوم 100 ميكروغرام و زنك 25 مغ يومياً مع D3 و K2"
+  },
+  {
+   "slug": "aspirin-vs-fish-oil",
+   "title": "مقارنة بين الأسبيرين و زيت السمك في تمييع الدم",
+   "date": "11 ديسمبر 2024",
+   "reason": "جرعات صريحة: أسبيرين 81 ميلليغرام و زيت السمك 500 ميلليغرام"
+  },
+  {
+   "slug": "fish-oil-digestive-enzymes",
+   "title": "زيت السمك Fish Oil بالاجتماع مع الأنزيمات الهاضمة للبروتينات Proteolytic Enzymes خيار طبيعي لتمييع الدم",
+   "date": "10 ديسمبر 2024",
+   "reason": "جرعة زيت السمك 1000 ميلليغرام"
+  },
+  {
+   "slug": "blood-pressure-natural-methods",
+   "title": "وسائل طبيعية لتخفيض ضغط الدم",
+   "date": "7 ديسمبر 2024",
+   "reason": "نظام لخفض ضغط الدم بمقادير محددة (20 حبة لوز، كوب شوندر) و لتخفيض جرعة الأدوية"
+  },
+  {
+   "slug": "artery-clearing-soup",
+   "title": "وصفة حساء للوقاية من انسداد الشرايين",
+   "date": "6 ديسمبر 2024",
+   "reason": "وصفة حساء بمقادير للوقاية من انسداد الشرايين"
   }
  ],
- "staged_count": 23,
+ "staged_count": 27,
  "staging_rule": "hold back posts that give a dose, supplement regimen, treatment protocol for a named condition, or infant feeding instructions; they go to staged/ with source text intact",
  "dosing_scan": "state/dosing-scan.json",
  "queue_next": {},
