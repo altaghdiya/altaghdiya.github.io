@@ -16,7 +16,7 @@
   "الكبد والمرارة",
   "الصيام"
  ],
- "published_total": 196,
+ "published_total": 199,
  "published": [
   {
    "slug": "food-intolerance-allergy-gerd",
@@ -1585,11 +1585,35 @@
    "section": "التغذية العلاجية",
    "title": "دور الأعشاب و التوابل في مواجهة الالتهابات",
    "post_id": "995650179243573"
+  },
+  {
+   "slug": "green-juice-inflammation",
+   "n": 197,
+   "date": "24 أكتوبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "ماذا يفعل العصير الأخضر بالالتهابات لديك ؟",
+   "post_id": "994047029403888"
+  },
+  {
+   "slug": "inflammatory-foods-list",
+   "n": 198,
+   "date": "23 أكتوبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "الأطعمة المسببة للالتهابات",
+   "post_id": "993248552817069"
+  },
+  {
+   "slug": "anti-inflammatory-foods",
+   "n": 199,
+   "date": "22 أكتوبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "الأطعمة التي تحارب الالتهابات",
+   "post_id": "992467412895183"
   }
  ],
  "album_position": {
-  "last_photo": "995650082576916",
-  "date": "26 أكتوبر 2024",
+  "last_photo": "991690716306186",
+  "date": "21 أكتوبر 2024",
   "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقنية متكررة؛ الحل: افتح /100063958006097/photos/ ثم اضغط Next photo (انتظر 3-4 ثوان حتى يظهر الزر)"
  },
  "skipped": {
@@ -1801,9 +1825,15 @@
    "title": "المكملات الغذائية التي تساعد في علاج الالتهابات المزمنة",
    "date": "25 أكتوبر 2024",
    "reason": "جرعات مكملات صريحة للالتهابات المزمنة (1600 ملليغرام زنجبيل و غيره)"
+  },
+  {
+   "slug": "natural-treatment-methods-diet",
+   "title": "طرق العلاج الطبيعية للالتهابات - متابعة",
+   "date": "21 أكتوبر 2024",
+   "reason": "جرعات مكملات صريحة (فيتامين E 100-200 وحدة دولية، كاروتينويدات 10000-15000 وحدة دولية، زيت سمك 2-3 غرام)"
   }
  ],
- "staged_count": 34,
+ "staged_count": 35,
  "staging_rule": "hold back posts that give a dose, supplement regimen, treatment protocol for a named condition, or infant feeding instructions; they go to staged/ with source text intact",
  "dosing_scan": "state/dosing-scan.json",
  "queue_next": {},

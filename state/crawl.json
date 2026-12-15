@@ -630,6 +630,90 @@
    "date": "25 أكتوبر 2024",
    "slug": "inflammation-supplements",
    "post_id": "994874949321096"
+  },
+  "995650079243583": {
+   "status": "published",
+   "date": "26 أكتوبر 2024",
+   "slug": "herbs-spices-inflammation",
+   "post_id": "995650179243573"
+  },
+  "994874895987768": {
+   "status": "staged",
+   "date": "25 أكتوبر 2024",
+   "slug": "inflammation-supplements",
+   "post_id": "994874949321096"
+  },
+  "994874892654435": {
+   "status": "staged",
+   "date": "25 أكتوبر 2024",
+   "slug": "inflammation-supplements",
+   "post_id": "994874949321096"
+  },
+  "994874889321102": {
+   "status": "staged",
+   "date": "25 أكتوبر 2024",
+   "slug": "inflammation-supplements",
+   "post_id": "994874949321096"
+  },
+  "994046989403892": {
+   "status": "published",
+   "date": "24 أكتوبر 2024",
+   "slug": "green-juice-inflammation",
+   "post_id": "994047029403888"
+  },
+  "994046986070559": {
+   "status": "published",
+   "date": "24 أكتوبر 2024",
+   "slug": "green-juice-inflammation",
+   "post_id": "994047029403888"
+  },
+  "993248512817073": {
+   "status": "published",
+   "date": "23 أكتوبر 2024",
+   "slug": "inflammatory-foods-list",
+   "post_id": "993248552817069"
+  },
+  "993248509483740": {
+   "status": "published",
+   "date": "23 أكتوبر 2024",
+   "slug": "inflammatory-foods-list",
+   "post_id": "993248552817069"
+  },
+  "993248506150407": {
+   "status": "published",
+   "date": "23 أكتوبر 2024",
+   "slug": "inflammatory-foods-list",
+   "post_id": "993248552817069"
+  },
+  "993248502817074": {
+   "status": "published",
+   "date": "23 أكتوبر 2024",
+   "slug": "inflammatory-foods-list",
+   "post_id": "993248552817069"
+  },
+  "992467369561854": {
+   "status": "published",
+   "date": "22 أكتوبر 2024",
+   "slug": "anti-inflammatory-foods",
+   "post_id": "992467412895183"
+  },
+  "992467366228521": {
+   "status": "published",
+   "date": "22 أكتوبر 2024",
+   "slug": "anti-inflammatory-foods",
+   "post_id": "992467412895183"
+  },
+  "992467362895188": {
+   "status": "published",
+   "date": "22 أكتوبر 2024",
+   "slug": "anti-inflammatory-foods",
+   "post_id": "992467412895183"
+  },
+  "991690716306186": {
+   "status": "staged",
+   "date": "21 أكتوبر 2024",
+   "slug": "natural-treatment-methods-diet",
+   "post_id": "991690756306182"
   }
  },
  "verified": {
@@ -653,7 +737,7 @@
   }
  },
  "method": "each post page carries permalink.php links to other posts of the page -> breadth-first walk, dedupe by story_fbid",
- "published_total": 196,
+ "published_total": 199,
  "published_slugs": [
   "_template",
   "acrylamide",
@@ -745,7 +829,10 @@
   "focus-damaging-foods",
   "diet-focus-memory",
   "hypoxia-inflammation",
-  "herbs-spices-inflammation"
+  "herbs-spices-inflammation",
+  "green-juice-inflammation",
+  "inflammatory-foods-list",
+  "anti-inflammatory-foods"
  ],
  "pending": {
   "1178513600957229": "مراحل تغذية الرضيع - 2 (13 يونيو)",
@@ -754,8 +841,8 @@
   "1182677497207506": "البدائل النباتية لحليب البقر (18 يونيو)"
  },
  "album_position": {
-  "last_photo": "995650082576916",
-  "date": "26 أكتوبر 2024",
+  "last_photo": "991690716306186",
+  "date": "21 أكتوبر 2024",
   "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقنية متكررة؛ الحل: افتح /100063958006097/photos/ ثم اضغط Next photo (انتظر 3-4 ثوان حتى يظهر الزر)"
  },
  "queue_next": {},
@@ -986,6 +1073,12 @@
    "title": "المكملات الغذائية التي تساعد في علاج الالتهابات المزمنة",
    "date": "25 أكتوبر 2024",
    "reason": "جرعات مكملات صريحة للالتهابات المزمنة (1600 ملليغرام زنجبيل و غيره)"
+  },
+  {
+   "slug": "natural-treatment-methods-diet",
+   "title": "طرق العلاج الطبيعية للالتهابات - متابعة",
+   "date": "21 أكتوبر 2024",
+   "reason": "جرعات مكملات صريحة (فيتامين E 100-200 وحدة دولية، كاروتينويدات 10000-15000 وحدة دولية، زيت سمك 2-3 غرام)"
   }
  ],
  "staging_rule": "hold back posts that give a dose, supplement regimen, treatment protocol for a named condition, or infant feeding instructions; they go to staged/ with source text intact"
