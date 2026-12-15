@@ -3,7 +3,7 @@ slug: melatonin-gallbladder-health
 n: 68
 title: دور الميلاتونين Melatonin في الوقاية من مشاكل المرارة و علاجها
 date: 26 أبريل 2025
-section: التغذية العلاجية
+section: الكبد والمرارة
 source: https://www.facebook.com/100063958006097/posts/1139356914872898/
 image: photos/melatonin-gallbladder-health.jpg
 image_status: own

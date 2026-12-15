@@ -3,7 +3,7 @@ slug: fatty-liver-cleansing-protocol
 n: 67
 title: بروتوكول لتنظيف الكبد من الدهون يعتمد على الملح الإنكليزي و الغريبفروت و زيت الزيتون
 date: 25 أبريل 2025
-section: التغذية العلاجية
+section: الكبد والمرارة
 source: https://www.facebook.com/100063958006097/posts/1138555791619677/
 image: photos/fatty-liver-cleansing-protocol.jpg
 image_status: own

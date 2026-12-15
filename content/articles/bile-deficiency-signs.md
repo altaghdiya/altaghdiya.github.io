@@ -3,7 +3,7 @@ slug: bile-deficiency-signs
 n: 65
 title: كيف نكتشف نقص عصارة الصفراء ؟
 date: 22 أبريل 2025
-section: التغذية العلاجية
+section: الكبد والمرارة
 source: https://www.facebook.com/100063958006097/posts/1135990298542893/
 image: photos/bile-deficiency-signs.jpg
 image_status: own

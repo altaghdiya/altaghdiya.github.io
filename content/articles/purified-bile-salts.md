@@ -3,7 +3,7 @@ slug: purified-bile-salts
 n: 66
 title: فوائد أملاح الصفراء  المنقاة Purified Bile Salts
 date: 23 أبريل 2025
-section: التغذية العلاجية
+section: الكبد والمرارة
 source: https://www.facebook.com/100063958006097/posts/1136867135121876/
 image: photos/purified-bile-salts.jpg
 image_status: own
