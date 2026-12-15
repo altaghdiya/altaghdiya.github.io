@@ -16,7 +16,7 @@
   "الكبد والمرارة",
   "الصيام"
  ],
- "published_total": 183,
+ "published_total": 188,
  "published": [
   {
    "slug": "food-intolerance-allergy-gerd",
@@ -1481,11 +1481,51 @@
    "section": "التغذية العلاجية",
    "title": "البروتينات و صحة الدماغ",
    "post_id": "1010229671118957"
+  },
+  {
+   "slug": "child-appetite-gut-bacteria",
+   "n": 184,
+   "date": "12 نوفمبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "تحسين الشهية عند الأطفال .. للبكتيريا الجيدة دور هام أيضا ً",
+   "post_id": "1008768457931745"
+  },
+  {
+   "slug": "malnutrition-risks",
+   "n": 185,
+   "date": "11 نوفمبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "مخاطر سوء التغذية Malnutrition",
+   "post_id": "1007950891346835"
+  },
+  {
+   "slug": "unexpected-sleep-disorder-causes",
+   "n": 186,
+   "date": "10 نوفمبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "أسباب غير متوقعة لاضطرابات النوم",
+   "post_id": "1007163988092192"
+  },
+  {
+   "slug": "lupus-therapeutic-diet",
+   "n": 187,
+   "date": "7 نوفمبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "النظام الغذائي العلاجي لمرض الذئبة الحمامية",
+   "post_id": "1004774838331107"
+  },
+  {
+   "slug": "lupus-alfalfa",
+   "n": 188,
+   "date": "6 نوفمبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "مرض الذئبة الحمامية Lupus و الألفالفا المنبتة Sprouted Alfalfa",
+   "post_id": "1004036011738323"
   }
  ],
  "album_position": {
-  "last_photo": "1007163858092205",
-  "date": "10 نوفمبر 2024",
+  "last_photo": "1003223628486228",
+  "date": "5 نوفمبر 2024",
   "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقنية متكررة؛ الحل: افتح /100063958006097/photos/ ثم اضغط Next photo (انتظر 3-4 ثوان حتى يظهر الزر)"
  },
  "skipped": {
@@ -1661,15 +1701,25 @@
    "title": "قصور النمو عند الأطفال",
    "date": "13 نوفمبر 2024",
    "reason": "مقال عن قصور النمو عند الأطفال يتضمن توجيهات تغذية للأطفال و الرضع — يحتاج مراجعته قبل النشر"
+  },
+  {
+   "slug": "lupus-hormone-imbalance",
+   "title": "عدم التوازن الهرموني Hormone Imbalance في مرض الذئبة الحمامية و تصحيحه",
+   "date": "9 نوفمبر 2024",
+   "reason": "بروتوكول و جرعات صريحة في مرض الذئبة (200 ميلليغرام، 50-60 ميلليغرام)"
+  },
+  {
+   "slug": "lupus-supplements",
+   "title": "المكملات الغذائية لعلاج مرض الذئبة الحمامية Lupus",
+   "date": "8 نوفمبر 2024",
+   "reason": "جرعات مكملات صريحة لمرض الذئبة (1-10 ميلليغرام، 1000 ميلليغرام)"
   }
  ],
- "staged_count": 28,
+ "staged_count": 30,
  "staging_rule": "hold back posts that give a dose, supplement regimen, treatment protocol for a named condition, or infant feeding instructions; they go to staged/ with source text intact",
  "dosing_scan": "state/dosing-scan.json",
  "queue_next": {
-  "1008768457931745": "12 نوفمبر 2024",
-  "1007950891346835": "11 نوفمبر 2024",
-  "1007163988092192": "10 نوفمبر 2024"
+  "1003223631819561": "5 نوفمبر 2024"
  },
  "disclaimer": {
   "added": "2026-12-15",

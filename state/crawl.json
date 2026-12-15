@@ -457,6 +457,41 @@
    "status": "staged",
    "date": "13 نوفمبر 2024",
    "slug": "child-growth-failure"
+  },
+  "1008768457931745": {
+   "status": "published",
+   "date": "12 نوفمبر 2024",
+   "slug": "child-appetite-gut-bacteria"
+  },
+  "1007950891346835": {
+   "status": "published",
+   "date": "11 نوفمبر 2024",
+   "slug": "malnutrition-risks"
+  },
+  "1007163988092192": {
+   "status": "published",
+   "date": "10 نوفمبر 2024",
+   "slug": "unexpected-sleep-disorder-causes"
+  },
+  "1004774838331107": {
+   "status": "published",
+   "date": "7 نوفمبر 2024",
+   "slug": "lupus-therapeutic-diet"
+  },
+  "1004036011738323": {
+   "status": "published",
+   "date": "6 نوفمبر 2024",
+   "slug": "lupus-alfalfa"
+  },
+  "1006375368171054": {
+   "status": "staged",
+   "date": "9 نوفمبر 2024",
+   "slug": "lupus-hormone-imbalance"
+  },
+  "1005605844914673": {
+   "status": "staged",
+   "date": "8 نوفمبر 2024",
+   "slug": "lupus-supplements"
   }
  },
  "verified": {
@@ -497,6 +532,7 @@
   "caffeine-addiction",
   "calcium-interactions",
   "cancer-prevention-women",
+  "child-appetite-gut-bacteria",
   "chili-peppers",
   "constipation-causes",
   "constipation-complications",
@@ -534,6 +570,9 @@
   "iron-interactions",
   "live-foods-enzymes",
   "low-energy-causes",
+  "lupus-alfalfa",
+  "lupus-therapeutic-diet",
+  "malnutrition-risks",
   "mushroom-ergothioneine",
   "natural-h-pylori-treatment",
   "nitric-oxide",
@@ -554,6 +593,7 @@
   "supplement-naming",
   "supplement-synergy",
   "tonsillitis-children-diet",
+  "unexpected-sleep-disorder-causes",
   "vegetable-ghee",
   "viruses-hypertension",
   "vitamin-c-colds",
@@ -568,14 +608,12 @@
   "1182677497207506": "البدائل النباتية لحليب البقر (18 يونيو)"
  },
  "album_position": {
-  "last_photo": "1007163858092205",
-  "date": "10 نوفمبر 2024",
+  "last_photo": "1003223628486228",
+  "date": "5 نوفمبر 2024",
   "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقنية متكررة؛ الحل: افتح /100063958006097/photos/ ثم اضغط Next photo (انتظر 3-4 ثوان حتى يظهر الزر)"
  },
  "queue_next": {
-  "1008768457931745": "12 نوفمبر 2024",
-  "1007950891346835": "11 نوفمبر 2024",
-  "1007163988092192": "10 نوفمبر 2024"
+  "1003223631819561": "5 نوفمبر 2024"
  },
  "sections": [
   "الارتداد المعدي المريئي",
@@ -768,6 +806,18 @@
    "title": "قصور النمو عند الأطفال",
    "date": "13 نوفمبر 2024",
    "reason": "مقال عن قصور النمو عند الأطفال يتضمن توجيهات تغذية للأطفال و الرضع — يحتاج مراجعته قبل النشر"
+  },
+  {
+   "slug": "lupus-hormone-imbalance",
+   "title": "عدم التوازن الهرموني Hormone Imbalance في مرض الذئبة الحمامية و تصحيحه",
+   "date": "9 نوفمبر 2024",
+   "reason": "بروتوكول و جرعات صريحة في مرض الذئبة (200 ميلليغرام، 50-60 ميلليغرام)"
+  },
+  {
+   "slug": "lupus-supplements",
+   "title": "المكملات الغذائية لعلاج مرض الذئبة الحمامية Lupus",
+   "date": "8 نوفمبر 2024",
+   "reason": "جرعات مكملات صريحة لمرض الذئبة (1-10 ميلليغرام، 1000 ميلليغرام)"
   }
  ],
  "staging_rule": "hold back posts that give a dose, supplement regimen, treatment protocol for a named condition, or infant feeding instructions; they go to staged/ with source text intact"
