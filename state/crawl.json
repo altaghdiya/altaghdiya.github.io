@@ -80,7 +80,7 @@
   }
  },
  "method": "each post page carries permalink.php links to other posts of the page -> breadth-first walk, dedupe by story_fbid",
- "published_total": 47,
+ "published_total": 55,
  "published_slugs": [
   "_template",
   "acrylamide",
@@ -119,15 +119,16 @@
   "1182677497207506": "البدائل النباتية لحليب البقر (18 يونيو)"
  },
  "album_position": {
-  "last_photo": "1158221542986435",
-  "date": "20 مايو 2025"
+  "last_photo": "1151222887019634",
+  "date": "11 مايو 2025"
  },
  "queue_next": {},
  "sections": [
   "الارتداد المعدي المريئي",
   "جرثومة المعدة",
   "التغذية العلاجية",
-  "تغذية الرضع"
+  "تغذية الرضع",
+  "مرض بهجت"
  ],
  "method_note": "album walk: open /100063958006097/photos/<fbid>/ then click [aria-label=\"Next photo\"]; each fbid opens at /100063958006097/posts/<fbid>/ with full text; publish via node publish.mjs then push with base_tree (only changed files)",
  "published_slugs_note": "37 live; تغذية الرضع now holds 15",

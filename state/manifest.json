@@ -10,9 +10,10 @@
   "الارتداد المعدي المريئي",
   "جرثومة المعدة",
   "التغذية العلاجية",
-  "تغذية الرضع"
+  "تغذية الرضع",
+  "مرض بهجت"
  ],
- "published_total": 47,
+ "published_total": 55,
  "published": [
   {
    "slug": "food-intolerance-allergy-gerd",
@@ -389,11 +390,75 @@
    "section": "تغذية الرضع",
    "title": "أسباب تأخر إدرار الحليب عند الأم المرضع",
    "post_id": "1167443765397546"
+  },
+  {
+   "slug": "behcet-introduction",
+   "n": 48,
+   "date": "11 مايو 2025",
+   "section": "مرض بهجت",
+   "title": "#مرض_بهجت #Behcet’s_disease - مقدمة تعريفية - الأعراض و العلامات",
+   "post_id": "1151222887019634"
+  },
+  {
+   "slug": "behcet-causes-risk-factors",
+   "n": 49,
+   "date": "12 مايو 2025",
+   "section": "مرض بهجت",
+   "title": "مرض بهجت Behcet’s disease - الأسباب و عوامل الخطر",
+   "post_id": "1151970786944844"
+  },
+  {
+   "slug": "behcet-diagnosis-treatment",
+   "n": 50,
+   "date": "14 مايو 2025",
+   "section": "مرض بهجت",
+   "title": "مرض بهجت Behçet's disease - التشخيص و العلاج التقليدي",
+   "post_id": "1153475290127727"
+  },
+  {
+   "slug": "behcet-natural-treatment",
+   "n": 51,
+   "date": "15 مايو 2025",
+   "section": "مرض بهجت",
+   "title": "#مرض_بهجت #Behcet's Disease - العلاج الطبيعي - النظام الغذائي المناسب",
+   "post_id": "1154248260050430"
+  },
+  {
+   "slug": "behcet-omega-fatty-acids",
+   "n": 52,
+   "date": "16 مايو 2025",
+   "section": "مرض بهجت",
+   "title": "دور الأحماض الدهنية الأساسية OMEGAs في علاج #مرض_بهجت #Behçet's Disease",
+   "post_id": "1155031043305485"
+  },
+  {
+   "slug": "behcet-vitamin-d3-e-selenium",
+   "n": 53,
+   "date": "17 مايو 2025",
+   "section": "مرض بهجت",
+   "title": "بروتوكول الفيتامين D3 و الفيتامين E و السيلينيوم في علاج #مرض_بهجت #Behçet's disease",
+   "post_id": "1155813243227265"
+  },
+  {
+   "slug": "behcet-gut-health",
+   "n": 54,
+   "date": "18 مايو 2025",
+   "section": "مرض بهجت",
+   "title": "#مرض_بهجت #Behcet's Disease - أهمية علاج الأمعاء الراشحة لتخفيف الأعراض",
+   "post_id": "1156583559816900"
+  },
+  {
+   "slug": "protease-enzymes-mechanism",
+   "n": 55,
+   "date": "19 مايو 2025",
+   "section": "مرض بهجت",
+   "title": "الآلية المرضية للأنزيمات الحالة للبروتينات Proteolytic enzymes في #مرض_بهجت #Behcet's Disease و علاجها",
+   "post_id": "1157407593067830"
   }
  ],
  "album_position": {
-  "last_photo": "1158221542986435",
-  "date": "20 مايو 2025"
+  "last_photo": "1151222887019634",
+  "date": "11 مايو 2025"
  },
  "skipped": {
   "1171684601640129": "تهنئة عيد الأضحى - ليست مقالاً",
