@@ -297,6 +297,36 @@
    "status": "staged",
    "date": "25 ديسمبر 2024",
    "slug": "immunity-recipe-viruses"
+  },
+  "1038376241637633": {
+   "status": "published",
+   "date": "22 ديسمبر 2024",
+   "slug": "propolis-immunity"
+  },
+  "1036927571782500": {
+   "status": "published",
+   "date": "20 ديسمبر 2024",
+   "slug": "tonsillitis-children-diet"
+  },
+  "1034691278672796": {
+   "status": "published",
+   "date": "17 ديسمبر 2024",
+   "slug": "sleep-exercise-infection-prevention"
+  },
+  "1037683085040282": {
+   "status": "staged",
+   "date": "21 ديسمبر 2024",
+   "slug": "seaweed-immunity"
+  },
+  "1036189065189684": {
+   "status": "staged",
+   "date": "19 ديسمبر 2024",
+   "slug": "cold-remedy-recipe"
+  },
+  "1035446381930619": {
+   "status": "staged",
+   "date": "18 ديسمبر 2024",
+   "slug": "honey-cinnamon-immunity"
   }
  },
  "verified": {
@@ -368,11 +398,14 @@
   "oats-diabetes",
   "poor-posture",
   "processed-meat-cancer",
+  "propolis-immunity",
   "red-cabbage",
   "red-no-3",
+  "sleep-exercise-infection-prevention",
   "soy-avoidance",
   "supplement-naming",
   "supplement-synergy",
+  "tonsillitis-children-diet",
   "vegetable-ghee",
   "vitamin-c-colds",
   "walking-after-meals",
@@ -385,8 +418,8 @@
   "1182677497207506": "البدائل النباتية لحليب البقر (18 يونيو)"
  },
  "album_position": {
-  "last_photo": "1038376241637633",
-  "date": "23 ديسمبر 2024",
+  "last_photo": "1033954068746517",
+  "date": "17 ديسمبر 2024",
   "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقنية متكررة؛ الحل: افتح /100063958006097/photos/ ثم اضغط Next photo (انتظر 3-4 ثوان حتى يظهر الزر)"
  },
  "queue_next": {},
@@ -527,6 +560,24 @@
    "title": "وصفة لتقوية المناعة ضد الفيروسات",
    "date": "25 ديسمبر 2024",
    "reason": "وصفة لتقوية المناعة ضد الفيروسات بمقادير محددة"
+  },
+  {
+   "slug": "seaweed-immunity",
+   "title": "الطحالب البحرية من أبرز طرق تقوية المناعة",
+   "date": "21 ديسمبر 2024",
+   "reason": "نظام مكمل: مستخرج الطحالب البحرية Fucoidans مع تخفيض الجرعة و مراقبة الغدة الدرقية"
+  },
+  {
+   "slug": "cold-remedy-recipe",
+   "title": "وصفة سريعة لمواجهة الزكام و نزلات البرد",
+   "date": "19 ديسمبر 2024",
+   "reason": "وصفة بمقادير (50 غرام) لمواجهة الزكام و نزلات البرد"
+  },
+  {
+   "slug": "honey-cinnamon-immunity",
+   "title": "العسل و القرفة لتقوية جهاز المناعة و الوقاية من الالتهابات التنفسية",
+   "date": "18 ديسمبر 2024",
+   "reason": "جرعات صريحة: عسل و قرفة بمقادير و 2000 ميلليغرام"
   }
  ],
  "staging_rule": "hold back posts that give a dose, supplement regimen, treatment protocol for a named condition, or infant feeding instructions; they go to staged/ with source text intact"

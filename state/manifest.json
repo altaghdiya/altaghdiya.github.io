@@ -16,7 +16,7 @@
   "الكبد والمرارة",
   "الصيام"
  ],
- "published_total": 160,
+ "published_total": 163,
  "published": [
   {
    "slug": "food-intolerance-allergy-gerd",
@@ -1297,11 +1297,35 @@
    "section": "التغذية العلاجية",
    "title": "هل من المجدي أخذ الفيتامين C لمواجهة الزكام ؟",
    "post_id": "1039131844895406"
+  },
+  {
+   "slug": "propolis-immunity",
+   "n": 161,
+   "date": "22 ديسمبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "العكبر في المقدمة لتقوية المناعة",
+   "post_id": "1038376241637633"
+  },
+  {
+   "slug": "tonsillitis-children-diet",
+   "n": 162,
+   "date": "20 ديسمبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "التهاب اللوزات المتكرر عند الأطفال - تدابير غذائية",
+   "post_id": "1036927571782500"
+  },
+  {
+   "slug": "sleep-exercise-infection-prevention",
+   "n": 163,
+   "date": "17 ديسمبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "النوم الجيد و الرياضة للوقاية من الالتهابات التنفسية أيضا ً",
+   "post_id": "1034691278672796"
   }
  ],
  "album_position": {
-  "last_photo": "1038376241637633",
-  "date": "23 ديسمبر 2024",
+  "last_photo": "1033954068746517",
+  "date": "17 ديسمبر 2024",
   "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقنية متكررة؛ الحل: افتح /100063958006097/photos/ ثم اضغط Next photo (انتظر 3-4 ثوان حتى يظهر الزر)"
  },
  "skipped": {
@@ -1423,9 +1447,27 @@
    "title": "وصفة لتقوية المناعة ضد الفيروسات",
    "date": "25 ديسمبر 2024",
    "reason": "وصفة لتقوية المناعة ضد الفيروسات بمقادير محددة"
+  },
+  {
+   "slug": "seaweed-immunity",
+   "title": "الطحالب البحرية من أبرز طرق تقوية المناعة",
+   "date": "21 ديسمبر 2024",
+   "reason": "نظام مكمل: مستخرج الطحالب البحرية Fucoidans مع تخفيض الجرعة و مراقبة الغدة الدرقية"
+  },
+  {
+   "slug": "cold-remedy-recipe",
+   "title": "وصفة سريعة لمواجهة الزكام و نزلات البرد",
+   "date": "19 ديسمبر 2024",
+   "reason": "وصفة بمقادير (50 غرام) لمواجهة الزكام و نزلات البرد"
+  },
+  {
+   "slug": "honey-cinnamon-immunity",
+   "title": "العسل و القرفة لتقوية جهاز المناعة و الوقاية من الالتهابات التنفسية",
+   "date": "18 ديسمبر 2024",
+   "reason": "جرعات صريحة: عسل و قرفة بمقادير و 2000 ميلليغرام"
   }
  ],
- "staged_count": 19,
+ "staged_count": 22,
  "staging_rule": "hold back posts that give a dose, supplement regimen, treatment protocol for a named condition, or infant feeding instructions; they go to staged/ with source text intact",
  "dosing_scan": "state/dosing-scan.json",
  "queue_next": {},
