@@ -16,7 +16,7 @@
   "الكبد والمرارة",
   "الصيام"
  ],
- "published_total": 220,
+ "published_total": 223,
  "published": [
   {
    "slug": "food-intolerance-allergy-gerd",
@@ -1777,11 +1777,35 @@
    "section": "التغذية العلاجية",
    "title": "دور الميلاتونين Melatonin في العلاج المبكر لمرض ألزهايمر",
    "post_id": "968641418611116"
+  },
+  {
+   "slug": "exercise-cognitive-decline",
+   "n": 221,
+   "date": "22 سبتمبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "هل يمكن للرياضة أن توقف التدهور الإدراكي Cognitive Decline ؟",
+   "post_id": "967841855357739"
+  },
+  {
+   "slug": "corona-alzheimer-link",
+   "n": 222,
+   "date": "21 سبتمبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "هل تزيد الإصابة بفيروس كورونا من فرص الإصابة بمرض ألزهايمر ؟",
+   "post_id": "967043225437602"
+  },
+  {
+   "slug": "fecal-transplant-alzheimer",
+   "n": 223,
+   "date": "20 سبتمبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "هل يمكن أن تكون عملية نقل البراز Fecal Transplantation جزءاً من علاج مرض ألزهايمر ؟",
+   "post_id": "966268422181749"
   }
  ],
  "album_position": {
-  "last_photo": "968641371944454",
-  "date": "23 سبتمبر 2024",
+  "last_photo": "966268355515089",
+  "date": "20 سبتمبر 2024",
   "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقنية متكررة؛ الحل: افتح /100063958006097/photos/ ثم اضغط Next photo (انتظر 3-4 ثوان حتى يظهر الزر)"
  },
  "skipped": {
