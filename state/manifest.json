@@ -16,7 +16,7 @@
   "الكبد والمرارة",
   "الصيام"
  ],
- "published_total": 199,
+ "published_total": 204,
  "published": [
   {
    "slug": "food-intolerance-allergy-gerd",
@@ -1609,11 +1609,51 @@
    "section": "التغذية العلاجية",
    "title": "الأطعمة التي تحارب الالتهابات",
    "post_id": "992467412895183"
+  },
+  {
+   "slug": "osteoporosis-not-one-protocol",
+   "n": 200,
+   "date": "20 أكتوبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "هشاشة العظام Osteoporosis - العلاج ليس بروتوكولاً موحداً",
+   "post_id": "990916109716980"
+  },
+  {
+   "slug": "natural-treatment-methods",
+   "n": 201,
+   "date": "19 أكتوبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "طرق العلاج الطبيعية للالتهابات - النوم",
+   "post_id": "990090936466164"
+  },
+  {
+   "slug": "systemic-inflammation",
+   "n": 202,
+   "date": "17 أكتوبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "الأمراض الالتهابية و الالتهابات الجهازية Systemic Inflammation",
+   "post_id": "988424343299490"
+  },
+  {
+   "slug": "acute-inflammation",
+   "n": 203,
+   "date": "16 أكتوبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "ما هو الالتهاب الحاد Acute Inflammation و كيف يتحول إلى التهاب مزمن",
+   "post_id": "987555266719731"
+  },
+  {
+   "slug": "inflammation-mental-health",
+   "n": 204,
+   "date": "15 أكتوبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "تأثير الالتهابات على الصحة العقلية Mental Health",
+   "post_id": "986735726801685"
   }
  ],
  "album_position": {
-  "last_photo": "991690716306186",
-  "date": "21 أكتوبر 2024",
+  "last_photo": "986735693468355",
+  "date": "15 أكتوبر 2024",
   "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقنية متكررة؛ الحل: افتح /100063958006097/photos/ ثم اضغط Next photo (انتظر 3-4 ثوان حتى يظهر الزر)"
  },
  "skipped": {

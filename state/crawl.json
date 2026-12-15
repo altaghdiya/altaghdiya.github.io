@@ -714,6 +714,60 @@
    "date": "21 أكتوبر 2024",
    "slug": "natural-treatment-methods-diet",
    "post_id": "991690756306182"
+  },
+  "991690712972853": {
+   "status": "staged",
+   "date": "21 أكتوبر 2024",
+   "slug": "natural-treatment-methods-diet",
+   "post_id": "991690756306182"
+  },
+  "990916079716983": {
+   "status": "published",
+   "date": "20 أكتوبر 2024",
+   "slug": "osteoporosis-not-one-protocol",
+   "post_id": "990916109716980"
+  },
+  "990916076383650": {
+   "status": "published",
+   "date": "20 أكتوبر 2024",
+   "slug": "osteoporosis-not-one-protocol",
+   "post_id": "990916109716980"
+  },
+  "990090916466166": {
+   "status": "published",
+   "date": "19 أكتوبر 2024",
+   "slug": "natural-treatment-methods",
+   "post_id": "990090936466164"
+  },
+  "990090913132833": {
+   "status": "published",
+   "date": "19 أكتوبر 2024",
+   "slug": "natural-treatment-methods",
+   "post_id": "990090936466164"
+  },
+  "988424309966160": {
+   "status": "published",
+   "date": "17 أكتوبر 2024",
+   "slug": "systemic-inflammation",
+   "post_id": "988424343299490"
+  },
+  "988424306632827": {
+   "status": "published",
+   "date": "17 أكتوبر 2024",
+   "slug": "systemic-inflammation",
+   "post_id": "988424343299490"
+  },
+  "987555223386402": {
+   "status": "published",
+   "date": "16 أكتوبر 2024",
+   "slug": "acute-inflammation",
+   "post_id": "987555266719731"
+  },
+  "986735693468355": {
+   "status": "published",
+   "date": "15 أكتوبر 2024",
+   "slug": "inflammation-mental-health",
+   "post_id": "986735726801685"
   }
  },
  "verified": {
@@ -737,7 +791,7 @@
   }
  },
  "method": "each post page carries permalink.php links to other posts of the page -> breadth-first walk, dedupe by story_fbid",
- "published_total": 199,
+ "published_total": 204,
  "published_slugs": [
   "_template",
   "acrylamide",
@@ -832,7 +886,12 @@
   "herbs-spices-inflammation",
   "green-juice-inflammation",
   "inflammatory-foods-list",
-  "anti-inflammatory-foods"
+  "anti-inflammatory-foods",
+  "osteoporosis-not-one-protocol",
+  "natural-treatment-methods",
+  "systemic-inflammation",
+  "acute-inflammation",
+  "inflammation-mental-health"
  ],
  "pending": {
   "1178513600957229": "مراحل تغذية الرضيع - 2 (13 يونيو)",
@@ -841,8 +900,8 @@
   "1182677497207506": "البدائل النباتية لحليب البقر (18 يونيو)"
  },
  "album_position": {
-  "last_photo": "991690716306186",
-  "date": "21 أكتوبر 2024",
+  "last_photo": "986735693468355",
+  "date": "15 أكتوبر 2024",
   "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقنية متكررة؛ الحل: افتح /100063958006097/photos/ ثم اضغط Next photo (انتظر 3-4 ثوان حتى يظهر الزر)"
  },
  "queue_next": {},
