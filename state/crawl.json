@@ -80,7 +80,7 @@
   }
  },
  "method": "each post page carries permalink.php links to other posts of the page -> breadth-first walk, dedupe by story_fbid",
- "published_total": 32,
+ "published_total": 37,
  "published_slugs": [
   "_template",
   "acrylamide",
@@ -122,20 +122,22 @@
   "last_photo": "1168322848642971",
   "date": "1 يونيو 2025"
  },
- "queue_next": {
-  "1173419461466643": "7 يونيو 2025",
-  "1172515794890343": "6 يونيو 2025",
-  "1171684601640129": "5 يونيو 2025",
-  "1170886368386619": "4 يونيو 2025",
-  "1169967221811867": "3 يونيو 2025",
-  "1169148658560390": "2 يونيو 2025",
-  "1168322848642971": "1 يونيو 2025"
- },
+ "queue_next": {},
  "sections": [
   "الارتداد المعدي المريئي",
   "جرثومة المعدة",
   "التغذية العلاجية",
   "تغذية الرضع"
  ],
- "method_note": "album walk: open /100063958006097/photos/<fbid>/ then click [aria-label=\"Next photo\"]; each fbid opens at /100063958006097/posts/<fbid>/ with full text; publish via node publish.mjs then push with base_tree (only changed files)"
+ "method_note": "album walk: open /100063958006097/photos/<fbid>/ then click [aria-label=\"Next photo\"]; each fbid opens at /100063958006097/posts/<fbid>/ with full text; publish via node publish.mjs then push with base_tree (only changed files)",
+ "published_slugs_note": "37 live; تغذية الرضع now holds 15",
+ "skipped": {
+  "1171684601640129": "تهنئة عيد الأضحى - ليست مقالاً",
+  "1173419461466643": "نسخة مصوّرة ثانية لمنشور 7 يونيو المنشور بالفعل"
+ },
+ "wake": {
+  "id": "wakeschedule-01M9VVVZW7GDKTE1GN4BC0CK7B",
+  "interval_minutes": 60,
+  "task_expires": "2026-12-15T10:05:50+02:00"
+ }
 }
