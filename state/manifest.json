@@ -16,7 +16,7 @@
   "الكبد والمرارة",
   "الصيام"
  ],
- "published_total": 132,
+ "published_total": 134,
  "published": [
   {
    "slug": "food-intolerance-allergy-gerd",
@@ -1073,11 +1073,28 @@
    "section": "التغذية العلاجية",
    "title": "هل يساعد فول الصويا في علاج الهبات الساخنة Hot Flashes ؟",
    "post_id": "1081408114001112"
+  },
+  {
+   "slug": "magnesium-interactions",
+   "n": 133,
+   "date": "7 فبراير 2025",
+   "section": "التغذية العلاجية",
+   "title": "تداخلات المغنيزيوم مع المعادن و الأطعمة و الأدوية",
+   "post_id": "1072892918185965"
+  },
+  {
+   "slug": "supplement-drug-interactions",
+   "n": 134,
+   "date": "9 فبراير 2025",
+   "section": "التغذية العلاجية",
+   "title": "أمثلة عن تفاعلات بعض المكملات الغذائية مع أدوية أو مكملات أخرى",
+   "post_id": "1074345371374053"
   }
  ],
  "album_position": {
-  "last_photo": "1075831311225459",
-  "date": "11 فبراير 2025"
+  "last_photo": "1067830805358843",
+  "date": "~6 فبراير 2025",
+  "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقني متكررة؛ الحل: افتح /100063958006097/photos/<fbid>/ ثم اضغط Next photo"
  },
  "skipped": {
   "1171684601640129": "تهنئة عيد الأضحى - ليست مقالاً",
@@ -1112,5 +1129,19 @@
  ],
  "staged_count": 4,
  "staging_rule": "hold back posts that give a dose, supplement regimen, treatment protocol for a named condition, or infant feeding instructions; they go to staged/ with source text intact",
- "dosing_scan": "state/dosing-scan.json"
+ "dosing_scan": "state/dosing-scan.json",
+ "queue_next": {
+  "1067830805358843": "~6 فبراير 2025",
+  "1067830808692176": "~6 فبراير 2025",
+  "1068547615287162": "~8 فبراير 2025",
+  "1068547655287158": "~8 فبراير 2025",
+  "1068547691953821": "~8 فبراير 2025",
+  "1070711995070724": "~9 فبراير 2025",
+  "1070711998404057": "~9 فبراير 2025",
+  "1071429038332353": "~10 فبراير 2025",
+  "1071429041665686": "~10 فبراير 2025",
+  "1072161598259097": "~11 فبراير 2025",
+  "1072161601592430": "~11 فبراير 2025",
+  "1072892914852632": "7 فبراير 2025"
+ }
 }
