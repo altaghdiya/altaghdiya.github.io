@@ -1140,6 +1140,42 @@
    "date": "13 سبتمبر 2024",
    "slug": "diet-alzheimer-prevention",
    "post_id": "960830729392185"
+  },
+  "960075092801082": {
+   "status": "published",
+   "date": "12 سبتمبر 2024",
+   "slug": "mediterranean-diet-alzheimer",
+   "post_id": "960075126134412"
+  },
+  "960075089467749": {
+   "status": "published",
+   "date": "12 سبتمبر 2024",
+   "slug": "mediterranean-diet-alzheimer",
+   "post_id": "960075126134412"
+  },
+  "959317442876847": {
+   "status": "published",
+   "date": "11 سبتمبر 2024",
+   "slug": "alzheimer-prevention-childhood",
+   "post_id": "959317462876845"
+  },
+  "959317439543514": {
+   "status": "published",
+   "date": "11 سبتمبر 2024",
+   "slug": "alzheimer-prevention-childhood",
+   "post_id": "959317462876845"
+  },
+  "958598279615430": {
+   "status": "published",
+   "date": "10 سبتمبر 2024",
+   "slug": "autoimmunity-alzheimer",
+   "post_id": "958598319615426"
+  },
+  "958598276282097": {
+   "status": "published",
+   "date": "10 سبتمبر 2024",
+   "slug": "autoimmunity-alzheimer",
+   "post_id": "958598319615426"
   }
  },
  "verified": {
@@ -1163,7 +1199,7 @@
   }
  },
  "method": "each post page carries permalink.php links to other posts of the page -> breadth-first walk, dedupe by story_fbid",
- "published_total": 230,
+ "published_total": 233,
  "published_slugs": [
   "_template",
   "acrylamide",
@@ -1289,7 +1325,10 @@
   "blueberries-alzheimer",
   "creatine-brain-health",
   "dha-alzheimer",
-  "diet-alzheimer-prevention"
+  "diet-alzheimer-prevention",
+  "mediterranean-diet-alzheimer",
+  "alzheimer-prevention-childhood",
+  "autoimmunity-alzheimer"
  ],
  "pending": {
   "1178513600957229": "مراحل تغذية الرضيع - 2 (13 يونيو)",
@@ -1298,8 +1337,8 @@
   "1182677497207506": "البدائل النباتية لحليب البقر (18 يونيو)"
  },
  "album_position": {
-  "last_photo": "960830652725526",
-  "date": "13 سبتمبر 2024",
+  "last_photo": "958598276282097",
+  "date": "10 سبتمبر 2024",
   "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقنية متكررة؛ الحل: افتح /100063958006097/photos/ ثم اضغط Next photo (انتظر 3-4 ثوان حتى يظهر الزر)"
  },
  "queue_next": {},
