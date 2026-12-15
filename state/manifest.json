@@ -16,7 +16,7 @@
   "الكبد والمرارة",
   "الصيام"
  ],
- "published_total": 105,
+ "published_total": 114,
  "published": [
   {
    "slug": "food-intolerance-allergy-gerd",
@@ -857,15 +857,91 @@
    "section": "التغذية العلاجية",
    "title": "أغذية و عادات غذائية تساهم في ضعف التركيز",
    "post_id": "1108221544653102"
+  },
+  {
+   "slug": "fasting-rules-5",
+   "n": 106,
+   "date": "6 مارس 2025",
+   "section": "الصيام",
+   "title": "قواعد غذائية صحية للصيام 5",
+   "post_id": "1094119099396680"
+  },
+  {
+   "slug": "constipation-in-ramadan",
+   "n": 107,
+   "date": "7 مارس 2025",
+   "section": "الصيام",
+   "title": "#الإمساك_في_رمضان - أخطار و أضرار و أسباب",
+   "post_id": "1094905749318015"
+  },
+  {
+   "slug": "fasting-rules-constipation",
+   "n": 108,
+   "date": "8 مارس 2025",
+   "section": "الصيام",
+   "title": "قواعد غذائية صحية للصيام",
+   "post_id": "1095694549239135"
+  },
+  {
+   "slug": "fasting-rules-suhoor",
+   "n": 109,
+   "date": "9 مارس 2025",
+   "section": "الصيام",
+   "title": "قواعد غذائية صحية للصيام",
+   "post_id": "1096469162495007"
+  },
+  {
+   "slug": "fasting-rules-6",
+   "n": 110,
+   "date": "10 مارس 2025",
+   "section": "الصيام",
+   "title": "قواعد غذائية صحية للصيام 6",
+   "post_id": "1097244739084116"
+  },
+  {
+   "slug": "fasting-and-focus",
+   "n": 111,
+   "date": "11 مارس 2025",
+   "section": "الصيام",
+   "title": "قواعد غذائية صحية للصيام",
+   "post_id": "1098059722335951"
+  },
+  {
+   "slug": "fasting-and-cancer-treatment",
+   "n": 112,
+   "date": "12 مارس 2025",
+   "section": "الصيام",
+   "title": "الصيام يدعم علاج السرطان .. لكن حسب مراحله",
+   "post_id": "1098869055588351"
+  },
+  {
+   "slug": "fasting-health-benefits",
+   "n": 113,
+   "date": "13 مارس 2025",
+   "section": "الصيام",
+   "title": "فوائد صحية للصيام",
+   "post_id": "1099707512171172"
+  },
+  {
+   "slug": "fasting-gut-microbiome",
+   "n": 114,
+   "date": "14 مارس 2025",
+   "section": "الصيام",
+   "title": "تأثير الصيام على الأمعاء و الميكروبيوم Microbiome",
+   "post_id": "1100535555421701"
   }
  ],
  "album_position": {
-  "last_photo": "1102280538580536",
-  "date": "15 مارس 2025"
+  "last_photo": "1094119099396680",
+  "date": "6 مارس 2025"
  },
  "skipped": {
   "1171684601640129": "تهنئة عيد الأضحى - ليست مقالاً",
   "1173419461466643": "نسخة مصوّرة ثانية لمنشور 7 يونيو المنشور بالفعل",
   "1115965100545413": "تهنئة عيد - ليست مقالاً (31 مارس 2025)"
- }
+ },
+ "staged": [],
+ "staged_count": 0,
+ "staging_rule": "hold back posts that give a dose, supplement regimen, treatment protocol for a named condition, or infant feeding instructions; they go to staged/ with source text intact",
+ "dosing_scan": "state/dosing-scan.json"
 }
