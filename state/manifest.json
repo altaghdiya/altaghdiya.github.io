@@ -16,7 +16,7 @@
   "الكبد والمرارة",
   "الصيام"
  ],
- "published_total": 212,
+ "published_total": 216,
  "published": [
   {
    "slug": "food-intolerance-allergy-gerd",
@@ -1713,11 +1713,43 @@
    "section": "التغذية العلاجية",
    "title": "متلازمة الأمعاء الراشحة Leaky Gut Syndrome خلفية مهملة لأمراض عديدة",
    "post_id": "977719211036670"
+  },
+  {
+   "slug": "coffee-addiction",
+   "n": 213,
+   "date": "3 أكتوبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "كيف تتخلص من الإدمان على القهوة",
+   "post_id": "976841707791087"
+  },
+  {
+   "slug": "fermented-foods-local",
+   "n": 214,
+   "date": "2 أكتوبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "الأطعمة المخمرة المحلية",
+   "post_id": "975977311210860"
+  },
+  {
+   "slug": "energy-juice-recipe",
+   "n": 215,
+   "date": "1 أكتوبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "وصفة عصير لتعزيز الطاقة",
+   "post_id": "975127131295878"
+  },
+  {
+   "slug": "biological-age",
+   "n": 216,
+   "date": "27 سبتمبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "مفهوم العمر البيولوجي Biological Age و مدلوله",
+   "post_id": "971909234951001"
   }
  ],
  "album_position": {
-  "last_photo": "977719184370006",
-  "date": "4 أكتوبر 2024",
+  "last_photo": "971909208284337",
+  "date": "27 سبتمبر 2024",
   "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقنية متكررة؛ الحل: افتح /100063958006097/photos/ ثم اضغط Next photo (انتظر 3-4 ثوان حتى يظهر الزر)"
  },
  "skipped": {
