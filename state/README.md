@@ -107,3 +107,14 @@ The parent wants numbers at 00, 06, 12 and 18 only, or immediately on a real wal
 - الصور تُرسل base64 داخل الحمولة (`content/images/<slug>.jpg`)، و الأغلفة تُولَّد محلياً بـ `node gen-covers.mjs` ثم ffmpeg إلى jpg.
 - صفحة «Upload files» في GitHub تعيد تسمية الملفات ببادئة رقمية و التزامها من المتصفح يفشل؛ استخدم محرر الملف الجديد (`new/main?filename=...`) دائماً.
 - الالتزامات التي تصنعها سير العمل تظهر باسم `altaghdiya archive`، و صفحات البناء تُظهرها في تبويب Actions.
+
+## photo id → post id (15 ديسمبر)
+
+منذ 26 أكتوبر 2024 صار معرّف الصورة في الألبوم مختلفاً عن معرّف المنشور، فلم يعد يكفي فتح `photos/<id>/` لقراءة النص. الطريقة التي تعمل:
+
+1. افتح `https://www.facebook.com/100063958006097/photos/<photo_id>/` و انتظر ثانيتين.
+2. نفّذ جافاسكربت على HTML الصفحة يبحث عن `"(post_id|story_fbid|top_level_post_id)":"<digits>"` و يعيد المعرّفات، مع سطر «view post» لقراءة التاريخ. معرّف المنشور هو المعرّف الذي ليس هو معرّف الصورة.
+3. افتح `https://www.facebook.com/100063958006097/posts/<post_id>/` و اقرأ `document.body.innerText` — النص الكامل يظهر بلا تسجيل دخول.
+4. عدة صور للمنشور نفسه أمر طبيعي: احذف التكرار بمعرّف المنشور لا بمعرّف الصورة.
+
+الغلاف لكل مقال يُولَّد محلياً (`node gen-covers.mjs` ثم ffmpeg إلى jpg) و ليس من صور الصفحة.
