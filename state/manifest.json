@@ -1166,5 +1166,21 @@
  "staged_count": 6,
  "staging_rule": "hold back posts that give a dose, supplement regimen, treatment protocol for a named condition, or infant feeding instructions; they go to staged/ with source text intact",
  "dosing_scan": "state/dosing-scan.json",
- "queue_next": {}
+ "queue_next": {},
+ "disclaimer": {
+  "added": "2026-12-15",
+  "text": "**تنبيه:** هذا المحتوى تعليمي عن التغذية، و ليس بديلاً عن استشارة الطبيب أو عن العلاج الذي يصفه. و من يتناول جرعة من أي مكمل غذائي فعليه أن يتأكد منها مع طبيبه.",
+  "slugs": [
+   "behcet-omega-fatty-acids",
+   "behcet-vitamin-d3-e-selenium",
+   "duodenal-ulcer-diet",
+   "eczema-natural-treatment",
+   "fatty-liver-cleansing-protocol",
+   "healing-peptic-ulcer",
+   "infant-formula-requirements",
+   "liver-supplements",
+   "natural-h-pylori-treatment",
+   "vitamin-d3-recovery"
+  ]
+ }
 }
