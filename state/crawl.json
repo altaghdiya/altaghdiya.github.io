@@ -80,5 +80,62 @@
   }
  },
  "method": "each post page carries permalink.php links to other posts of the page -> breadth-first walk, dedupe by story_fbid",
- "published_total": 11
+ "published_total": 32,
+ "published_slugs": [
+  "_template",
+  "acrylamide",
+  "aging-not-old-age",
+  "amino-acid-formula",
+  "antacids-delay-h-pylori",
+  "arsenic-in-rice",
+  "blenderized-liquid-diet",
+  "caffeine-addiction",
+  "digestive-enzymes-h-pylori",
+  "dont-cut-protein",
+  "duodenal-ulcer-diet",
+  "food-as-foundation",
+  "food-intolerance-allergy-gerd",
+  "formula-microbiome",
+  "gerd-introduction",
+  "good-bacteria-fungi",
+  "good-bacteria-h-pylori",
+  "h-pylori-children",
+  "h-pylori-follow-up",
+  "healing-peptic-ulcer",
+  "heart-rate-variability",
+  "hygiene-and-child",
+  "immune-aging",
+  "infant-formula-selection",
+  "infant-nutrition-stages-1",
+  "infant-recurring-illness",
+  "low-energy-causes",
+  "natural-h-pylori-treatment",
+  "soy-avoidance"
+ ],
+ "pending": {
+  "1178513600957229": "مراحل تغذية الرضيع - 2 (13 يونيو)",
+  "1180204010788188": "حليب الأم واللقاحات (15 يونيو)",
+  "1181016557373600": "بدائل حليب البقر (16 يونيو)",
+  "1182677497207506": "البدائل النباتية لحليب البقر (18 يونيو)"
+ },
+ "album_position": {
+  "last_photo": "1168322848642971",
+  "date": "1 يونيو 2025"
+ },
+ "queue_next": {
+  "1173419461466643": "7 يونيو 2025",
+  "1172515794890343": "6 يونيو 2025",
+  "1171684601640129": "5 يونيو 2025",
+  "1170886368386619": "4 يونيو 2025",
+  "1169967221811867": "3 يونيو 2025",
+  "1169148658560390": "2 يونيو 2025",
+  "1168322848642971": "1 يونيو 2025"
+ },
+ "sections": [
+  "الارتداد المعدي المريئي",
+  "جرثومة المعدة",
+  "التغذية العلاجية",
+  "تغذية الرضع"
+ ],
+ "method_note": "album walk: open /100063958006097/photos/<fbid>/ then click [aria-label=\"Next photo\"]; each fbid opens at /100063958006097/posts/<fbid>/ with full text; publish via node publish.mjs then push with base_tree (only changed files)"
 }
