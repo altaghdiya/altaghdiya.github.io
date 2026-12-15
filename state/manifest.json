@@ -16,7 +16,7 @@
   "الكبد والمرارة",
   "الصيام"
  ],
- "published_total": 142,
+ "published_total": 145,
  "published": [
   {
    "slug": "food-intolerance-allergy-gerd",
@@ -1153,6 +1153,30 @@
    "section": "التغذية العلاجية",
    "title": "حافظ على ميكروبيوم الأمعاء Gut Microbiome لديك تكسب صحتك",
    "post_id": "1064161262392464"
+  },
+  {
+   "slug": "diarrhea-treatment",
+   "n": 143,
+   "date": "24 يناير 2025",
+   "section": "التغذية العلاجية",
+   "title": "العلاج الصحيح للإسهال",
+   "post_id": "1062666162541974"
+  },
+  {
+   "slug": "flaxseed-gut-health",
+   "n": 144,
+   "date": "23 يناير 2025",
+   "section": "التغذية العلاجية",
+   "title": "بذر الكتان أفضل غذاء لصحة الأمعاء و التخلص من الإمساك",
+   "post_id": "1061943365947587"
+  },
+  {
+   "slug": "constipation-systemic-causes",
+   "n": 145,
+   "date": "22 يناير 2025",
+   "section": "التغذية العلاجية",
+   "title": "أسباب مرضية جهازية خاصة للإمساك",
+   "post_id": "1061230279352229"
   }
  ],
  "album_position": {
@@ -1201,17 +1225,18 @@
    "title": "تداخلات الزنك مع المعادن و الفيتامينات",
    "date": "6 فبراير 2025",
    "reason": "جرعات صريحة: زنك أكثر من 30 ملغ يومياً، و 15 ملغ زنك مقابل 2 ملغ نحاس"
+  },
+  {
+   "slug": "constipation-natural-treatment",
+   "title": "العلاج الطبيعي للإمساك",
+   "date": "21 يناير 2025",
+   "reason": "بروتوكول مع جرعات: 400 ميلليغرام مغنيزيوم، 20-35 غرام ألياف يومياً"
   }
  ],
- "staged_count": 6,
+ "staged_count": 7,
  "staging_rule": "hold back posts that give a dose, supplement regimen, treatment protocol for a named condition, or infant feeding instructions; they go to staged/ with source text intact",
  "dosing_scan": "state/dosing-scan.json",
- "queue_next": {
-  "1062666162541974": "24 يناير 2025",
-  "1061943365947587": "23 يناير 2025",
-  "1061230279352229": "22 يناير 2025",
-  "1060506179424639": "21 يناير 2025"
- },
+ "queue_next": {},
  "disclaimer": {
   "added": "2026-12-15",
   "text": "**تنبيه:** هذا المحتوى تعليمي عن التغذية، و ليس بديلاً عن استشارة الطبيب أو عن العلاج الذي يصفه. و من يتناول جرعة من أي مكمل غذائي فعليه أن يتأكد منها مع طبيبه.",

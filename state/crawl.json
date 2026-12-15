@@ -142,6 +142,26 @@
    "status": "published",
    "date": "26 يناير 2025",
    "slug": "gut-microbiome-health"
+  },
+  "1062666162541974": {
+   "status": "published",
+   "date": "24 يناير 2025",
+   "slug": "diarrhea-treatment"
+  },
+  "1061943365947587": {
+   "status": "published",
+   "date": "23 يناير 2025",
+   "slug": "flaxseed-gut-health"
+  },
+  "1061230279352229": {
+   "status": "published",
+   "date": "22 يناير 2025",
+   "slug": "constipation-systemic-causes"
+  },
+  "1060506179424639": {
+   "status": "staged",
+   "date": "21 يناير 2025",
+   "slug": "constipation-natural-treatment"
   }
  },
  "verified": {
@@ -165,7 +185,7 @@
   }
  },
  "method": "each post page carries permalink.php links to other posts of the page -> breadth-first walk, dedupe by story_fbid",
- "published_total": 142,
+ "published_total": 145,
  "published_slugs": [
   "_template",
   "acrylamide",
@@ -176,9 +196,12 @@
   "blenderized-liquid-diet",
   "caffeine-addiction",
   "calcium-interactions",
+  "constipation-systemic-causes",
+  "diarrhea-treatment",
   "digestive-enzymes-h-pylori",
   "dont-cut-protein",
   "duodenal-ulcer-diet",
+  "flaxseed-gut-health",
   "food-as-foundation",
   "food-intolerance-allergy-gerd",
   "formula-microbiome",
@@ -216,12 +239,7 @@
   "date": "21 يناير 2025",
   "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقنية متكررة؛ الحل: افتح /100063958006097/photos/ ثم اضغط Next photo (انتظر 3-4 ثوان حتى يظهر الزر)"
  },
- "queue_next": {
-  "1062666162541974": "24 يناير 2025",
-  "1061943365947587": "23 يناير 2025",
-  "1061230279352229": "22 يناير 2025",
-  "1060506179424639": "21 يناير 2025"
- },
+ "queue_next": {},
  "sections": [
   "الارتداد المعدي المريئي",
   "جرثومة المعدة",
@@ -281,6 +299,12 @@
    "title": "تداخلات الزنك مع المعادن و الفيتامينات",
    "date": "6 فبراير 2025",
    "reason": "جرعات صريحة: زنك أكثر من 30 ملغ يومياً، و 15 ملغ زنك مقابل 2 ملغ نحاس"
+  },
+  {
+   "slug": "constipation-natural-treatment",
+   "title": "العلاج الطبيعي للإمساك",
+   "date": "21 يناير 2025",
+   "reason": "بروتوكول مع جرعات: 400 ميلليغرام مغنيزيوم، 20-35 غرام ألياف يومياً"
   }
  ],
  "staging_rule": "hold back posts that give a dose, supplement regimen, treatment protocol for a named condition, or infant feeding instructions; they go to staged/ with source text intact"
