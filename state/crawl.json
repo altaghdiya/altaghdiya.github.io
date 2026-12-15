@@ -1032,6 +1032,54 @@
    "date": "20 سبتمبر 2024",
    "slug": "fecal-transplant-alzheimer",
    "post_id": "966268422181749"
+  },
+  "965475782261013": {
+   "status": "published",
+   "date": "19 سبتمبر 2024",
+   "slug": "gut-microbiome-alzheimer",
+   "post_id": "965475805594344"
+  },
+  "965475778927680": {
+   "status": "published",
+   "date": "19 سبتمبر 2024",
+   "slug": "gut-microbiome-alzheimer",
+   "post_id": "965475805594344"
+  },
+  "964716859003572": {
+   "status": "published",
+   "date": "18 سبتمبر 2024",
+   "slug": "glutathione-alzheimer",
+   "post_id": "964716889003569"
+  },
+  "964716855670239": {
+   "status": "published",
+   "date": "18 سبتمبر 2024",
+   "slug": "glutathione-alzheimer",
+   "post_id": "964716889003569"
+  },
+  "963893165752608": {
+   "status": "published",
+   "date": "17 سبتمبر 2024",
+   "slug": "olive-oil-alzheimer",
+   "post_id": "963893212419270"
+  },
+  "963893162419275": {
+   "status": "published",
+   "date": "17 سبتمبر 2024",
+   "slug": "olive-oil-alzheimer",
+   "post_id": "963893212419270"
+  },
+  "963109855830939": {
+   "status": "published",
+   "date": "16 سبتمبر 2024",
+   "slug": "blueberries-alzheimer",
+   "post_id": "963109882497603"
+  },
+  "963109852497606": {
+   "status": "published",
+   "date": "16 سبتمبر 2024",
+   "slug": "blueberries-alzheimer",
+   "post_id": "963109882497603"
   }
  },
  "verified": {
@@ -1055,7 +1103,7 @@
   }
  },
  "method": "each post page carries permalink.php links to other posts of the page -> breadth-first walk, dedupe by story_fbid",
- "published_total": 223,
+ "published_total": 227,
  "published_slugs": [
   "_template",
   "acrylamide",
@@ -1174,7 +1222,11 @@
   "melatonin-alzheimer",
   "exercise-cognitive-decline",
   "corona-alzheimer-link",
-  "fecal-transplant-alzheimer"
+  "fecal-transplant-alzheimer",
+  "gut-microbiome-alzheimer",
+  "glutathione-alzheimer",
+  "olive-oil-alzheimer",
+  "blueberries-alzheimer"
  ],
  "pending": {
   "1178513600957229": "مراحل تغذية الرضيع - 2 (13 يونيو)",
@@ -1183,8 +1235,8 @@
   "1182677497207506": "البدائل النباتية لحليب البقر (18 يونيو)"
  },
  "album_position": {
-  "last_photo": "966268355515089",
-  "date": "20 سبتمبر 2024",
+  "last_photo": "963109852497606",
+  "date": "16 سبتمبر 2024",
   "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقنية متكررة؛ الحل: افتح /100063958006097/photos/ ثم اضغط Next photo (انتظر 3-4 ثوان حتى يظهر الزر)"
  },
  "queue_next": {},
