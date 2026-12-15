@@ -16,7 +16,7 @@
   "الكبد والمرارة",
   "الصيام"
  ],
- "published_total": 174,
+ "published_total": 179,
  "published": [
   {
    "slug": "food-intolerance-allergy-gerd",
@@ -1409,11 +1409,51 @@
    "section": "التغذية العلاجية",
    "title": "الرياضة ركن أساسي كعلاج و وقاية",
    "post_id": "1017065950435329"
+  },
+  {
+   "slug": "sodium-bicarbonate-athletic",
+   "n": 175,
+   "date": "21 نوفمبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "بيكربونات الصوديوم Sodium Bicarbonate لتحسين الأداء الرياضي",
+   "post_id": "1015561320585792"
+  },
+  {
+   "slug": "brain-friendly-foods",
+   "n": 176,
+   "date": "20 نوفمبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "الأطعمة الصديقة للدماغ",
+   "post_id": "1014715357337055"
+  },
+  {
+   "slug": "antibiotics-with-vaccines",
+   "n": 177,
+   "date": "19 نوفمبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "لماذا يشكل إعطاء مضا.دات ال.حيوية بالتزامن مع اللق.احا.ت للأطفال خطيئة طبية كبرى ؟",
+   "post_id": "1013933607415230"
+  },
+  {
+   "slug": "skin-radiance-diet",
+   "n": 178,
+   "date": "18 نوفمبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "الغذاء و نظام الحياة الصحي من أجل #نضارة_البشرة",
+   "post_id": "1013192854155972"
+  },
+  {
+   "slug": "live-foods-enzymes",
+   "n": 179,
+   "date": "17 نوفمبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "الأنزيمات Enzymes و ضرورة تناول الأطعمة \" الحية \"",
+   "post_id": "1012416844233573"
   }
  ],
  "album_position": {
-  "last_photo": "1015561320585792",
-  "date": "22 نوفمبر 2024",
+  "last_photo": "1011704167638174",
+  "date": "16 نوفمبر 2024",
   "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقنية متكررة؛ الحل: افتح /100063958006097/photos/ ثم اضغط Next photo (انتظر 3-4 ثوان حتى يظهر الزر)"
  },
  "skipped": {
@@ -1589,7 +1629,8 @@
  "staging_rule": "hold back posts that give a dose, supplement regimen, treatment protocol for a named condition, or infant feeding instructions; they go to staged/ with source text intact",
  "dosing_scan": "state/dosing-scan.json",
  "queue_next": {
-  "1016317883843469": "22 نوفمبر 2024"
+  "1016317883843469": "22 نوفمبر 2024",
+  "1011704170971507": "16 نوفمبر 2024"
  },
  "disclaimer": {
   "added": "2026-12-15",
