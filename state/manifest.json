@@ -16,7 +16,7 @@
   "الكبد والمرارة",
   "الصيام"
  ],
- "published_total": 206,
+ "published_total": 209,
  "published": [
   {
    "slug": "food-intolerance-allergy-gerd",
@@ -1665,11 +1665,35 @@
    "section": "التغذية العلاجية",
    "title": "علاقة سرطان الثدي بميكروبيوم الأمعاء",
    "post_id": "984254933716431"
+  },
+  {
+   "slug": "breast-cancer-prevention-apigenin",
+   "n": 207,
+   "date": "10 أكتوبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "حول الوقاية من سرطان الثدي Breast Cancer - متابعة 1",
+   "post_id": "982465107228747"
+  },
+  {
+   "slug": "breast-cancer-prevention-diet-intro",
+   "n": 208,
+   "date": "9 أكتوبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "حول الوقاية من سرطان الثدي",
+   "post_id": "981611807314077"
+  },
+  {
+   "slug": "nutrient-density-over-calories",
+   "n": 209,
+   "date": "8 أكتوبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "بدلاً من عد السعرات الحرارية عليك أن تعد المغذيات و المكونات الكيميائية",
+   "post_id": "980838467391411"
   }
  ],
  "album_position": {
-  "last_photo": "983354893806435",
-  "date": "11 أكتوبر 2024",
+  "last_photo": "980062670802324",
+  "date": "7 أكتوبر 2024",
   "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقنية متكررة؛ الحل: افتح /100063958006097/photos/ ثم اضغط Next photo (انتظر 3-4 ثوان حتى يظهر الزر)"
  },
  "skipped": {
@@ -1899,9 +1923,15 @@
    "title": "في الوقاية من سرطان الثدي Breast Cancer - متابعة 2",
    "date": "11 أكتوبر 2024",
    "reason": "مقادير و بروتوكول وقائي لسرطان الثدي (50-100 غرام بيلبيري، ملعقتان من خليط قشر الليمون، ملعقة حبة البركة مع ملعقتين بذر كتان يومياً، رفع جرعة الثايموكوينون)"
+  },
+  {
+   "slug": "leaky-gut-protocol",
+   "title": "أسس العلاج الطبيعي لمتلازمة الأمعاء الراشحة Leaky Gut Syndrome",
+   "date": "7 أكتوبر 2024",
+   "reason": "بروتوكول علاجي لحالة مسمّاة (متلازمة الأمعاء الراشحة): مكملات بروبيوتيك و بريبيوتيك و فيتامين D3 و أوميغا 3 و جلوتامين ضمن خطوات علاجية — يحتاج مراجعة"
   }
  ],
- "staged_count": 37,
+ "staged_count": 38,
  "staging_rule": "hold back posts that give a dose, supplement regimen, treatment protocol for a named condition, or infant feeding instructions; they go to staged/ with source text intact",
  "dosing_scan": "state/dosing-scan.json",
  "queue_next": {},

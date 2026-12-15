@@ -804,6 +804,60 @@
    "date": "11 أكتوبر 2024",
    "slug": "breast-cancer-prevention-foods-2",
    "post_id": "983354920473099"
+  },
+  "983354803806444": {
+   "status": "staged",
+   "date": "11 أكتوبر 2024",
+   "slug": "breast-cancer-prevention-foods-2",
+   "post_id": "983354920473099"
+  },
+  "983354767139781": {
+   "status": "staged",
+   "date": "11 أكتوبر 2024",
+   "slug": "breast-cancer-prevention-foods-2",
+   "post_id": "983354920473099"
+  },
+  "982465077228750": {
+   "status": "published",
+   "date": "10 أكتوبر 2024",
+   "slug": "breast-cancer-prevention-apigenin",
+   "post_id": "982465107228747"
+  },
+  "982465073895417": {
+   "status": "published",
+   "date": "10 أكتوبر 2024",
+   "slug": "breast-cancer-prevention-apigenin",
+   "post_id": "982465107228747"
+  },
+  "981611763980748": {
+   "status": "published",
+   "date": "9 أكتوبر 2024",
+   "slug": "breast-cancer-prevention-diet-intro",
+   "post_id": "981611807314077"
+  },
+  "981611710647420": {
+   "status": "published",
+   "date": "9 أكتوبر 2024",
+   "slug": "breast-cancer-prevention-diet-intro",
+   "post_id": "981611807314077"
+  },
+  "980838434058081": {
+   "status": "published",
+   "date": "8 أكتوبر 2024",
+   "slug": "nutrient-density-over-calories",
+   "post_id": "980838467391411"
+  },
+  "980838370724754": {
+   "status": "published",
+   "date": "8 أكتوبر 2024",
+   "slug": "nutrient-density-over-calories",
+   "post_id": "980838467391411"
+  },
+  "980062670802324": {
+   "status": "staged",
+   "date": "7 أكتوبر 2024",
+   "slug": "leaky-gut-protocol",
+   "post_id": "980062720802319"
   }
  },
  "verified": {
@@ -827,7 +881,7 @@
   }
  },
  "method": "each post page carries permalink.php links to other posts of the page -> breadth-first walk, dedupe by story_fbid",
- "published_total": 206,
+ "published_total": 209,
  "published_slugs": [
   "_template",
   "acrylamide",
@@ -929,7 +983,10 @@
   "acute-inflammation",
   "inflammation-mental-health",
   "inflammation-introduction",
-  "breast-cancer-gut-microbiome"
+  "breast-cancer-gut-microbiome",
+  "breast-cancer-prevention-apigenin",
+  "breast-cancer-prevention-diet-intro",
+  "nutrient-density-over-calories"
  ],
  "pending": {
   "1178513600957229": "مراحل تغذية الرضيع - 2 (13 يونيو)",
@@ -938,8 +995,8 @@
   "1182677497207506": "البدائل النباتية لحليب البقر (18 يونيو)"
  },
  "album_position": {
-  "last_photo": "983354893806435",
-  "date": "11 أكتوبر 2024",
+  "last_photo": "980062670802324",
+  "date": "7 أكتوبر 2024",
   "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقنية متكررة؛ الحل: افتح /100063958006097/photos/ ثم اضغط Next photo (انتظر 3-4 ثوان حتى يظهر الزر)"
  },
  "queue_next": {},
@@ -1188,6 +1245,12 @@
    "title": "في الوقاية من سرطان الثدي Breast Cancer - متابعة 2",
    "date": "11 أكتوبر 2024",
    "reason": "مقادير و بروتوكول وقائي لسرطان الثدي (50-100 غرام بيلبيري، ملعقتان من خليط قشر الليمون، ملعقة حبة البركة مع ملعقتين بذر كتان يومياً، رفع جرعة الثايموكوينون)"
+  },
+  {
+   "slug": "leaky-gut-protocol",
+   "title": "أسس العلاج الطبيعي لمتلازمة الأمعاء الراشحة Leaky Gut Syndrome",
+   "date": "7 أكتوبر 2024",
+   "reason": "بروتوكول علاجي لحالة مسمّاة (متلازمة الأمعاء الراشحة): مكملات بروبيوتيك و بريبيوتيك و فيتامين D3 و أوميغا 3 و جلوتامين ضمن خطوات علاجية — يحتاج مراجعة"
   }
  ],
  "staging_rule": "hold back posts that give a dose, supplement regimen, treatment protocol for a named condition, or infant feeding instructions; they go to staged/ with source text intact"
