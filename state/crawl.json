@@ -57,6 +57,66 @@
    "date": "Tuesday, July 1, 2025 at 8:20 PM",
    "title": "ما هي مادة الأكريلاميد Acrylamide",
    "slug": "acrylamide"
+  },
+  "1067830805358843": {
+   "status": "staged",
+   "date": "31 يناير 2025",
+   "slug": "posture-and-nutrition"
+  },
+  "1067830808692176": {
+   "status": "staged",
+   "date": "31 يناير 2025",
+   "slug": "posture-and-nutrition"
+  },
+  "1068547615287162": {
+   "status": "published",
+   "date": "1 فبراير 2025",
+   "slug": "supplement-synergy"
+  },
+  "1068547655287158": {
+   "status": "published",
+   "date": "1 فبراير 2025",
+   "slug": "supplement-synergy"
+  },
+  "1068547691953821": {
+   "status": "published",
+   "date": "1 فبراير 2025",
+   "slug": "supplement-synergy"
+  },
+  "1070711995070724": {
+   "status": "published",
+   "date": "4 فبراير 2025",
+   "slug": "calcium-interactions"
+  },
+  "1070711998404057": {
+   "status": "published",
+   "date": "4 فبراير 2025",
+   "slug": "calcium-interactions"
+  },
+  "1071429038332353": {
+   "status": "published",
+   "date": "5 فبراير 2025",
+   "slug": "iron-interactions"
+  },
+  "1071429041665686": {
+   "status": "published",
+   "date": "5 فبراير 2025",
+   "slug": "iron-interactions"
+  },
+  "1072161598259097": {
+   "status": "staged",
+   "date": "6 فبراير 2025",
+   "slug": "zinc-interactions"
+  },
+  "1072161601592430": {
+   "status": "staged",
+   "date": "6 فبراير 2025",
+   "slug": "zinc-interactions"
+  },
+  "1072892914852632": {
+   "status": "published",
+   "date": "7 فبراير 2025",
+   "slug": "magnesium-interactions"
   }
  },
  "verified": {
@@ -80,7 +140,7 @@
   }
  },
  "method": "each post page carries permalink.php links to other posts of the page -> breadth-first walk, dedupe by story_fbid",
- "published_total": 134,
+ "published_total": 137,
  "published_slugs": [
   "_template",
   "acrylamide",
@@ -90,6 +150,7 @@
   "arsenic-in-rice",
   "blenderized-liquid-diet",
   "caffeine-addiction",
+  "calcium-interactions",
   "digestive-enzymes-h-pylori",
   "dont-cut-protein",
   "duodenal-ulcer-diet",
@@ -108,9 +169,11 @@
   "infant-formula-selection",
   "infant-nutrition-stages-1",
   "infant-recurring-illness",
+  "iron-interactions",
   "low-energy-causes",
   "natural-h-pylori-treatment",
-  "soy-avoidance"
+  "soy-avoidance",
+  "supplement-synergy"
  ],
  "pending": {
   "1178513600957229": "مراحل تغذية الرضيع - 2 (13 يونيو)",
@@ -119,24 +182,11 @@
   "1182677497207506": "البدائل النباتية لحليب البقر (18 يونيو)"
  },
  "album_position": {
-  "last_photo": "1067830805358843",
-  "date": "~6 فبراير 2025",
-  "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقني متكررة؛ الحل: افتح /100063958006097/photos/<fbid>/ ثم اضغط Next photo"
+  "last_photo": "1072892914852632",
+  "date": "7 فبراير 2025",
+  "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقنية متكررة؛ الحل: افتح /100063958006097/photos/ ثم اضغط Next photo"
  },
- "queue_next": {
-  "1067830805358843": "~6 فبراير 2025",
-  "1067830808692176": "~6 فبراير 2025",
-  "1068547615287162": "~8 فبراير 2025",
-  "1068547655287158": "~8 فبراير 2025",
-  "1068547691953821": "~8 فبراير 2025",
-  "1070711995070724": "~9 فبراير 2025",
-  "1070711998404057": "~9 فبراير 2025",
-  "1071429038332353": "~10 فبراير 2025",
-  "1071429041665686": "~10 فبراير 2025",
-  "1072161598259097": "~11 فبراير 2025",
-  "1072161601592430": "~11 فبراير 2025",
-  "1072892914852632": "7 فبراير 2025"
- },
+ "queue_next": {},
  "sections": [
   "الارتداد المعدي المريئي",
   "جرثومة المعدة",
@@ -184,6 +234,18 @@
    "title": "هل هناك معايير موحدة لاختيار مكملات المعادن و الفيتامينات و جرعاتها ؟",
    "date": "11 فبراير 2025",
    "reason": "الجرعات اليومية الموصى بها (RDA) للمكملات"
+  },
+  {
+   "slug": "posture-and-nutrition",
+   "title": "ما علاقة وضعية الوقوف السيئة بالتغذية ؟",
+   "date": "31 يناير 2025",
+   "reason": "نظام مكملات: أعشاب بالتناوب و المداورة + مكمل ريسفيراترول"
+  },
+  {
+   "slug": "zinc-interactions",
+   "title": "تداخلات الزنك مع المعادن و الفيتامينات",
+   "date": "6 فبراير 2025",
+   "reason": "جرعات صريحة: زنك أكثر من 30 ملغ يومياً، و 15 ملغ زنك مقابل 2 ملغ نحاس"
   }
  ],
  "staging_rule": "hold back posts that give a dose, supplement regimen, treatment protocol for a named condition, or infant feeding instructions; they go to staged/ with source text intact"
