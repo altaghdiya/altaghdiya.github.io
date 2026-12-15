@@ -16,7 +16,7 @@
   "الكبد والمرارة",
   "الصيام"
  ],
- "published_total": 114,
+ "published_total": 120,
  "published": [
   {
    "slug": "food-intolerance-allergy-gerd",
@@ -929,19 +929,74 @@
    "section": "الصيام",
    "title": "تأثير الصيام على الأمعاء و الميكروبيوم Microbiome",
    "post_id": "1100535555421701"
+  },
+  {
+   "slug": "andropause",
+   "n": 115,
+   "date": "26 فبراير 2025",
+   "section": "التغذية العلاجية",
+   "title": "#سن_اليأس_عند_الرجال #Andropause",
+   "post_id": "1087726256702631"
+  },
+  {
+   "slug": "fasting-mistakes",
+   "n": 116,
+   "date": "1 مارس 2025",
+   "section": "الصيام",
+   "title": "أخطاء غذائية تقلب فوائد الصيام إلى أضرار",
+   "post_id": "1090145823127341"
+  },
+  {
+   "slug": "fasting-rules-1",
+   "n": 117,
+   "date": "2 مارس 2025",
+   "section": "الصيام",
+   "title": "قواعد غذائية صحية للصيام 1",
+   "post_id": "1090923963049527"
+  },
+  {
+   "slug": "fasting-rules-2",
+   "n": 118,
+   "date": "3 مارس 2025",
+   "section": "الصيام",
+   "title": "قواعد صحية غذائية للصيام 2",
+   "post_id": "1091700916305165"
+  },
+  {
+   "slug": "fasting-rules-3",
+   "n": 119,
+   "date": "4 مارس 2025",
+   "section": "الصيام",
+   "title": "قواعد غذائية صحية للصيام 3",
+   "post_id": "1092516579556932"
+  },
+  {
+   "slug": "fasting-rules-4",
+   "n": 120,
+   "date": "5 مارس 2025",
+   "section": "الصيام",
+   "title": "قواعد غذائية صحية للصيام 4",
+   "post_id": "1093334119475178"
   }
  ],
  "album_position": {
-  "last_photo": "1094119099396680",
-  "date": "6 مارس 2025"
+  "last_photo": "1087726256702631",
+  "date": "26 فبراير 2025"
  },
  "skipped": {
   "1171684601640129": "تهنئة عيد الأضحى - ليست مقالاً",
   "1173419461466643": "نسخة مصوّرة ثانية لمنشور 7 يونيو المنشور بالفعل",
   "1115965100545413": "تهنئة عيد - ليست مقالاً (31 مارس 2025)"
  },
- "staged": [],
- "staged_count": 0,
+ "staged": [
+  {
+   "slug": "menopause-nutrition",
+   "title": "نصائح غذائية للسيدات في سن اليأس Menopause",
+   "date": "27 فبراير 2025",
+   "reason": "جرعة مكمل: حامض ألفا ليبويك 150 ميلليغرام + تعويض B12 بحقن"
+  }
+ ],
+ "staged_count": 1,
  "staging_rule": "hold back posts that give a dose, supplement regimen, treatment protocol for a named condition, or infant feeding instructions; they go to staged/ with source text intact",
  "dosing_scan": "state/dosing-scan.json"
 }

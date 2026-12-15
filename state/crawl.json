@@ -80,7 +80,7 @@
   }
  },
  "method": "each post page carries permalink.php links to other posts of the page -> breadth-first walk, dedupe by story_fbid",
- "published_total": 114,
+ "published_total": 120,
  "published_slugs": [
   "_template",
   "acrylamide",
@@ -119,8 +119,8 @@
   "1182677497207506": "البدائل النباتية لحليب البقر (18 يونيو)"
  },
  "album_position": {
-  "last_photo": "1094119099396680",
-  "date": "6 مارس 2025"
+  "last_photo": "1087726256702631",
+  "date": "26 فبراير 2025"
  },
  "queue_next": {},
  "sections": [
@@ -146,6 +146,13 @@
   "task_expires": "2026-12-15T10:05:50+02:00"
  },
  "note_deletions": "when a slug is renamed, the old docs/ path must be deleted on GitHub with a tree entry sha:null; the push script only sends changed files",
- "staged": [],
+ "staged": [
+  {
+   "slug": "menopause-nutrition",
+   "title": "نصائح غذائية للسيدات في سن اليأس Menopause",
+   "date": "27 فبراير 2025",
+   "reason": "جرعة مكمل: حامض ألفا ليبويك 150 ميلليغرام + تعويض B12 بحقن"
+  }
+ ],
  "staging_rule": "hold back posts that give a dose, supplement regimen, treatment protocol for a named condition, or infant feeding instructions; they go to staged/ with source text intact"
 }
