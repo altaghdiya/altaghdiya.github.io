@@ -182,6 +182,31 @@
    "status": "published",
    "date": "17 يناير 2025",
    "slug": "vegetable-ghee"
+  },
+  "1056022366539687": {
+   "status": "published",
+   "date": "15 يناير 2025",
+   "slug": "mushroom-ergothioneine"
+  },
+  "1055284923280098": {
+   "status": "published",
+   "date": "14 يناير 2025",
+   "slug": "red-cabbage"
+  },
+  "1054555663353024": {
+   "status": "published",
+   "date": "13 يناير 2025",
+   "slug": "chili-peppers"
+  },
+  "1053859210089336": {
+   "status": "published",
+   "date": "12 يناير 2025",
+   "slug": "oats-diabetes"
+  },
+  "1056795916462332": {
+   "status": "staged",
+   "date": "16 يناير 2025",
+   "slug": "prostate-prevention-recipe"
   }
  },
  "verified": {
@@ -205,7 +230,7 @@
   }
  },
  "method": "each post page carries permalink.php links to other posts of the page -> breadth-first walk, dedupe by story_fbid",
- "published_total": 149,
+ "published_total": 153,
  "published_slugs": [
   "_template",
   "acrylamide",
@@ -216,6 +241,7 @@
   "blenderized-liquid-diet",
   "caffeine-addiction",
   "calcium-interactions",
+  "chili-peppers",
   "constipation-causes",
   "constipation-complications",
   "constipation-systemic-causes",
@@ -242,10 +268,13 @@
   "infant-recurring-illness",
   "iron-interactions",
   "low-energy-causes",
+  "mushroom-ergothioneine",
   "natural-h-pylori-treatment",
   "nitric-oxide",
+  "oats-diabetes",
   "poor-posture",
   "processed-meat-cancer",
+  "red-cabbage",
   "red-no-3",
   "soy-avoidance",
   "supplement-naming",
@@ -259,11 +288,13 @@
   "1182677497207506": "البدائل النباتية لحليب البقر (18 يونيو)"
  },
  "album_position": {
-  "last_photo": "1056795916462332",
-  "date": "17 يناير 2025",
+  "last_photo": "1051615790313678",
+  "date": "10 يناير 2025",
   "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقنية متكررة؛ الحل: افتح /100063958006097/photos/ ثم اضغط Next photo (انتظر 3-4 ثوان حتى يظهر الزر)"
  },
- "queue_next": {},
+ "queue_next": {
+  "1052428526899071": "10 يناير 2025"
+ },
  "sections": [
   "الارتداد المعدي المريئي",
   "جرثومة المعدة",
@@ -329,6 +360,12 @@
    "title": "العلاج الطبيعي للإمساك",
    "date": "21 يناير 2025",
    "reason": "بروتوكول مع جرعات: 400 ميلليغرام مغنيزيوم، 20-35 غرام ألياف يومياً"
+  },
+  {
+   "slug": "prostate-prevention-recipe",
+   "title": "وصفة للوقاية من تضخم البروستات و أورامها",
+   "date": "16 يناير 2025",
+   "reason": "وصفة بمقادير لوقاية من حالة مرضية محددة (تضخم البروستات)"
   }
  ],
  "staging_rule": "hold back posts that give a dose, supplement regimen, treatment protocol for a named condition, or infant feeding instructions; they go to staged/ with source text intact"
