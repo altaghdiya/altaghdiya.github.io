@@ -80,7 +80,7 @@
   }
  },
  "method": "each post page carries permalink.php links to other posts of the page -> breadth-first walk, dedupe by story_fbid",
- "published_total": 120,
+ "published_total": 125,
  "published_slugs": [
   "_template",
   "acrylamide",
@@ -119,8 +119,8 @@
   "1182677497207506": "البدائل النباتية لحليب البقر (18 يونيو)"
  },
  "album_position": {
-  "last_photo": "1087726256702631",
-  "date": "26 فبراير 2025"
+  "last_photo": "1082246840583906",
+  "date": "19 فبراير 2025"
  },
  "queue_next": {},
  "sections": [
@@ -152,6 +152,18 @@
    "title": "نصائح غذائية للسيدات في سن اليأس Menopause",
    "date": "27 فبراير 2025",
    "reason": "جرعة مكمل: حامض ألفا ليبويك 150 ميلليغرام + تعويض B12 بحقن"
+  },
+  {
+   "slug": "chlorophyll-body-odor",
+   "title": "دور الكلوروفيل Chlorophyll في التخلص من رائحة الجسم الكريهة",
+   "date": "20 فبراير 2025",
+   "reason": "جرعة الكلوروفيل: 100 ميلليغرام"
+  },
+  {
+   "slug": "progesterone-selenium",
+   "title": "أهمية تحسين إفراز البروجسترون progesterone للوقاية من الأورام",
+   "date": "25 فبراير 2025",
+   "reason": "جرعة مكمل السيلينيوم: ١٠٠-٢٠٠ ميكروغرام"
   }
  ],
  "staging_rule": "hold back posts that give a dose, supplement regimen, treatment protocol for a named condition, or infant feeding instructions; they go to staged/ with source text intact"

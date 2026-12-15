@@ -16,7 +16,7 @@
   "الكبد والمرارة",
   "الصيام"
  ],
- "published_total": 120,
+ "published_total": 125,
  "published": [
   {
    "slug": "food-intolerance-allergy-gerd",
@@ -977,11 +977,51 @@
    "section": "الصيام",
    "title": "قواعد غذائية صحية للصيام 4",
    "post_id": "1093334119475178"
+  },
+  {
+   "slug": "antioxidants-energy",
+   "n": 121,
+   "date": "19 فبراير 2025",
+   "section": "التغذية العلاجية",
+   "title": "تزود بمضادات الأكسدة Antioxidants لتحسين طاقتك الجسدية و الذهنية",
+   "post_id": "1082246840583906"
+  },
+  {
+   "slug": "resistant-starch",
+   "n": 122,
+   "date": "21 فبراير 2025",
+   "section": "التغذية العلاجية",
+   "title": "النشاء المقاوم Resistant Starch أهميته و فوائده",
+   "post_id": "1083907627084494"
+  },
+  {
+   "slug": "fruit-juices-mistake",
+   "n": 123,
+   "date": "22 فبراير 2025",
+   "section": "التغذية العلاجية",
+   "title": "#عصائر_الفواكه_خطأ شائع و فادح",
+   "post_id": "1084664583675465"
+  },
+  {
+   "slug": "brittle-nails",
+   "n": 124,
+   "date": "23 فبراير 2025",
+   "section": "التغذية العلاجية",
+   "title": "ماذا وراء الأظافر الهشة و المتشققة ؟",
+   "post_id": "1085424406932816"
+  },
+  {
+   "slug": "nuts-seeds-daily",
+   "n": 125,
+   "date": "24 فبراير 2025",
+   "section": "التغذية العلاجية",
+   "title": "تناولوا المكسرات و البذور Nuts & Seeds يومياً من أجل صحة أفضل",
+   "post_id": "1086174036857853"
   }
  ],
  "album_position": {
-  "last_photo": "1087726256702631",
-  "date": "26 فبراير 2025"
+  "last_photo": "1082246840583906",
+  "date": "19 فبراير 2025"
  },
  "skipped": {
   "1171684601640129": "تهنئة عيد الأضحى - ليست مقالاً",
@@ -994,9 +1034,21 @@
    "title": "نصائح غذائية للسيدات في سن اليأس Menopause",
    "date": "27 فبراير 2025",
    "reason": "جرعة مكمل: حامض ألفا ليبويك 150 ميلليغرام + تعويض B12 بحقن"
+  },
+  {
+   "slug": "chlorophyll-body-odor",
+   "title": "دور الكلوروفيل Chlorophyll في التخلص من رائحة الجسم الكريهة",
+   "date": "20 فبراير 2025",
+   "reason": "جرعة الكلوروفيل: 100 ميلليغرام"
+  },
+  {
+   "slug": "progesterone-selenium",
+   "title": "أهمية تحسين إفراز البروجسترون progesterone للوقاية من الأورام",
+   "date": "25 فبراير 2025",
+   "reason": "جرعة مكمل السيلينيوم: ١٠٠-٢٠٠ ميكروغرام"
   }
  ],
- "staged_count": 1,
+ "staged_count": 3,
  "staging_rule": "hold back posts that give a dose, supplement regimen, treatment protocol for a named condition, or infant feeding instructions; they go to staged/ with source text intact",
  "dosing_scan": "state/dosing-scan.json"
 }
