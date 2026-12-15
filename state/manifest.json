@@ -16,7 +16,7 @@
   "الكبد والمرارة",
   "الصيام"
  ],
- "published_total": 153,
+ "published_total": 157,
  "published": [
   {
    "slug": "food-intolerance-allergy-gerd",
@@ -1241,11 +1241,43 @@
    "section": "التغذية العلاجية",
    "title": "دور الشوفان في الوقاية من السكري و علاجه",
    "post_id": "1053859210089336"
+  },
+  {
+   "slug": "cancer-prevention-women",
+   "n": 154,
+   "date": "9 يناير 2025",
+   "section": "التغذية العلاجية",
+   "title": "أبرز سبل الوقاية من السرطان لدى النساء",
+   "post_id": "1051615790313678"
+  },
+  {
+   "slug": "food-hormone-disruption",
+   "n": 155,
+   "date": "8 يناير 2025",
+   "section": "التغذية العلاجية",
+   "title": "كيف يمكن للطعام أن يسبب اختلال الهرمونات ؟",
+   "post_id": "1050916857050238"
+  },
+  {
+   "slug": "walking-after-meals",
+   "n": 156,
+   "date": "6 يناير 2025",
+   "section": "التغذية العلاجية",
+   "title": "المشي لمدة دقيقتين بعد تناول الطعام يحميك من مرض السكري",
+   "post_id": "1049379773870613"
+  },
+  {
+   "slug": "breakfast-skipping-fasting",
+   "n": 157,
+   "date": "5 يناير 2025",
+   "section": "التغذية العلاجية",
+   "title": "هل تقوم بتخطي وجبة الإفطار لتطبيق #الصيام_المتقطع #Intermittent_Fasting ؟",
+   "post_id": "1048682103940380"
   }
  ],
  "album_position": {
-  "last_photo": "1051615790313678",
-  "date": "10 يناير 2025",
+  "last_photo": "1047974804011110",
+  "date": "4 يناير 2025",
   "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقنية متكررة؛ الحل: افتح /100063958006097/photos/ ثم اضغط Next photo (انتظر 3-4 ثوان حتى يظهر الزر)"
  },
  "skipped": {
@@ -1301,13 +1333,25 @@
    "title": "وصفة للوقاية من تضخم البروستات و أورامها",
    "date": "16 يناير 2025",
    "reason": "وصفة بمقادير لوقاية من حالة مرضية محددة (تضخم البروستات)"
+  },
+  {
+   "slug": "hibiscus-blood-pressure",
+   "title": "عشبة الكركديه Hibiscus لتخفيض ضغط الدم و فوائد أخرى",
+   "date": "10 يناير 2025",
+   "reason": "يعطي جرعة لعلاج حالة محددة: كوبان من نقيع الكركديه (خمسة أكياس) صباحاً، و الجرعة المستخدمة 1-2 فنجان يومياً لتخفيض ضغط الدم"
+  },
+  {
+   "slug": "blood-sugar-recipe",
+   "title": "وصفة لتخفيض مخزون السكر",
+   "date": "7 يناير 2025",
+   "reason": "وصفة بمقادير محددة لخفض السكر التراكمي لدى مريض السكري: ملعقة كبيرة قرفة + ملعقة كبيرة حلبة في ليتر ماء"
   }
  ],
- "staged_count": 8,
+ "staged_count": 10,
  "staging_rule": "hold back posts that give a dose, supplement regimen, treatment protocol for a named condition, or infant feeding instructions; they go to staged/ with source text intact",
  "dosing_scan": "state/dosing-scan.json",
  "queue_next": {
-  "1052428526899071": "10 يناير 2025"
+  "1047974810677776": "4 يناير 2025"
  },
  "disclaimer": {
   "added": "2026-12-15",

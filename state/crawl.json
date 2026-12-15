@@ -207,6 +207,36 @@
    "status": "staged",
    "date": "16 يناير 2025",
    "slug": "prostate-prevention-recipe"
+  },
+  "1051615790313678": {
+   "status": "published",
+   "date": "9 يناير 2025",
+   "slug": "cancer-prevention-women"
+  },
+  "1050916857050238": {
+   "status": "published",
+   "date": "8 يناير 2025",
+   "slug": "food-hormone-disruption"
+  },
+  "1049379773870613": {
+   "status": "published",
+   "date": "6 يناير 2025",
+   "slug": "walking-after-meals"
+  },
+  "1048682103940380": {
+   "status": "published",
+   "date": "5 يناير 2025",
+   "slug": "breakfast-skipping-fasting"
+  },
+  "1052428526899071": {
+   "status": "staged",
+   "date": "10 يناير 2025",
+   "slug": "hibiscus-blood-pressure"
+  },
+  "1050148633793727": {
+   "status": "staged",
+   "date": "7 يناير 2025",
+   "slug": "blood-sugar-recipe"
   }
  },
  "verified": {
@@ -239,8 +269,10 @@
   "antacids-delay-h-pylori",
   "arsenic-in-rice",
   "blenderized-liquid-diet",
+  "breakfast-skipping-fasting",
   "caffeine-addiction",
   "calcium-interactions",
+  "cancer-prevention-women",
   "chili-peppers",
   "constipation-causes",
   "constipation-complications",
@@ -251,6 +283,7 @@
   "duodenal-ulcer-diet",
   "flaxseed-gut-health",
   "food-as-foundation",
+  "food-hormone-disruption",
   "food-intolerance-allergy-gerd",
   "formula-microbiome",
   "gerd-introduction",
@@ -279,7 +312,8 @@
   "soy-avoidance",
   "supplement-naming",
   "supplement-synergy",
-  "vegetable-ghee"
+  "vegetable-ghee",
+  "walking-after-meals"
  ],
  "pending": {
   "1178513600957229": "مراحل تغذية الرضيع - 2 (13 يونيو)",
@@ -288,12 +322,12 @@
   "1182677497207506": "البدائل النباتية لحليب البقر (18 يونيو)"
  },
  "album_position": {
-  "last_photo": "1051615790313678",
-  "date": "10 يناير 2025",
+  "last_photo": "1047974804011110",
+  "date": "4 يناير 2025",
   "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقنية متكررة؛ الحل: افتح /100063958006097/photos/ ثم اضغط Next photo (انتظر 3-4 ثوان حتى يظهر الزر)"
  },
  "queue_next": {
-  "1052428526899071": "10 يناير 2025"
+  "1047974810677776": "4 يناير 2025"
  },
  "sections": [
   "الارتداد المعدي المريئي",
@@ -366,6 +400,18 @@
    "title": "وصفة للوقاية من تضخم البروستات و أورامها",
    "date": "16 يناير 2025",
    "reason": "وصفة بمقادير لوقاية من حالة مرضية محددة (تضخم البروستات)"
+  },
+  {
+   "slug": "hibiscus-blood-pressure",
+   "title": "عشبة الكركديه Hibiscus لتخفيض ضغط الدم و فوائد أخرى",
+   "date": "10 يناير 2025",
+   "reason": "يعطي جرعة لعلاج حالة محددة: كوبان من نقيع الكركديه (خمسة أكياس) صباحاً، و الجرعة المستخدمة 1-2 فنجان يومياً لتخفيض ضغط الدم"
+  },
+  {
+   "slug": "blood-sugar-recipe",
+   "title": "وصفة لتخفيض مخزون السكر",
+   "date": "7 يناير 2025",
+   "reason": "وصفة بمقادير محددة لخفض السكر التراكمي لدى مريض السكري: ملعقة كبيرة قرفة + ملعقة كبيرة حلبة في ليتر ماء"
   }
  ],
  "staging_rule": "hold back posts that give a dose, supplement regimen, treatment protocol for a named condition, or infant feeding instructions; they go to staged/ with source text intact"
