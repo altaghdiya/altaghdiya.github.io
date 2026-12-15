@@ -492,6 +492,36 @@
    "status": "staged",
    "date": "8 نوفمبر 2024",
    "slug": "lupus-supplements"
+  },
+  "1003223631819561": {
+   "status": "published",
+   "date": "5 نوفمبر 2024",
+   "slug": "lupus-introduction"
+  },
+  "1002490981892826": {
+   "status": "published",
+   "date": "4 نوفمبر 2024",
+   "slug": "dry-brushing"
+  },
+  "1001770365298221": {
+   "status": "published",
+   "date": "3 نوفمبر 2024",
+   "slug": "enzymes-autoimmune"
+  },
+  "1001045918703999": {
+   "status": "published",
+   "date": "2 نوفمبر 2024",
+   "slug": "depression-treatment-basics"
+  },
+  "1000301815445076": {
+   "status": "staged",
+   "date": "1 نوفمبر 2024",
+   "slug": "fat-cell-oxidation"
+  },
+  "999495135525744": {
+   "status": "staged",
+   "date": "31 أكتوبر 2024",
+   "slug": "student-focus-supplements"
   }
  },
  "verified": {
@@ -537,11 +567,14 @@
   "constipation-causes",
   "constipation-complications",
   "constipation-systemic-causes",
+  "depression-treatment-basics",
   "diarrhea-treatment",
   "digestive-enzymes-h-pylori",
   "dont-cut-protein",
+  "dry-brushing",
   "duodenal-ulcer-diet",
   "egg-yolks-heart-patients",
+  "enzymes-autoimmune",
   "exercise-treatment-prevention",
   "flaxseed-gut-health",
   "food-as-foundation",
@@ -571,6 +604,7 @@
   "live-foods-enzymes",
   "low-energy-causes",
   "lupus-alfalfa",
+  "lupus-introduction",
   "lupus-therapeutic-diet",
   "malnutrition-risks",
   "mushroom-ergothioneine",
@@ -608,13 +642,11 @@
   "1182677497207506": "البدائل النباتية لحليب البقر (18 يونيو)"
  },
  "album_position": {
-  "last_photo": "1003223628486228",
-  "date": "5 نوفمبر 2024",
+  "last_photo": "999495128859078",
+  "date": "31 أكتوبر 2024",
   "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقنية متكررة؛ الحل: افتح /100063958006097/photos/ ثم اضغط Next photo (انتظر 3-4 ثوان حتى يظهر الزر)"
  },
- "queue_next": {
-  "1003223631819561": "5 نوفمبر 2024"
- },
+ "queue_next": {},
  "sections": [
   "الارتداد المعدي المريئي",
   "جرثومة المعدة",
@@ -818,6 +850,18 @@
    "title": "المكملات الغذائية لعلاج مرض الذئبة الحمامية Lupus",
    "date": "8 نوفمبر 2024",
    "reason": "جرعات مكملات صريحة لمرض الذئبة (1-10 ميلليغرام، 1000 ميلليغرام)"
+  },
+  {
+   "slug": "fat-cell-oxidation",
+   "title": "كيف تحصل الأكسدة في الخلايا الدهنية - خطورتها - كيفية الوقاية منها",
+   "date": "1 نوفمبر 2024",
+   "reason": "يذكر جرعات في سياق الأكسدة و المكملات — يحتاج مراجعة"
+  },
+  {
+   "slug": "student-focus-supplements",
+   "title": "مكملات غذائية تساعد على تحسين التركيز عند الطلاب :",
+   "date": "31 أكتوبر 2024",
+   "reason": "جرعات مكملات صريحة لتحسين التركيز (500، 1000، 250 ميلليغرام)"
   }
  ],
  "staging_rule": "hold back posts that give a dose, supplement regimen, treatment protocol for a named condition, or infant feeding instructions; they go to staged/ with source text intact"

@@ -16,7 +16,7 @@
   "الكبد والمرارة",
   "الصيام"
  ],
- "published_total": 188,
+ "published_total": 192,
  "published": [
   {
    "slug": "food-intolerance-allergy-gerd",
@@ -1521,11 +1521,43 @@
    "section": "التغذية العلاجية",
    "title": "مرض الذئبة الحمامية Lupus و الألفالفا المنبتة Sprouted Alfalfa",
    "post_id": "1004036011738323"
+  },
+  {
+   "slug": "lupus-introduction",
+   "n": 189,
+   "date": "5 نوفمبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "مرض الذئبة الحمامية Lupus - مقدمة",
+   "post_id": "1003223631819561"
+  },
+  {
+   "slug": "dry-brushing",
+   "n": 190,
+   "date": "4 نوفمبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "التفريش الجاف Dry Brushing و فوائده",
+   "post_id": "1002490981892826"
+  },
+  {
+   "slug": "enzymes-autoimmune",
+   "n": 191,
+   "date": "3 نوفمبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "الدور العلاجي للأنزيمات في أمراض المناعة الذاتية",
+   "post_id": "1001770365298221"
+  },
+  {
+   "slug": "depression-treatment-basics",
+   "n": 192,
+   "date": "2 نوفمبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "أساسيات في علاج الاكتئاب Depression",
+   "post_id": "1001045918703999"
   }
  ],
  "album_position": {
-  "last_photo": "1003223628486228",
-  "date": "5 نوفمبر 2024",
+  "last_photo": "999495128859078",
+  "date": "31 أكتوبر 2024",
   "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقنية متكررة؛ الحل: افتح /100063958006097/photos/ ثم اضغط Next photo (انتظر 3-4 ثوان حتى يظهر الزر)"
  },
  "skipped": {
@@ -1713,14 +1745,24 @@
    "title": "المكملات الغذائية لعلاج مرض الذئبة الحمامية Lupus",
    "date": "8 نوفمبر 2024",
    "reason": "جرعات مكملات صريحة لمرض الذئبة (1-10 ميلليغرام، 1000 ميلليغرام)"
+  },
+  {
+   "slug": "fat-cell-oxidation",
+   "title": "كيف تحصل الأكسدة في الخلايا الدهنية - خطورتها - كيفية الوقاية منها",
+   "date": "1 نوفمبر 2024",
+   "reason": "يذكر جرعات في سياق الأكسدة و المكملات — يحتاج مراجعة"
+  },
+  {
+   "slug": "student-focus-supplements",
+   "title": "مكملات غذائية تساعد على تحسين التركيز عند الطلاب :",
+   "date": "31 أكتوبر 2024",
+   "reason": "جرعات مكملات صريحة لتحسين التركيز (500، 1000، 250 ميلليغرام)"
   }
  ],
- "staged_count": 30,
+ "staged_count": 32,
  "staging_rule": "hold back posts that give a dose, supplement regimen, treatment protocol for a named condition, or infant feeding instructions; they go to staged/ with source text intact",
  "dosing_scan": "state/dosing-scan.json",
- "queue_next": {
-  "1003223631819561": "5 نوفمبر 2024"
- },
+ "queue_next": {},
  "disclaimer": {
   "added": "2026-12-15",
   "text": "**تنبيه:** هذا المحتوى تعليمي عن التغذية، و ليس بديلاً عن استشارة الطبيب أو عن العلاج الذي يصفه. و من يتناول جرعة من أي مكمل غذائي فعليه أن يتأكد منها مع طبيبه.",
