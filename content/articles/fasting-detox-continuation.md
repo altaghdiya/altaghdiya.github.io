@@ -3,7 +3,7 @@ slug: fasting-detox-continuation
 n: 96
 title: الصيام ينظف الجسم من السموم .. كيف نستمر بذلك بعد شهر الصيام ؟
 date: 30 مارس 2025
-section: التغذية العلاجية
+section: الصيام
 source: https://www.facebook.com/100063958006097/posts/1115438657264724/
 image: photos/fasting-detox-continuation.jpg
 image_status: own

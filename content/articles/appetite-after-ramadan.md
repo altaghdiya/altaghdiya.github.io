@@ -3,7 +3,7 @@ slug: appetite-after-ramadan
 n: 97
 title: كيف يمكن تجنب موجة #الشهية المرتفعة بعد انقضاء صيام رمضان ؟
 date: 1 أبريل 2025
-section: التغذية العلاجية
+section: الصيام
 source: https://www.facebook.com/100063958006097/posts/1117255737083016/
 image: photos/appetite-after-ramadan.jpg
 image_status: own

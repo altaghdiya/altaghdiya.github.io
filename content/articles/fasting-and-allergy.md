@@ -3,7 +3,7 @@ slug: fasting-and-allergy
 n: 94
 title: هل يساعد الصيام على علاج الحساسية أم يزيدها ؟
 date: 28 مارس 2025
-section: التغذية العلاجية
+section: الصيام
 source: https://www.facebook.com/100063958006097/posts/1113674164107840/
 image: photos/fasting-and-allergy.jpg
 image_status: own

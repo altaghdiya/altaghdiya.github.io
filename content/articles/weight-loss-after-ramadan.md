@@ -3,7 +3,7 @@ slug: weight-loss-after-ramadan
 n: 95
 title: لماذا ينخفض الوزن عند البعض بعد شهر الصيام بينما يرتفع عند البعض الآخر ؟
 date: 29 مارس 2025
-section: التغذية العلاجية
+section: الصيام
 source: https://www.facebook.com/100063958006097/posts/1114583530683570/
 image: photos/weight-loss-after-ramadan.jpg
 image_status: own
