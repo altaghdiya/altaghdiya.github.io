@@ -768,6 +768,42 @@
    "date": "15 أكتوبر 2024",
    "slug": "inflammation-mental-health",
    "post_id": "986735726801685"
+  },
+  "986735690135022": {
+   "status": "published",
+   "date": "15 أكتوبر 2024",
+   "slug": "inflammation-mental-health",
+   "post_id": "986735726801685"
+  },
+  "985942790214312": {
+   "status": "published",
+   "date": "14 أكتوبر 2024",
+   "slug": "inflammation-introduction",
+   "post_id": "985942813547643"
+  },
+  "985105213631403": {
+   "status": "staged",
+   "date": "13 أكتوبر 2024",
+   "slug": "melatonin-breast-cancer",
+   "post_id": "985105633631361"
+  },
+  "985104800298111": {
+   "status": "staged",
+   "date": "13 أكتوبر 2024",
+   "slug": "melatonin-breast-cancer",
+   "post_id": "985105633631361"
+  },
+  "984254887049769": {
+   "status": "published",
+   "date": "12 أكتوبر 2024",
+   "slug": "breast-cancer-gut-microbiome",
+   "post_id": "984254933716431"
+  },
+  "983354893806435": {
+   "status": "staged",
+   "date": "11 أكتوبر 2024",
+   "slug": "breast-cancer-prevention-foods-2",
+   "post_id": "983354920473099"
   }
  },
  "verified": {
@@ -791,7 +827,7 @@
   }
  },
  "method": "each post page carries permalink.php links to other posts of the page -> breadth-first walk, dedupe by story_fbid",
- "published_total": 204,
+ "published_total": 206,
  "published_slugs": [
   "_template",
   "acrylamide",
@@ -891,7 +927,9 @@
   "natural-treatment-methods",
   "systemic-inflammation",
   "acute-inflammation",
-  "inflammation-mental-health"
+  "inflammation-mental-health",
+  "inflammation-introduction",
+  "breast-cancer-gut-microbiome"
  ],
  "pending": {
   "1178513600957229": "مراحل تغذية الرضيع - 2 (13 يونيو)",
@@ -900,8 +938,8 @@
   "1182677497207506": "البدائل النباتية لحليب البقر (18 يونيو)"
  },
  "album_position": {
-  "last_photo": "986735693468355",
-  "date": "15 أكتوبر 2024",
+  "last_photo": "983354893806435",
+  "date": "11 أكتوبر 2024",
   "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقنية متكررة؛ الحل: افتح /100063958006097/photos/ ثم اضغط Next photo (انتظر 3-4 ثوان حتى يظهر الزر)"
  },
  "queue_next": {},
@@ -1138,6 +1176,18 @@
    "title": "طرق العلاج الطبيعية للالتهابات - متابعة",
    "date": "21 أكتوبر 2024",
    "reason": "جرعات مكملات صريحة (فيتامين E 100-200 وحدة دولية، كاروتينويدات 10000-15000 وحدة دولية، زيت سمك 2-3 غرام)"
+  },
+  {
+   "slug": "melatonin-breast-cancer",
+   "title": "دور الميلاتونين Melatonin في الوقاية من سرطان الثدي و علاجه",
+   "date": "13 أكتوبر 2024",
+   "reason": "جرعات ميلاتونين صريحة (أكثر من 10 ميلليغرام في حالات السرطان و حتى 3 ميلليغرام لاضطرابات النوم)"
+  },
+  {
+   "slug": "breast-cancer-prevention-foods-2",
+   "title": "في الوقاية من سرطان الثدي Breast Cancer - متابعة 2",
+   "date": "11 أكتوبر 2024",
+   "reason": "مقادير و بروتوكول وقائي لسرطان الثدي (50-100 غرام بيلبيري، ملعقتان من خليط قشر الليمون، ملعقة حبة البركة مع ملعقتين بذر كتان يومياً، رفع جرعة الثايموكوينون)"
   }
  ],
  "staging_rule": "hold back posts that give a dose, supplement regimen, treatment protocol for a named condition, or infant feeding instructions; they go to staged/ with source text intact"
