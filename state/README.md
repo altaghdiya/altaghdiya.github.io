@@ -77,3 +77,17 @@ Verify after every push: the new article URLs return 200 with the right `<title>
 - `manifest.json` — every published article (slug, date, section, title, post id), the album position, and the skipped posts.
 - `crawl.json` — working state: seen tokens, queue, walk position, notes.
 - `posts/` — raw captures, git-ignored, safe to delete.
+
+## Known snag on the album walk (15 Dec)
+
+The viewer URL `https://www.facebook.com/photo/?fbid=<id>` intermittently returns "This page isn't available right now" and then the Next-photo button is gone, which stalls the walk. The post itself is fine. Workaround that works:
+
+1. When a step lands on that error, take the fbid from the URL.
+2. Open `https://www.facebook.com/100063958006097/photos/<fbid>/` instead. That form renders the post and still has the Next-photo button.
+3. Continue clicking Next from there.
+
+Cost: two navigations per photo instead of one, so a batch takes roughly twice as long. The walk is not blocked, just slower.
+
+## Reporting slots
+
+The parent wants numbers at 00, 06, 12 and 18 only, or immediately on a real wall. Everything else belongs in `manifest.json` and this folder, not in a message.
