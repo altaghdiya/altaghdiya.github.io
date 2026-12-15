@@ -237,6 +237,36 @@
    "status": "staged",
    "date": "7 يناير 2025",
    "slug": "blood-sugar-recipe"
+  },
+  "1047974810677776": {
+   "status": "published",
+   "date": "4 يناير 2025",
+   "slug": "insulin-resistance-ignored"
+  },
+  "1047248887417035": {
+   "status": "staged",
+   "date": "3 يناير 2025",
+   "slug": "quercetin-immunity"
+  },
+  "1046493040825953": {
+   "status": "staged",
+   "date": "2 يناير 2025",
+   "slug": "echinacea-immunity"
+  },
+  "1044923237649600": {
+   "status": "staged",
+   "date": "31 ديسمبر 2024",
+   "slug": "immunity-synergy-recipe"
+  },
+  "1044169404391650": {
+   "status": "staged",
+   "date": "30 ديسمبر 2024",
+   "slug": "garlic-oil-respiratory"
+  },
+  "1043435934464997": {
+   "status": "staged",
+   "date": "29 ديسمبر 2024",
+   "slug": "oleuropein-immunity"
   }
  },
  "verified": {
@@ -299,6 +329,7 @@
   "infant-formula-selection",
   "infant-nutrition-stages-1",
   "infant-recurring-illness",
+  "insulin-resistance-ignored",
   "iron-interactions",
   "low-energy-causes",
   "mushroom-ergothioneine",
@@ -322,13 +353,11 @@
   "1182677497207506": "البدائل النباتية لحليب البقر (18 يونيو)"
  },
  "album_position": {
-  "last_photo": "1047974804011110",
-  "date": "4 يناير 2025",
+  "last_photo": "1042736307868293",
+  "date": "29 ديسمبر 2024",
   "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقنية متكررة؛ الحل: افتح /100063958006097/photos/ ثم اضغط Next photo (انتظر 3-4 ثوان حتى يظهر الزر)"
  },
- "queue_next": {
-  "1047974810677776": "4 يناير 2025"
- },
+ "queue_next": {},
  "sections": [
   "الارتداد المعدي المريئي",
   "جرثومة المعدة",
@@ -412,6 +441,36 @@
    "title": "وصفة لتخفيض مخزون السكر",
    "date": "7 يناير 2025",
    "reason": "وصفة بمقادير محددة لخفض السكر التراكمي لدى مريض السكري: ملعقة كبيرة قرفة + ملعقة كبيرة حلبة في ليتر ماء"
+  },
+  {
+   "slug": "quercetin-immunity",
+   "title": "قوة مادة الكويرسيتين Quercetin في الوقاية من العدوى الفيروسية و علاجها",
+   "date": "3 يناير 2025",
+   "reason": "جرعات صريحة: كويرسيتين 500 ميلليغرام و 2000 ميلليغرام"
+  },
+  {
+   "slug": "echinacea-immunity",
+   "title": "عشبة الأخيناسيا لتقوية المناعة - دورها و محاذيرها",
+   "date": "2 يناير 2025",
+   "reason": "جرعات صريحة لعشبة الأخيناسيا"
+  },
+  {
+   "slug": "immunity-synergy-recipe",
+   "title": "وصفة تآزرية لتقوية المناعة مبنية على زيت الثوم",
+   "date": "31 ديسمبر 2024",
+   "reason": "وصفة تآزرية بجرعات و مقادير (10 غرامات) لتقوية المناعة"
+  },
+  {
+   "slug": "garlic-oil-respiratory",
+   "title": "زيت الثوم Garlic Oil للوقاية من الالتهابات التنفسية",
+   "date": "30 ديسمبر 2024",
+   "reason": "يذكر جرعة زيت الثوم للوقاية من الالتهابات التنفسية"
+  },
+  {
+   "slug": "oleuropein-immunity",
+   "title": "مادة الأوليوروبيين Oleuropein أيضاً لتقوية المناعة",
+   "date": "29 ديسمبر 2024",
+   "reason": "جرعة الأوليوروبيين 500-1000 ميلليغرام"
   }
  ],
  "staging_rule": "hold back posts that give a dose, supplement regimen, treatment protocol for a named condition, or infant feeding instructions; they go to staged/ with source text intact"
