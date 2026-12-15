@@ -16,7 +16,7 @@
   "الكبد والمرارة",
   "الصيام"
  ],
- "published_total": 179,
+ "published_total": 183,
  "published": [
   {
    "slug": "food-intolerance-allergy-gerd",
@@ -1449,11 +1449,43 @@
    "section": "التغذية العلاجية",
    "title": "الأنزيمات Enzymes و ضرورة تناول الأطعمة \" الحية \"",
    "post_id": "1012416844233573"
+  },
+  {
+   "slug": "peptide-injection-complications",
+   "n": 180,
+   "date": "22 نوفمبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "اختلاطات حقن الببتيدات Peptides للاعبي كمال الأجسام - البديل الصحي لتنمية العضلات",
+   "post_id": "1016317883843469"
+  },
+  {
+   "slug": "food-information",
+   "n": 181,
+   "date": "16 نوفمبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "الغذاء معلومات",
+   "post_id": "1011704170971507"
+  },
+  {
+   "slug": "sunlight-for-health",
+   "n": 182,
+   "date": "15 نوفمبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "تعرضوا لضوء الشمس من أجل صحتكم .. ليس بخصوص الفيتامين D فحسب",
+   "post_id": "1010985714376686"
+  },
+  {
+   "slug": "protein-and-brain-health",
+   "n": 183,
+   "date": "14 نوفمبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "البروتينات و صحة الدماغ",
+   "post_id": "1010229671118957"
   }
  ],
  "album_position": {
-  "last_photo": "1011704167638174",
-  "date": "16 نوفمبر 2024",
+  "last_photo": "1007163858092205",
+  "date": "10 نوفمبر 2024",
   "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقنية متكررة؛ الحل: افتح /100063958006097/photos/ ثم اضغط Next photo (انتظر 3-4 ثوان حتى يظهر الزر)"
  },
  "skipped": {
@@ -1623,14 +1655,21 @@
    "title": "وصفة حساء للوقاية من انسداد الشرايين",
    "date": "6 ديسمبر 2024",
    "reason": "وصفة حساء بمقادير للوقاية من انسداد الشرايين"
+  },
+  {
+   "slug": "child-growth-failure",
+   "title": "قصور النمو عند الأطفال",
+   "date": "13 نوفمبر 2024",
+   "reason": "مقال عن قصور النمو عند الأطفال يتضمن توجيهات تغذية للأطفال و الرضع — يحتاج مراجعته قبل النشر"
   }
  ],
- "staged_count": 27,
+ "staged_count": 28,
  "staging_rule": "hold back posts that give a dose, supplement regimen, treatment protocol for a named condition, or infant feeding instructions; they go to staged/ with source text intact",
  "dosing_scan": "state/dosing-scan.json",
  "queue_next": {
-  "1016317883843469": "22 نوفمبر 2024",
-  "1011704170971507": "16 نوفمبر 2024"
+  "1008768457931745": "12 نوفمبر 2024",
+  "1007950891346835": "11 نوفمبر 2024",
+  "1007163988092192": "10 نوفمبر 2024"
  },
  "disclaimer": {
   "added": "2026-12-15",

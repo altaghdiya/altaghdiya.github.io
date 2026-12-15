@@ -432,6 +432,31 @@
    "status": "published",
    "date": "17 نوفمبر 2024",
    "slug": "live-foods-enzymes"
+  },
+  "1016317883843469": {
+   "status": "published",
+   "date": "22 نوفمبر 2024",
+   "slug": "peptide-injection-complications"
+  },
+  "1011704170971507": {
+   "status": "published",
+   "date": "16 نوفمبر 2024",
+   "slug": "food-information"
+  },
+  "1010985714376686": {
+   "status": "published",
+   "date": "15 نوفمبر 2024",
+   "slug": "sunlight-for-health"
+  },
+  "1010229671118957": {
+   "status": "published",
+   "date": "14 نوفمبر 2024",
+   "slug": "protein-and-brain-health"
+  },
+  "1009503371191587": {
+   "status": "staged",
+   "date": "13 نوفمبر 2024",
+   "slug": "child-growth-failure"
   }
  },
  "verified": {
@@ -485,6 +510,7 @@
   "flaxseed-gut-health",
   "food-as-foundation",
   "food-hormone-disruption",
+  "food-information",
   "food-intolerance-allergy-gerd",
   "formula-microbiome",
   "gerd-introduction",
@@ -512,16 +538,19 @@
   "natural-h-pylori-treatment",
   "nitric-oxide",
   "oats-diabetes",
+  "peptide-injection-complications",
   "poor-posture",
   "probiotics-stomach-acid",
   "processed-meat-cancer",
   "propolis-immunity",
+  "protein-and-brain-health",
   "red-cabbage",
   "red-no-3",
   "skin-radiance-diet",
   "sleep-exercise-infection-prevention",
   "sodium-bicarbonate-athletic",
   "soy-avoidance",
+  "sunlight-for-health",
   "supplement-naming",
   "supplement-synergy",
   "tonsillitis-children-diet",
@@ -539,13 +568,14 @@
   "1182677497207506": "البدائل النباتية لحليب البقر (18 يونيو)"
  },
  "album_position": {
-  "last_photo": "1011704167638174",
-  "date": "16 نوفمبر 2024",
+  "last_photo": "1007163858092205",
+  "date": "10 نوفمبر 2024",
   "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقنية متكررة؛ الحل: افتح /100063958006097/photos/ ثم اضغط Next photo (انتظر 3-4 ثوان حتى يظهر الزر)"
  },
  "queue_next": {
-  "1016317883843469": "22 نوفمبر 2024",
-  "1011704170971507": "16 نوفمبر 2024"
+  "1008768457931745": "12 نوفمبر 2024",
+  "1007950891346835": "11 نوفمبر 2024",
+  "1007163988092192": "10 نوفمبر 2024"
  },
  "sections": [
   "الارتداد المعدي المريئي",
@@ -732,6 +762,12 @@
    "title": "وصفة حساء للوقاية من انسداد الشرايين",
    "date": "6 ديسمبر 2024",
    "reason": "وصفة حساء بمقادير للوقاية من انسداد الشرايين"
+  },
+  {
+   "slug": "child-growth-failure",
+   "title": "قصور النمو عند الأطفال",
+   "date": "13 نوفمبر 2024",
+   "reason": "مقال عن قصور النمو عند الأطفال يتضمن توجيهات تغذية للأطفال و الرضع — يحتاج مراجعته قبل النشر"
   }
  ],
  "staging_rule": "hold back posts that give a dose, supplement regimen, treatment protocol for a named condition, or infant feeding instructions; they go to staged/ with source text intact"
