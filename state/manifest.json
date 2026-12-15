@@ -13,7 +13,7 @@
   "تغذية الرضع",
   "مرض بهجت"
  ],
- "published_total": 55,
+ "published_total": 64,
  "published": [
   {
    "slug": "food-intolerance-allergy-gerd",
@@ -454,11 +454,83 @@
    "section": "مرض بهجت",
    "title": "الآلية المرضية للأنزيمات الحالة للبروتينات Proteolytic enzymes في #مرض_بهجت #Behcet's Disease و علاجها",
    "post_id": "1157407593067830"
+  },
+  {
+   "slug": "exercise-colon-cancer-prevention",
+   "n": 56,
+   "date": "2 مايو 2025",
+   "section": "التغذية العلاجية",
+   "title": "دور الرياضة في الوقاية من #سرطان_الكولون_و_المستقيم #Colorectal_Cancer و علاجه",
+   "post_id": "1144268024381787"
+  },
+  {
+   "slug": "diet-colon-cancer-prevention",
+   "n": 57,
+   "date": "3 مايو 2025",
+   "section": "التغذية العلاجية",
+   "title": "طرق غذائية للوقاية من #سرطان_الكولون_و_المستقيم #Colorectal_Cancer",
+   "post_id": "1145083077633615"
+  },
+  {
+   "slug": "gut-microbiome-colon-cancer",
+   "n": 58,
+   "date": "4 مايو 2025",
+   "section": "التغذية العلاجية",
+   "title": "دور ميكروبيوم الأمعاء في الوقاية من #سرطان_الكولون_و_المستقيم #Colorectal_Cancer",
+   "post_id": "1145900817551841"
+  },
+  {
+   "slug": "melatonin-colon-cancer",
+   "n": 59,
+   "date": "5 مايو 2025",
+   "section": "التغذية العلاجية",
+   "title": "دور الميلاتونين  في الوقاية من #سرطان_الكولون_و_المستقيم #Colorectal_Cancer و علاجه",
+   "post_id": "1146699424138647"
+  },
+  {
+   "slug": "vitamin-d3-recovery",
+   "n": 60,
+   "date": "6 مايو 2025",
+   "section": "التغذية العلاجية",
+   "title": "الفيتامين D3 هام للتعافي بعد الرياضة",
+   "post_id": "1147502134058376"
+  },
+  {
+   "slug": "fungal-infections-why-hard",
+   "n": 61,
+   "date": "7 مايو 2025",
+   "section": "التغذية العلاجية",
+   "title": "لماذا يتعذر علاج الفطريات ؟",
+   "post_id": "1148263963982193"
+  },
+  {
+   "slug": "food-path-to-health",
+   "n": 62,
+   "date": "8 مايو 2025",
+   "section": "التغذية العلاجية",
+   "title": "الغذاء هو الطريق إلى حياتك الصحية",
+   "post_id": "1149031637238759"
+  },
+  {
+   "slug": "food-drug-interaction",
+   "n": 63,
+   "date": "9 مايو 2025",
+   "section": "التغذية العلاجية",
+   "title": "مثال خطير عن التداخل الدوائي الغذائي Food-Drug Interaction",
+   "post_id": "1149759920499264"
+  },
+  {
+   "slug": "eczema-natural-treatment",
+   "n": 64,
+   "date": "10 مايو 2025",
+   "section": "التغذية العلاجية",
+   "title": "العلاج الطبيعي للأكزيما",
+   "post_id": "1150490393759550"
   }
  ],
  "album_position": {
-  "last_photo": "1151222887019634",
-  "date": "11 مايو 2025"
+  "last_photo": "1144268024381787",
+  "date": "2 مايو 2025"
  },
  "skipped": {
   "1171684601640129": "تهنئة عيد الأضحى - ليست مقالاً",
