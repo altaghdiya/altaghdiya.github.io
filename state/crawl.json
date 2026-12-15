@@ -80,7 +80,7 @@
   }
  },
  "method": "each post page carries permalink.php links to other posts of the page -> breadth-first walk, dedupe by story_fbid",
- "published_total": 80,
+ "published_total": 89,
  "published_slugs": [
   "_template",
   "acrylamide",
@@ -119,8 +119,8 @@
   "1182677497207506": "البدائل النباتية لحليب البقر (18 يونيو)"
  },
  "album_position": {
-  "last_photo": "1128548929287030",
-  "date": "13 أبريل 2025"
+  "last_photo": "1118271536981436",
+  "date": "2 أبريل 2025"
  },
  "queue_next": {},
  "sections": [
