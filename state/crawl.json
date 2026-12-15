@@ -162,6 +162,26 @@
    "status": "staged",
    "date": "21 يناير 2025",
    "slug": "constipation-natural-treatment"
+  },
+  "1059741539501103": {
+   "status": "published",
+   "date": "20 يناير 2025",
+   "slug": "constipation-complications"
+  },
+  "1059043579570899": {
+   "status": "published",
+   "date": "19 يناير 2025",
+   "slug": "constipation-causes"
+  },
+  "1058310349644222": {
+   "status": "published",
+   "date": "18 يناير 2025",
+   "slug": "nitric-oxide"
+  },
+  "1057570779718179": {
+   "status": "published",
+   "date": "17 يناير 2025",
+   "slug": "vegetable-ghee"
   }
  },
  "verified": {
@@ -185,7 +205,7 @@
   }
  },
  "method": "each post page carries permalink.php links to other posts of the page -> breadth-first walk, dedupe by story_fbid",
- "published_total": 145,
+ "published_total": 149,
  "published_slugs": [
   "_template",
   "acrylamide",
@@ -196,6 +216,8 @@
   "blenderized-liquid-diet",
   "caffeine-addiction",
   "calcium-interactions",
+  "constipation-causes",
+  "constipation-complications",
   "constipation-systemic-causes",
   "diarrhea-treatment",
   "digestive-enzymes-h-pylori",
@@ -221,12 +243,14 @@
   "iron-interactions",
   "low-energy-causes",
   "natural-h-pylori-treatment",
+  "nitric-oxide",
   "poor-posture",
   "processed-meat-cancer",
   "red-no-3",
   "soy-avoidance",
   "supplement-naming",
-  "supplement-synergy"
+  "supplement-synergy",
+  "vegetable-ghee"
  ],
  "pending": {
   "1178513600957229": "مراحل تغذية الرضيع - 2 (13 يونيو)",
@@ -235,8 +259,8 @@
   "1182677497207506": "البدائل النباتية لحليب البقر (18 يونيو)"
  },
  "album_position": {
-  "last_photo": "1060506176091306",
-  "date": "21 يناير 2025",
+  "last_photo": "1056795916462332",
+  "date": "17 يناير 2025",
   "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقنية متكررة؛ الحل: افتح /100063958006097/photos/ ثم اضغط Next photo (انتظر 3-4 ثوان حتى يظهر الزر)"
  },
  "queue_next": {},
