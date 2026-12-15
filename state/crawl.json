@@ -522,6 +522,114 @@
    "status": "staged",
    "date": "31 أكتوبر 2024",
    "slug": "student-focus-supplements"
+  },
+  "999495125525745": {
+   "status": "staged",
+   "date": "31 أكتوبر 2024",
+   "slug": "student-focus-supplements",
+   "post_id": "999495178859073"
+  },
+  "998715098937081": {
+   "status": "published",
+   "date": "30 أكتوبر 2024",
+   "slug": "focus-damaging-foods",
+   "post_id": "998715148937076"
+  },
+  "998715095603748": {
+   "status": "published",
+   "date": "30 أكتوبر 2024",
+   "slug": "focus-damaging-foods",
+   "post_id": "998715148937076"
+  },
+  "998715092270415": {
+   "status": "published",
+   "date": "30 أكتوبر 2024",
+   "slug": "focus-damaging-foods",
+   "post_id": "998715148937076"
+  },
+  "998715088937082": {
+   "status": "published",
+   "date": "30 أكتوبر 2024",
+   "slug": "focus-damaging-foods",
+   "post_id": "998715148937076"
+  },
+  "997962135679044": {
+   "status": "published",
+   "date": "29 أكتوبر 2024",
+   "slug": "diet-focus-memory",
+   "post_id": "997962192345705"
+  },
+  "997962132345711": {
+   "status": "published",
+   "date": "29 أكتوبر 2024",
+   "slug": "diet-focus-memory",
+   "post_id": "997962192345705"
+  },
+  "997962129012378": {
+   "status": "published",
+   "date": "29 أكتوبر 2024",
+   "slug": "diet-focus-memory",
+   "post_id": "997962192345705"
+  },
+  "997962125679045": {
+   "status": "published",
+   "date": "29 أكتوبر 2024",
+   "slug": "diet-focus-memory",
+   "post_id": "997962192345705"
+  },
+  "997194629089128": {
+   "status": "published",
+   "date": "28 أكتوبر 2024",
+   "slug": "hypoxia-inflammation",
+   "post_id": "997194685755789"
+  },
+  "997194625755795": {
+   "status": "published",
+   "date": "28 أكتوبر 2024",
+   "slug": "hypoxia-inflammation",
+   "post_id": "997194685755789"
+  },
+  "997194622422462": {
+   "status": "published",
+   "date": "28 أكتوبر 2024",
+   "slug": "hypoxia-inflammation",
+   "post_id": "997194685755789"
+  },
+  "996433542498570": {
+   "status": "staged",
+   "date": "27 أكتوبر 2024",
+   "slug": "essential-oils-inflammation",
+   "post_id": "996433605831897"
+  },
+  "996433539165237": {
+   "status": "staged",
+   "date": "27 أكتوبر 2024",
+   "slug": "essential-oils-inflammation",
+   "post_id": "996433605831897"
+  },
+  "995650089243582": {
+   "status": "published",
+   "date": "26 أكتوبر 2024",
+   "slug": "herbs-spices-inflammation",
+   "post_id": "995650179243573"
+  },
+  "995650085910249": {
+   "status": "published",
+   "date": "26 أكتوبر 2024",
+   "slug": "herbs-spices-inflammation",
+   "post_id": "995650179243573"
+  },
+  "995650082576916": {
+   "status": "published",
+   "date": "26 أكتوبر 2024",
+   "slug": "herbs-spices-inflammation",
+   "post_id": "995650179243573"
+  },
+  "994874899321101": {
+   "status": "staged",
+   "date": "25 أكتوبر 2024",
+   "slug": "inflammation-supplements",
+   "post_id": "994874949321096"
   }
  },
  "verified": {
@@ -545,7 +653,7 @@
   }
  },
  "method": "each post page carries permalink.php links to other posts of the page -> breadth-first walk, dedupe by story_fbid",
- "published_total": 153,
+ "published_total": 196,
  "published_slugs": [
   "_template",
   "acrylamide",
@@ -633,7 +741,11 @@
   "vitamin-c-colds",
   "walking-after-meals",
   "walking-against-disease",
-  "weak-immunity-causes"
+  "weak-immunity-causes",
+  "focus-damaging-foods",
+  "diet-focus-memory",
+  "hypoxia-inflammation",
+  "herbs-spices-inflammation"
  ],
  "pending": {
   "1178513600957229": "مراحل تغذية الرضيع - 2 (13 يونيو)",
@@ -642,8 +754,8 @@
   "1182677497207506": "البدائل النباتية لحليب البقر (18 يونيو)"
  },
  "album_position": {
-  "last_photo": "999495128859078",
-  "date": "31 أكتوبر 2024",
+  "last_photo": "995650082576916",
+  "date": "26 أكتوبر 2024",
   "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقنية متكررة؛ الحل: افتح /100063958006097/photos/ ثم اضغط Next photo (انتظر 3-4 ثوان حتى يظهر الزر)"
  },
  "queue_next": {},
@@ -862,6 +974,18 @@
    "title": "مكملات غذائية تساعد على تحسين التركيز عند الطلاب :",
    "date": "31 أكتوبر 2024",
    "reason": "جرعات مكملات صريحة لتحسين التركيز (500، 1000، 250 ميلليغرام)"
+  },
+  {
+   "slug": "essential-oils-inflammation",
+   "title": "#الزيوت_الأساسية #Essential_Oils قد تساعد في علاج الالتهابات",
+   "date": "27 أكتوبر 2024",
+   "reason": "بروتوكول استعمال الزيوت الأساسية لعلاج الالتهابات المزمنة بكميات (قطرة أو قطرتان) مع تحذير للأطفال دون السابعة"
+  },
+  {
+   "slug": "inflammation-supplements",
+   "title": "المكملات الغذائية التي تساعد في علاج الالتهابات المزمنة",
+   "date": "25 أكتوبر 2024",
+   "reason": "جرعات مكملات صريحة للالتهابات المزمنة (1600 ملليغرام زنجبيل و غيره)"
   }
  ],
  "staging_rule": "hold back posts that give a dose, supplement regimen, treatment protocol for a named condition, or infant feeding instructions; they go to staged/ with source text intact"

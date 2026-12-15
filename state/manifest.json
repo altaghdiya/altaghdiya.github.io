@@ -16,7 +16,7 @@
   "الكبد والمرارة",
   "الصيام"
  ],
- "published_total": 192,
+ "published_total": 196,
  "published": [
   {
    "slug": "food-intolerance-allergy-gerd",
@@ -1553,11 +1553,43 @@
    "section": "التغذية العلاجية",
    "title": "أساسيات في علاج الاكتئاب Depression",
    "post_id": "1001045918703999"
+  },
+  {
+   "slug": "focus-damaging-foods",
+   "n": 193,
+   "date": "30 أكتوبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "أغذية و عادات غذائية تساهم في ضعف التركيز و الذاكرة",
+   "post_id": "998715148937076"
+  },
+  {
+   "slug": "diet-focus-memory",
+   "n": 194,
+   "date": "29 أكتوبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "علاقة الغذاء بالتركيز و الذاكرة و الوظيفة الإدراكية",
+   "post_id": "997962192345705"
+  },
+  {
+   "slug": "hypoxia-inflammation",
+   "n": 195,
+   "date": "28 أكتوبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "العلاقة بين نقص الأوكسجين و الالتهابات",
+   "post_id": "997194685755789"
+  },
+  {
+   "slug": "herbs-spices-inflammation",
+   "n": 196,
+   "date": "26 أكتوبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "دور الأعشاب و التوابل في مواجهة الالتهابات",
+   "post_id": "995650179243573"
   }
  ],
  "album_position": {
-  "last_photo": "999495128859078",
-  "date": "31 أكتوبر 2024",
+  "last_photo": "995650082576916",
+  "date": "26 أكتوبر 2024",
   "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقنية متكررة؛ الحل: افتح /100063958006097/photos/ ثم اضغط Next photo (انتظر 3-4 ثوان حتى يظهر الزر)"
  },
  "skipped": {
@@ -1757,9 +1789,21 @@
    "title": "مكملات غذائية تساعد على تحسين التركيز عند الطلاب :",
    "date": "31 أكتوبر 2024",
    "reason": "جرعات مكملات صريحة لتحسين التركيز (500، 1000، 250 ميلليغرام)"
+  },
+  {
+   "slug": "essential-oils-inflammation",
+   "title": "#الزيوت_الأساسية #Essential_Oils قد تساعد في علاج الالتهابات",
+   "date": "27 أكتوبر 2024",
+   "reason": "بروتوكول استعمال الزيوت الأساسية لعلاج الالتهابات المزمنة بكميات (قطرة أو قطرتان) مع تحذير للأطفال دون السابعة"
+  },
+  {
+   "slug": "inflammation-supplements",
+   "title": "المكملات الغذائية التي تساعد في علاج الالتهابات المزمنة",
+   "date": "25 أكتوبر 2024",
+   "reason": "جرعات مكملات صريحة للالتهابات المزمنة (1600 ملليغرام زنجبيل و غيره)"
   }
  ],
- "staged_count": 32,
+ "staged_count": 34,
  "staging_rule": "hold back posts that give a dose, supplement regimen, treatment protocol for a named condition, or infant feeding instructions; they go to staged/ with source text intact",
  "dosing_scan": "state/dosing-scan.json",
  "queue_next": {},
