@@ -16,7 +16,7 @@
   "الكبد والمرارة",
   "الصيام"
  ],
- "published_total": 169,
+ "published_total": 174,
  "published": [
   {
    "slug": "food-intolerance-allergy-gerd",
@@ -1369,11 +1369,51 @@
    "section": "التغذية العلاجية",
    "title": "#الهوموسيستيين #Homocysteine في أمراض القلب - متابعة 2",
    "post_id": "1026012496207341"
+  },
+  {
+   "slug": "homocysteine-causes",
+   "n": 170,
+   "date": "4 ديسمبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "#الهوموسيستيين #Homocysteine في أمراض القلب - متابعة",
+   "post_id": "1025315066277084"
+  },
+  {
+   "slug": "probiotics-stomach-acid",
+   "n": 171,
+   "date": "29 نوفمبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "هل يعيق حمض المعدة أخذ البروبيوتيك ؟",
+   "post_id": "1021585276650063"
+  },
+  {
+   "slug": "antibiotics-side-effects",
+   "n": 172,
+   "date": "28 نوفمبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "كيف يمكن أن تسبب مضادات الحيوية Anti-biotic .. إصابتك بالسرطان",
+   "post_id": "1020794363395821"
+  },
+  {
+   "slug": "walking-against-disease",
+   "n": 173,
+   "date": "27 نوفمبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "المشي من أهم أسلحتك لمواجهة الأمراض",
+   "post_id": "1020029493472308"
+  },
+  {
+   "slug": "exercise-treatment-prevention",
+   "n": 174,
+   "date": "23 نوفمبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "الرياضة ركن أساسي كعلاج و وقاية",
+   "post_id": "1017065950435329"
   }
  ],
  "album_position": {
-  "last_photo": "1025315066277084",
-  "date": "5 ديسمبر 2024",
+  "last_photo": "1015561320585792",
+  "date": "22 نوفمبر 2024",
   "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقنية متكررة؛ الحل: افتح /100063958006097/photos/ ثم اضغط Next photo (انتظر 3-4 ثوان حتى يظهر الزر)"
  },
  "skipped": {
@@ -1548,7 +1588,9 @@
  "staged_count": 27,
  "staging_rule": "hold back posts that give a dose, supplement regimen, treatment protocol for a named condition, or infant feeding instructions; they go to staged/ with source text intact",
  "dosing_scan": "state/dosing-scan.json",
- "queue_next": {},
+ "queue_next": {
+  "1016317883843469": "22 نوفمبر 2024"
+ },
  "disclaimer": {
   "added": "2026-12-15",
   "text": "**تنبيه:** هذا المحتوى تعليمي عن التغذية، و ليس بديلاً عن استشارة الطبيب أو عن العلاج الذي يصفه. و من يتناول جرعة من أي مكمل غذائي فعليه أن يتأكد منها مع طبيبه.",

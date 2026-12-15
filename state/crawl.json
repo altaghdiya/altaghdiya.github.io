@@ -382,6 +382,31 @@
    "status": "staged",
    "date": "6 ديسمبر 2024",
    "slug": "artery-clearing-soup"
+  },
+  "1025315066277084": {
+   "status": "published",
+   "date": "4 ديسمبر 2024",
+   "slug": "homocysteine-causes"
+  },
+  "1021585276650063": {
+   "status": "published",
+   "date": "29 نوفمبر 2024",
+   "slug": "probiotics-stomach-acid"
+  },
+  "1020794363395821": {
+   "status": "published",
+   "date": "28 نوفمبر 2024",
+   "slug": "antibiotics-side-effects"
+  },
+  "1020029493472308": {
+   "status": "published",
+   "date": "27 نوفمبر 2024",
+   "slug": "walking-against-disease"
+  },
+  "1017065950435329": {
+   "status": "published",
+   "date": "23 نوفمبر 2024",
+   "slug": "exercise-treatment-prevention"
   }
  },
  "verified": {
@@ -412,6 +437,7 @@
   "aging-not-old-age",
   "amino-acid-formula",
   "antacids-delay-h-pylori",
+  "antibiotics-side-effects",
   "arsenic-in-rice",
   "blenderized-liquid-diet",
   "blood-thinning-foods",
@@ -428,6 +454,7 @@
   "dont-cut-protein",
   "duodenal-ulcer-diet",
   "egg-yolks-heart-patients",
+  "exercise-treatment-prevention",
   "flaxseed-gut-health",
   "food-as-foundation",
   "food-hormone-disruption",
@@ -443,6 +470,7 @@
   "heart-health-foundations",
   "heart-rate-variability",
   "heart-valve-replacement-nutrition",
+  "homocysteine-causes",
   "homocysteine-heart",
   "hygiene-and-child",
   "immune-aging",
@@ -457,6 +485,7 @@
   "nitric-oxide",
   "oats-diabetes",
   "poor-posture",
+  "probiotics-stomach-acid",
   "processed-meat-cancer",
   "propolis-immunity",
   "red-cabbage",
@@ -470,6 +499,7 @@
   "viruses-hypertension",
   "vitamin-c-colds",
   "walking-after-meals",
+  "walking-against-disease",
   "weak-immunity-causes"
  ],
  "pending": {
@@ -479,11 +509,13 @@
   "1182677497207506": "البدائل النباتية لحليب البقر (18 يونيو)"
  },
  "album_position": {
-  "last_photo": "1025315066277084",
-  "date": "5 ديسمبر 2024",
+  "last_photo": "1015561320585792",
+  "date": "22 نوفمبر 2024",
   "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقنية متكررة؛ الحل: افتح /100063958006097/photos/ ثم اضغط Next photo (انتظر 3-4 ثوان حتى يظهر الزر)"
  },
- "queue_next": {},
+ "queue_next": {
+  "1016317883843469": "22 نوفمبر 2024"
+ },
  "sections": [
   "الارتداد المعدي المريئي",
   "جرثومة المعدة",
