@@ -16,7 +16,7 @@
   "الكبد والمرارة",
   "الصيام"
  ],
- "published_total": 233,
+ "published_total": 236,
  "published": [
   {
    "slug": "food-intolerance-allergy-gerd",
@@ -1881,11 +1881,35 @@
    "section": "التغذية العلاجية",
    "title": "العلاقة بين المناعة الذاتية Autoimmunity و مرض ألزهايمر",
    "post_id": "958598319615426"
+  },
+  {
+   "slug": "alzheimer-lifestyle-foundations",
+   "n": 234,
+   "date": "9 سبتمبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "أسس نظام الحياة و الغذاء في الوقاية من مرض ألزهايمر",
+   "post_id": "957882563020335"
+  },
+  {
+   "slug": "alzheimer-risk-factors",
+   "n": 235,
+   "date": "8 سبتمبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "عوامل الخطر في الإصابة بمرض ألزهايمر",
+   "post_id": "957169529758305"
+  },
+  {
+   "slug": "alzheimer-introduction",
+   "n": 236,
+   "date": "7 سبتمبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "مرض ألزهايمر Alzheimer's Disease مقدمة",
+   "post_id": "956444053164186"
   }
  ],
  "album_position": {
-  "last_photo": "958598276282097",
-  "date": "10 سبتمبر 2024",
+  "last_photo": "956444013164190",
+  "date": "7 سبتمبر 2024",
   "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقنية متكررة؛ الحل: افتح /100063958006097/photos/ ثم اضغط Next photo (انتظر 3-4 ثوان حتى يظهر الزر)"
  },
  "skipped": {
