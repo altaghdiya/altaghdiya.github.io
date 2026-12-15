@@ -858,6 +858,60 @@
    "date": "7 أكتوبر 2024",
    "slug": "leaky-gut-protocol",
    "post_id": "980062720802319"
+  },
+  "980062667468991": {
+   "status": "staged",
+   "date": "7 أكتوبر 2024",
+   "slug": "leaky-gut-protocol",
+   "post_id": "980062720802319"
+  },
+  "980062664135658": {
+   "status": "staged",
+   "date": "7 أكتوبر 2024",
+   "slug": "leaky-gut-protocol",
+   "post_id": "980062720802319"
+  },
+  "980062660802325": {
+   "status": "staged",
+   "date": "7 أكتوبر 2024",
+   "slug": "leaky-gut-protocol",
+   "post_id": "980062720802319"
+  },
+  "979282297547028": {
+   "status": "published",
+   "date": "6 أكتوبر 2024",
+   "slug": "leaky-gut-signs",
+   "post_id": "979282334213691"
+  },
+  "979282294213695": {
+   "status": "published",
+   "date": "6 أكتوبر 2024",
+   "slug": "leaky-gut-signs",
+   "post_id": "979282334213691"
+  },
+  "978520800956511": {
+   "status": "published",
+   "date": "5 أكتوبر 2024",
+   "slug": "leaky-gut-root-causes",
+   "post_id": "978520847623173"
+  },
+  "978520797623178": {
+   "status": "published",
+   "date": "5 أكتوبر 2024",
+   "slug": "leaky-gut-root-causes",
+   "post_id": "978520847623173"
+  },
+  "978520794289845": {
+   "status": "published",
+   "date": "5 أكتوبر 2024",
+   "slug": "leaky-gut-root-causes",
+   "post_id": "978520847623173"
+  },
+  "977719184370006": {
+   "status": "published",
+   "date": "4 أكتوبر 2024",
+   "slug": "leaky-gut-background",
+   "post_id": "977719211036670"
   }
  },
  "verified": {
@@ -881,7 +935,7 @@
   }
  },
  "method": "each post page carries permalink.php links to other posts of the page -> breadth-first walk, dedupe by story_fbid",
- "published_total": 209,
+ "published_total": 212,
  "published_slugs": [
   "_template",
   "acrylamide",
@@ -986,7 +1040,10 @@
   "breast-cancer-gut-microbiome",
   "breast-cancer-prevention-apigenin",
   "breast-cancer-prevention-diet-intro",
-  "nutrient-density-over-calories"
+  "nutrient-density-over-calories",
+  "leaky-gut-signs",
+  "leaky-gut-root-causes",
+  "leaky-gut-background"
  ],
  "pending": {
   "1178513600957229": "مراحل تغذية الرضيع - 2 (13 يونيو)",
@@ -995,8 +1052,8 @@
   "1182677497207506": "البدائل النباتية لحليب البقر (18 يونيو)"
  },
  "album_position": {
-  "last_photo": "980062670802324",
-  "date": "7 أكتوبر 2024",
+  "last_photo": "977719184370006",
+  "date": "4 أكتوبر 2024",
   "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقنية متكررة؛ الحل: افتح /100063958006097/photos/ ثم اضغط Next photo (انتظر 3-4 ثوان حتى يظهر الزر)"
  },
  "queue_next": {},
