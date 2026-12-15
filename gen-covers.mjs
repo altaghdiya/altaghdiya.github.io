@@ -50,6 +50,8 @@ for (const f of files) {
   const slug = get("slug") || f.replace(/\.md$/, "");
   const h = path.join(tmp, slug + ".html");
   fs.writeFileSync(h, html({ title: get("title"), section: get("section") }));
+  const jpg = path.join(out, slug + ".jpg");
+  if (fs.existsSync(jpg) && !process.argv.includes("--force")) { console.log("skip:", slug); continue; }
   const png = path.join(out, slug + ".png");
   execFileSync("google-chrome", ["--headless=new", "--no-sandbox", "--disable-gpu", "--hide-scrollbars",
     "--force-device-scale-factor=1", "--window-size=1200,630", "--virtual-time-budget=2000",
