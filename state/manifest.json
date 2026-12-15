@@ -16,7 +16,7 @@
   "الكبد والمرارة",
   "الصيام"
  ],
- "published_total": 125,
+ "published_total": 132,
  "published": [
   {
    "slug": "food-intolerance-allergy-gerd",
@@ -1017,11 +1017,67 @@
    "section": "التغذية العلاجية",
    "title": "تناولوا المكسرات و البذور Nuts & Seeds يومياً من أجل صحة أفضل",
    "post_id": "1086174036857853"
+  },
+  {
+   "slug": "supplement-additives",
+   "n": 126,
+   "date": "12 فبراير 2025",
+   "section": "التغذية العلاجية",
+   "title": "المواد الكيميائية المضافة في مكملات الفيتامينات المتعددة Multivitamins",
+   "post_id": "1076561301152460"
+  },
+  {
+   "slug": "bromelain-pineapple",
+   "n": 127,
+   "date": "13 فبراير 2025",
+   "section": "التغذية العلاجية",
+   "title": "أنزيم البروميلين في الأناناس - فوائده و أدواره العلاجية",
+   "post_id": "1077309911077599"
+  },
+  {
+   "slug": "food-drug-interaction-example",
+   "n": 128,
+   "date": "14 فبراير 2025",
+   "section": "التغذية العلاجية",
+   "title": "مثال عن التداخل بين الأغذية و الأدوية Food - Drug Interaction",
+   "post_id": "1078238957651361"
+  },
+  {
+   "slug": "malnutrition",
+   "n": 129,
+   "date": "15 فبراير 2025",
+   "section": "التغذية العلاجية",
+   "title": "سوء التغذية Malnutrition القاتل الأكبر حول العالم",
+   "post_id": "1079119367563320"
+  },
+  {
+   "slug": "grip-strength",
+   "n": 130,
+   "date": "16 فبراير 2025",
+   "section": "التغذية العلاجية",
+   "title": "قوة القبضة Grip Strength مؤشر هام للصحة أو المرض",
+   "post_id": "1079883080820282"
+  },
+  {
+   "slug": "hair-loss-causes",
+   "n": 131,
+   "date": "17 فبراير 2025",
+   "section": "التغذية العلاجية",
+   "title": "أسباب تساقط الشعر",
+   "post_id": "1080647980743792"
+  },
+  {
+   "slug": "soy-hot-flashes",
+   "n": 132,
+   "date": "18 فبراير 2025",
+   "section": "التغذية العلاجية",
+   "title": "هل يساعد فول الصويا في علاج الهبات الساخنة Hot Flashes ؟",
+   "post_id": "1081408114001112"
   }
  ],
  "album_position": {
-  "last_photo": "1082246840583906",
-  "date": "19 فبراير 2025"
+  "last_photo": "1075831311225459",
+  "date": "11 فبراير 2025"
  },
  "skipped": {
   "1171684601640129": "تهنئة عيد الأضحى - ليست مقالاً",
@@ -1046,9 +1102,15 @@
    "title": "أهمية تحسين إفراز البروجسترون progesterone للوقاية من الأورام",
    "date": "25 فبراير 2025",
    "reason": "جرعة مكمل السيلينيوم: ١٠٠-٢٠٠ ميكروغرام"
+  },
+  {
+   "slug": "supplement-dose-standards",
+   "title": "هل هناك معايير موحدة لاختيار مكملات المعادن و الفيتامينات و جرعاتها ؟",
+   "date": "11 فبراير 2025",
+   "reason": "الجرعات اليومية الموصى بها (RDA) للمكملات"
   }
  ],
- "staged_count": 3,
+ "staged_count": 4,
  "staging_rule": "hold back posts that give a dose, supplement regimen, treatment protocol for a named condition, or infant feeding instructions; they go to staged/ with source text intact",
  "dosing_scan": "state/dosing-scan.json"
 }
