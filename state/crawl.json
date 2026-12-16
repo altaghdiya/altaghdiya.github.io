@@ -1392,6 +1392,42 @@
    "date": "22 أغسطس 2024",
    "slug": "salicylate-aspirin-uric-acid",
    "post_id": "944799614328630"
+  },
+  "944799550995303": {
+   "status": "published",
+   "date": "22 أغسطس 2024",
+   "slug": "salicylate-aspirin-uric-acid",
+   "post_id": "944799614328630"
+  },
+  "944062604402331": {
+   "status": "staged",
+   "date": "21 أغسطس 2024",
+   "slug": "uric-acid-drug-diet",
+   "post_id": "944062637735661"
+  },
+  "944062601068998": {
+   "status": "staged",
+   "date": "21 أغسطس 2024",
+   "slug": "uric-acid-drug-diet",
+   "post_id": "944062637735661"
+  },
+  "943259307815994": {
+   "status": "published",
+   "date": "20 أغسطس 2024",
+   "slug": "uric-acid-introduction",
+   "post_id": "943259334482658"
+  },
+  "943259304482661": {
+   "status": "published",
+   "date": "20 أغسطس 2024",
+   "slug": "uric-acid-introduction",
+   "post_id": "943259334482658"
+  },
+  "940423851432873": {
+   "status": "published",
+   "date": "17 أغسطس 2024",
+   "slug": "sea-air-health",
+   "post_id": "940423898099535"
   }
  },
  "verified": {
@@ -1415,7 +1451,7 @@
   }
  },
  "method": "each post page carries permalink.php links to other posts of the page -> breadth-first walk, dedupe by story_fbid",
- "published_total": 249,
+ "published_total": 251,
  "published_slugs": [
   "_template",
   "acrylamide",
@@ -1560,7 +1596,9 @@
   "uric-acid-marker",
   "metabolic-type-uric-acid",
   "nightshade-uric-acid",
-  "salicylate-aspirin-uric-acid"
+  "salicylate-aspirin-uric-acid",
+  "uric-acid-introduction",
+  "sea-air-health"
  ],
  "pending": {
   "1178513600957229": "مراحل تغذية الرضيع - 2 (13 يونيو)",
@@ -1569,8 +1607,8 @@
   "1182677497207506": "البدائل النباتية لحليب البقر (18 يونيو)"
  },
  "album_position": {
-  "last_photo": "944799554328636",
-  "date": "22 أغسطس 2024",
+  "last_photo": "940423851432873",
+  "date": "17 أغسطس 2024",
   "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقنية متكررة؛ الحل: افتح /100063958006097/photos/ ثم اضغط Next photo (انتظر 3-4 ثوان حتى يظهر الزر)"
  },
  "queue_next": {},
@@ -1831,6 +1869,12 @@
    "title": "دور حمض البول في متلازمة تكيس المبايض PCOS",
    "date": "30 أغسطس 2024",
    "reason": "جرعات مكملات صريحة لمتلازمة تكيس المبايض (500 ميلليغرام كويرسيتين و 500 ميلليغرام فيتامين C يومياً)"
+  },
+  {
+   "slug": "uric-acid-drug-diet",
+   "title": "العلاج الدوائي و الحمية الخاصة بارتفاع حمض البول",
+   "date": "21 أغسطس 2024",
+   "reason": "بروتوكول علاجي لحالة مسمّاة: حمية ارتفاع حمض البول لمدة شهرين مع هدف بروتين 0.8 غرام لكل كيلوغرام و تفصيل أدوية خافضة لحمض البول — يحتاج مراجعة"
   }
  ],
  "staging_rule": "hold back posts that give a dose, supplement regimen, treatment protocol for a named condition, or infant feeding instructions; they go to staged/ with source text intact"

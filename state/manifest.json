@@ -16,7 +16,7 @@
   "الكبد والمرارة",
   "الصيام"
  ],
- "published_total": 249,
+ "published_total": 251,
  "published": [
   {
    "slug": "food-intolerance-allergy-gerd",
@@ -2009,11 +2009,27 @@
    "section": "التغذية العلاجية",
    "title": "الحساسية على الأسبيرين و الساليسيلات و ارتفاع حمض البول",
    "post_id": "944799614328630"
+  },
+  {
+   "slug": "uric-acid-introduction",
+   "n": 250,
+   "date": "20 أغسطس 2024",
+   "section": "التغذية العلاجية",
+   "title": "حمض البول - دوره و ارتفاعه - مقدمة",
+   "post_id": "943259334482658"
+  },
+  {
+   "slug": "sea-air-health",
+   "n": 251,
+   "date": "17 أغسطس 2024",
+   "section": "التغذية العلاجية",
+   "title": "النزهة قرب البحر - فوائد صحية أكثر من مجرد نزهة",
+   "post_id": "940423898099535"
   }
  ],
  "album_position": {
-  "last_photo": "944799554328636",
-  "date": "22 أغسطس 2024",
+  "last_photo": "940423851432873",
+  "date": "17 أغسطس 2024",
   "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقنية متكررة؛ الحل: افتح /100063958006097/photos/ ثم اضغط Next photo (انتظر 3-4 ثوان حتى يظهر الزر)"
  },
  "skipped": {
@@ -2255,9 +2271,15 @@
    "title": "دور حمض البول في متلازمة تكيس المبايض PCOS",
    "date": "30 أغسطس 2024",
    "reason": "جرعات مكملات صريحة لمتلازمة تكيس المبايض (500 ميلليغرام كويرسيتين و 500 ميلليغرام فيتامين C يومياً)"
+  },
+  {
+   "slug": "uric-acid-drug-diet",
+   "title": "العلاج الدوائي و الحمية الخاصة بارتفاع حمض البول",
+   "date": "21 أغسطس 2024",
+   "reason": "بروتوكول علاجي لحالة مسمّاة: حمية ارتفاع حمض البول لمدة شهرين مع هدف بروتين 0.8 غرام لكل كيلوغرام و تفصيل أدوية خافضة لحمض البول — يحتاج مراجعة"
   }
  ],
- "staged_count": 39,
+ "staged_count": 40,
  "staging_rule": "hold back posts that give a dose, supplement regimen, treatment protocol for a named condition, or infant feeding instructions; they go to staged/ with source text intact",
  "dosing_scan": "state/dosing-scan.json",
  "queue_next": {},
