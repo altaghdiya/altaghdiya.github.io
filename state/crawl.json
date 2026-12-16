@@ -1487,7 +1487,7 @@
   }
  },
  "method": "each post page carries permalink.php links to other posts of the page -> breadth-first walk, dedupe by story_fbid",
- "published_total": 255,
+ "published_total": 257,
  "published_slugs": [
   "_template",
   "acrylamide",
@@ -1638,7 +1638,9 @@
   "normal-vs-optimal-range",
   "insulin-resistance-fatigue",
   "hunger-after-big-meal",
-  "deep-sleep-brain"
+  "deep-sleep-brain",
+  "healthy-pastry-alternatives",
+  "calorie-deception"
  ],
  "pending": {
   "1178513600957229": "مراحل تغذية الرضيع - 2 (13 يونيو)",
@@ -1647,9 +1649,8 @@
   "1182677497207506": "البدائل النباتية لحليب البقر (18 يونيو)"
  },
  "album_position": {
-  "last_photo": "936169158525009",
-  "date": "12 أغسطس 2024",
-  "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقنية متكررة؛ الحل: افتح /100063958006097/photos/ ثم اضغط Next photo (انتظر 3-4 ثوان حتى يظهر الزر)"
+  "last_photo": "934088548733070",
+  "date": "9 أغسطس 2024"
  },
  "queue_next": {},
  "sections": [
@@ -1915,6 +1916,12 @@
    "title": "العلاج الدوائي و الحمية الخاصة بارتفاع حمض البول",
    "date": "21 أغسطس 2024",
    "reason": "بروتوكول علاجي لحالة مسمّاة: حمية ارتفاع حمض البول لمدة شهرين مع هدف بروتين 0.8 غرام لكل كيلوغرام و تفصيل أدوية خافضة لحمض البول — يحتاج مراجعة"
+  },
+  {
+   "slug": "hearing-loss-arteriosclerosis",
+   "post_id": "934088575399734",
+   "date": "9 أغسطس 2024",
+   "reason": "جرعات و وصفات علاجية صريحة"
   }
  ],
  "staging_rule": "hold back posts that give a dose, supplement regimen, treatment protocol for a named condition, or infant feeding instructions; they go to staged/ with source text intact"

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15",
+ "generated": "2026-12-16",
  "page": {
   "name": "الجديد في التغذية العلاجية",
   "id": "100063958006097",
@@ -16,7 +16,7 @@
   "الكبد والمرارة",
   "الصيام"
  ],
- "published_total": 255,
+ "published_total": 257,
  "published": [
   {
    "slug": "food-intolerance-allergy-gerd",
@@ -2057,11 +2057,27 @@
    "section": "التغذية العلاجية",
    "title": "النوم العميق يغذي الدماغ",
    "post_id": "936169178525007"
+  },
+  {
+   "slug": "healthy-pastry-alternatives",
+   "n": 256,
+   "date": "11 أغسطس 2024",
+   "section": "التغذية العلاجية",
+   "title": "طرق صحية بديلة لإعداد المعجنات",
+   "post_id": "935455031929755"
+  },
+  {
+   "slug": "calorie-deception",
+   "n": 257,
+   "date": "10 أغسطس 2024",
+   "section": "التغذية العلاجية",
+   "title": "التضليل في السعرات الحرارية",
+   "post_id": "934776795330912"
   }
  ],
  "album_position": {
-  "last_photo": "936169158525009",
-  "date": "12 أغسطس 2024",
+  "last_photo": "934088548733070",
+  "date": "9 أغسطس 2024",
   "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقنية متكررة؛ الحل: افتح /100063958006097/photos/ ثم اضغط Next photo (انتظر 3-4 ثوان حتى يظهر الزر)"
  },
  "skipped": {
@@ -2309,9 +2325,16 @@
    "title": "العلاج الدوائي و الحمية الخاصة بارتفاع حمض البول",
    "date": "21 أغسطس 2024",
    "reason": "بروتوكول علاجي لحالة مسمّاة: حمية ارتفاع حمض البول لمدة شهرين مع هدف بروتين 0.8 غرام لكل كيلوغرام و تفصيل أدوية خافضة لحمض البول — يحتاج مراجعة"
+  },
+  {
+   "slug": "hearing-loss-arteriosclerosis",
+   "title": "تأثير تصلب الشرايين على تراجع السمع - الوقاية",
+   "date": "9 أغسطس 2024",
+   "reason": "جرعات و وصفات علاجية صريحة (جينكوبيلوبا 500-1000 ميلليغرام، زيت في الأذن يومياً لأسبوع) — يحتاج مراجعة",
+   "post_id": "934088575399734"
   }
  ],
- "staged_count": 40,
+ "staged_count": 41,
  "staging_rule": "hold back posts that give a dose, supplement regimen, treatment protocol for a named condition, or infant feeding instructions; they go to staged/ with source text intact",
  "dosing_scan": "state/dosing-scan.json",
  "queue_next": {},
