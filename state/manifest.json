@@ -2076,8 +2076,8 @@
   }
  ],
  "album_position": {
-  "last_photo": "934088548733070",
-  "date": "9 أغسطس 2024",
+  "last_photo": "930741675424",
+  "date": "5 أغسطس 2024",
   "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقنية متكررة؛ الحل: افتح /100063958006097/photos/ ثم اضغط Next photo (انتظر 3-4 ثوان حتى يظهر الزر)"
  },
  "skipped": {
@@ -2332,9 +2332,37 @@
    "date": "9 أغسطس 2024",
    "reason": "جرعات و وصفات علاجية صريحة (جينكوبيلوبا 500-1000 ميلليغرام، زيت في الأذن يومياً لأسبوع) — يحتاج مراجعة",
    "post_id": "934088575399734"
+  },
+  {
+   "slug": "magnesium-hearing-loss",
+   "title": "المغنيزيوم في علاج نقص السمع",
+   "date": "8 أغسطس 2024",
+   "reason": "بروتوكول علاجي لحالة مسمّاة (مغنيزيوم وريدي لضعف السمع المفاجئ) و ترشيح أنواع مكملات للوقاية — يحتاج مراجعة",
+   "post_id": "933388978803027"
+  },
+  {
+   "slug": "folate-hearing-tinnitus",
+   "title": "دور الفيتامين B9-Folate في تحسين السمع و تخفيف طنين الأذن",
+   "date": "7 أغسطس 2024",
+   "reason": "جرعة صريحة (فولات 800-1000 ميكروغرام يومياً) — يحتاج مراجعة",
+   "post_id": "932717508870174"
+  },
+  {
+   "slug": "zinc-hearing-loss",
+   "title": "دور الزنك في الحفاظ على السمع و منع تراجعه",
+   "date": "6 أغسطس 2024",
+   "reason": "أرقام تناول يومي للزنك للرجال و النساء و الأطفال و الرضع (11 / 8 / 5 / 3 ميلليغرام) — يحتاج مراجعة",
+   "post_id": "932058018936123"
+  },
+  {
+   "slug": "carotenoids-vitamin-a-hearing",
+   "title": "الكاروتينات و الفيتامين A في علاج نقص السمع",
+   "date": "5 أغسطس 2024",
+   "reason": "جرعة صريحة (8-10 ميلليغرام يومياً) — يحتاج مراجعة",
+   "post_id": "931391015669490"
   }
  ],
- "staged_count": 41,
+ "staged_count": 45,
  "staging_rule": "hold back posts that give a dose, supplement regimen, treatment protocol for a named condition, or infant feeding instructions; they go to staged/ with source text intact",
  "dosing_scan": "state/dosing-scan.json",
  "queue_next": {},
