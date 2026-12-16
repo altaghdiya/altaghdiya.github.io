@@ -1649,8 +1649,8 @@
   "1182677497207506": "البدائل النباتية لحليب البقر (18 يونيو)"
  },
  "album_position": {
-  "last_photo": "934088548733070",
-  "date": "9 أغسطس 2024"
+  "last_photo": "930741675424",
+  "date": "5 أغسطس 2024"
  },
  "queue_next": {},
  "sections": [
@@ -1922,6 +1922,30 @@
    "post_id": "934088575399734",
    "date": "9 أغسطس 2024",
    "reason": "جرعات و وصفات علاجية صريحة"
+  },
+  {
+   "slug": "magnesium-hearing-loss",
+   "post_id": "933388978803027",
+   "date": "8 أغسطس 2024",
+   "reason": "بروتوكول علاجي لحالة مسمّاة (مغنيزيوم وريدي لضعف السمع المفاجئ) و ترشيح أنواع مكملات للوقاية — يحتاج مراجعة"
+  },
+  {
+   "slug": "folate-hearing-tinnitus",
+   "post_id": "932717508870174",
+   "date": "7 أغسطس 2024",
+   "reason": "جرعة صريحة (فولات 800-1000 ميكروغرام يومياً) — يحتاج مراجعة"
+  },
+  {
+   "slug": "zinc-hearing-loss",
+   "post_id": "932058018936123",
+   "date": "6 أغسطس 2024",
+   "reason": "أرقام تناول يومي للزنك للرجال و النساء و الأطفال و الرضع (11 / 8 / 5 / 3 ميلليغرام) — يحتاج مراجعة"
+  },
+  {
+   "slug": "carotenoids-vitamin-a-hearing",
+   "post_id": "931391015669490",
+   "date": "5 أغسطس 2024",
+   "reason": "جرعة صريحة (8-10 ميلليغرام يومياً) — يحتاج مراجعة"
   }
  ],
  "staging_rule": "hold back posts that give a dose, supplement regimen, treatment protocol for a named condition, or infant feeding instructions; they go to staged/ with source text intact"
