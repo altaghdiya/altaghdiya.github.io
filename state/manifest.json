@@ -16,7 +16,7 @@
   "الكبد والمرارة",
   "الصيام"
  ],
- "published_total": 251,
+ "published_total": 255,
  "published": [
   {
    "slug": "food-intolerance-allergy-gerd",
@@ -2025,11 +2025,43 @@
    "section": "التغذية العلاجية",
    "title": "النزهة قرب البحر - فوائد صحية أكثر من مجرد نزهة",
    "post_id": "940423898099535"
+  },
+  {
+   "slug": "normal-vs-optimal-range",
+   "n": 252,
+   "date": "16 أغسطس 2024",
+   "section": "التغذية العلاجية",
+   "title": "مفهوم النطاق المرجعي Normal Range و النطاق الأمثل Optimal Range",
+   "post_id": "939402084868383"
+  },
+  {
+   "slug": "insulin-resistance-fatigue",
+   "n": 253,
+   "date": "15 أغسطس 2024",
+   "section": "التغذية العلاجية",
+   "title": "مقاومة الإنسولين Insulin Resistance و التعب المزمن",
+   "post_id": "938516911623567"
+  },
+  {
+   "slug": "hunger-after-big-meal",
+   "n": 254,
+   "date": "14 أغسطس 2024",
+   "section": "التغذية العلاجية",
+   "title": "أسباب الشعور بالجوع بعد تناول وجبة كبيرة",
+   "post_id": "937703105038281"
+  },
+  {
+   "slug": "deep-sleep-brain",
+   "n": 255,
+   "date": "12 أغسطس 2024",
+   "section": "التغذية العلاجية",
+   "title": "النوم العميق يغذي الدماغ",
+   "post_id": "936169178525007"
   }
  ],
  "album_position": {
-  "last_photo": "940423851432873",
-  "date": "17 أغسطس 2024",
+  "last_photo": "936169158525009",
+  "date": "12 أغسطس 2024",
   "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقنية متكررة؛ الحل: افتح /100063958006097/photos/ ثم اضغط Next photo (انتظر 3-4 ثوان حتى يظهر الزر)"
  },
  "skipped": {
