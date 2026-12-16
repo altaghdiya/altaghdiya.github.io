@@ -16,7 +16,7 @@
   "الكبد والمرارة",
   "الصيام"
  ],
- "published_total": 242,
+ "published_total": 245,
  "published": [
   {
    "slug": "food-intolerance-allergy-gerd",
@@ -1953,11 +1953,35 @@
    "section": "التغذية العلاجية",
    "title": "ما هو مرض النقرس Gout - أسبابه - مضاعفاته و اختلاطاته",
    "post_id": "951401477001777"
+  },
+  {
+   "slug": "uric-acid-erectile-dysfunction",
+   "n": 243,
+   "date": "29 أغسطس 2024",
+   "section": "التغذية العلاجية",
+   "title": "هل يمكن أن تسبب مستويات حمض البول المرتفعة ضعف الانتصاب ؟",
+   "post_id": "949949107147014"
+  },
+  {
+   "slug": "sweetener-uric-acid",
+   "n": 244,
+   "date": "28 أغسطس 2024",
+   "section": "التغذية العلاجية",
+   "title": "ما هو خيارك الأفضل للتحلية إذا كانت لديك مشكلة ارتفاع حمض البول ؟",
+   "post_id": "949219433886648"
+  },
+  {
+   "slug": "uric-acid-evolution",
+   "n": 245,
+   "date": "27 أغسطس 2024",
+   "section": "التغذية العلاجية",
+   "title": "السر التطوري وراء تراكم حمض البول و أضراره لدى الإنسان",
+   "post_id": "948465453962046"
   }
  ],
  "album_position": {
-  "last_photo": "951401443668447",
-  "date": "31 أغسطس 2024",
+  "last_photo": "948465440628714",
+  "date": "27 أغسطس 2024",
   "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقنية متكررة؛ الحل: افتح /100063958006097/photos/ ثم اضغط Next photo (انتظر 3-4 ثوان حتى يظهر الزر)"
  },
  "skipped": {
@@ -2193,9 +2217,15 @@
    "title": "أسس العلاج الطبيعي لمتلازمة الأمعاء الراشحة Leaky Gut Syndrome",
    "date": "7 أكتوبر 2024",
    "reason": "بروتوكول علاجي لحالة مسمّاة (متلازمة الأمعاء الراشحة): مكملات بروبيوتيك و بريبيوتيك و فيتامين D3 و أوميغا 3 و جلوتامين ضمن خطوات علاجية — يحتاج مراجعة"
+  },
+  {
+   "slug": "uric-acid-pcos",
+   "title": "دور حمض البول في متلازمة تكيس المبايض PCOS",
+   "date": "30 أغسطس 2024",
+   "reason": "جرعات مكملات صريحة لمتلازمة تكيس المبايض (500 ميلليغرام كويرسيتين و 500 ميلليغرام فيتامين C يومياً)"
   }
  ],
- "staged_count": 38,
+ "staged_count": 39,
  "staging_rule": "hold back posts that give a dose, supplement regimen, treatment protocol for a named condition, or infant feeding instructions; they go to staged/ with source text intact",
  "dosing_scan": "state/dosing-scan.json",
  "queue_next": {},
