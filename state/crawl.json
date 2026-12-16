@@ -1356,6 +1356,42 @@
    "date": "27 أغسطس 2024",
    "slug": "uric-acid-evolution",
    "post_id": "948465453962046"
+  },
+  "947722884036303": {
+   "status": "published",
+   "date": "26 أغسطس 2024",
+   "slug": "uric-acid-marker",
+   "post_id": "947722914036300"
+  },
+  "946967230778535": {
+   "status": "published",
+   "date": "25 أغسطس 2024",
+   "slug": "metabolic-type-uric-acid",
+   "post_id": "946967270778531"
+  },
+  "946967227445202": {
+   "status": "published",
+   "date": "25 أغسطس 2024",
+   "slug": "metabolic-type-uric-acid",
+   "post_id": "946967270778531"
+  },
+  "946233764185215": {
+   "status": "published",
+   "date": "24 أغسطس 2024",
+   "slug": "nightshade-uric-acid",
+   "post_id": "946233790851879"
+  },
+  "946233760851882": {
+   "status": "published",
+   "date": "24 أغسطس 2024",
+   "slug": "nightshade-uric-acid",
+   "post_id": "946233790851879"
+  },
+  "944799554328636": {
+   "status": "published",
+   "date": "22 أغسطس 2024",
+   "slug": "salicylate-aspirin-uric-acid",
+   "post_id": "944799614328630"
   }
  },
  "verified": {
@@ -1379,7 +1415,7 @@
   }
  },
  "method": "each post page carries permalink.php links to other posts of the page -> breadth-first walk, dedupe by story_fbid",
- "published_total": 245,
+ "published_total": 249,
  "published_slugs": [
   "_template",
   "acrylamide",
@@ -1520,7 +1556,11 @@
   "gout-introduction",
   "uric-acid-erectile-dysfunction",
   "sweetener-uric-acid",
-  "uric-acid-evolution"
+  "uric-acid-evolution",
+  "uric-acid-marker",
+  "metabolic-type-uric-acid",
+  "nightshade-uric-acid",
+  "salicylate-aspirin-uric-acid"
  ],
  "pending": {
   "1178513600957229": "مراحل تغذية الرضيع - 2 (13 يونيو)",
@@ -1529,8 +1569,8 @@
   "1182677497207506": "البدائل النباتية لحليب البقر (18 يونيو)"
  },
  "album_position": {
-  "last_photo": "948465440628714",
-  "date": "27 أغسطس 2024",
+  "last_photo": "944799554328636",
+  "date": "22 أغسطس 2024",
   "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقنية متكررة؛ الحل: افتح /100063958006097/photos/ ثم اضغط Next photo (انتظر 3-4 ثوان حتى يظهر الزر)"
  },
  "queue_next": {},
