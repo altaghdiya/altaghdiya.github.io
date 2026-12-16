@@ -16,7 +16,7 @@
   "الكبد والمرارة",
   "الصيام"
  ],
- "published_total": 236,
+ "published_total": 239,
  "published": [
   {
    "slug": "food-intolerance-allergy-gerd",
@@ -1905,11 +1905,35 @@
    "section": "التغذية العلاجية",
    "title": "مرض ألزهايمر Alzheimer's Disease مقدمة",
    "post_id": "956444053164186"
+  },
+  {
+   "slug": "food-industry-health-industry",
+   "n": 237,
+   "date": "6 سبتمبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "بين صناعة الغذاء و \"صناعة\" الصحة و الأدمغة المغسولة",
+   "post_id": "955722776569647"
+  },
+  {
+   "slug": "weight-loss-overlooked-factors",
+   "n": 238,
+   "date": "5 سبتمبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "العوامل المغفلة في تحقيق التنحيف الصحيح",
+   "post_id": "955000119975246"
+  },
+  {
+   "slug": "gut-microbiome-strengthening",
+   "n": 239,
+   "date": "4 سبتمبر 2024",
+   "section": "التغذية العلاجية",
+   "title": "تقوية ميكروبيوم الأمعاء أهم ورقة رابحة لصحتك",
+   "post_id": "954265346715390"
   }
  ],
  "album_position": {
-  "last_photo": "956444013164190",
-  "date": "7 سبتمبر 2024",
+  "last_photo": "954265310048727",
+  "date": "4 سبتمبر 2024",
   "note": "العارض /photo/?fbid= صار يعطي صفحة خطأ تقنية متكررة؛ الحل: افتح /100063958006097/photos/ ثم اضغط Next photo (انتظر 3-4 ثوان حتى يظهر الزر)"
  },
  "skipped": {
